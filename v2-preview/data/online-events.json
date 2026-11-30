@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T21:55:40.352Z",
+  "generatedAt": "2026-11-30T03:41:35.681Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ae7cdb30d00101b48bf4383",
-      "source": "limitless",
-      "sourceId": "6ae7cdb30d00101b48bf4383",
-      "name": "ACETCGS.COM Weekly #9 - STORE CREDIT/CASH PRIZING",
-      "url": "https://play.limitlesstcg.com/tournament/6ae7cdb30d00101b48bf4383/details",
-      "startAt": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6afc5905b2fccaf0272d4b86",
-      "source": "limitless",
-      "sourceId": "6afc5905b2fccaf0272d4b86",
-      "name": "Copa Elemental Cusca 🇸🇻 #2 PTCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6afc5905b2fccaf0272d4b86/details",
-      "startAt": "2026-11-30T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b03933ce0b5cca158bbb793",
-      "source": "limitless",
-      "sourceId": "6b03933ce0b5cca158bbb793",
-      "name": "Sisterhood Showdown #4 💗 Girls & Enbies!",
-      "url": "https://play.limitlesstcg.com/tournament/6b03933ce0b5cca158bbb793/details",
-      "startAt": "2026-11-30T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b04a114ada8eea1c94d12fc",
-      "source": "limitless",
-      "sourceId": "6b04a114ada8eea1c94d12fc",
-      "name": "Rare Candy Club Showdown #54 DELTA REIGN LEGAL",
-      "url": "https://play.limitlesstcg.com/tournament/6b04a114ada8eea1c94d12fc/details",
-      "startAt": "2026-11-30T01:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -159,6 +119,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0cc238ada8eea1c94d5bd4",
+      "source": "limitless",
+      "sourceId": "6b0cc238ada8eea1c94d5bd4",
+      "name": "Draw 7 Tourney #7 Standard In-Person Event",
+      "url": "https://play.limitlesstcg.com/tournament/6b0cc238ada8eea1c94d5bd4/details",
+      "startAt": "2026-12-01T19:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b09fc98ada8eea1c94d429e",
       "source": "limitless",
       "sourceId": "6b09fc98ada8eea1c94d429e",
@@ -174,6 +144,16 @@
       "sourceId": "6b08fa08ada8eea1c94d3966",
       "name": "♠️ C.P.U.'s Aceless Tournament! #44",
       "url": "https://play.limitlesstcg.com/tournament/6b08fa08ada8eea1c94d3966/details",
+      "startAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0cc2edada8eea1c94d5bda",
+      "source": "limitless",
+      "sourceId": "6b0cc2edada8eea1c94d5bda",
+      "name": "LastPrize Series S4 #10",
+      "url": "https://play.limitlesstcg.com/tournament/6b0cc2edada8eea1c94d5bda/details",
       "startAt": "2026-12-02T00:00:00.000Z"
     },
     {
@@ -415,6 +395,16 @@
       "name": "🇧🇷 Hit Challenge #77 BANLIST | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b0a0260e0b5cca158bbefd3/details",
       "startAt": "2026-12-05T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "CAM",
+      "id": "limitless:6b0cb0f2e0b5cca158bc0665",
+      "source": "limitless",
+      "sourceId": "6b0cb0f2e0b5cca158bc0665",
+      "name": "⚡️Surge's TCG Vault Webcam Play!⚡️",
+      "url": "https://play.limitlesstcg.com/tournament/6b0cb0f2e0b5cca158bc0665/details",
+      "startAt": "2026-12-05T21:00:00.000Z"
     },
     {
       "format": "Standard",
