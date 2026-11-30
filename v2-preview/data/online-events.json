@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:41:35.681Z",
+  "generatedAt": "2026-11-30T16:10:08.189Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -14,7 +14,7 @@
       "sourceId": "6b060728ada8eea1c94d1fac",
       "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
       "url": "https://play.limitlesstcg.com/tournament/6b060728ada8eea1c94d1fac/details",
-      "startAt": "2026-11-30T17:00:00.000Z"
+      "startAt": "2026-11-30T17:10:00.000Z"
     },
     {
       "format": "Standard",
@@ -34,6 +34,16 @@
       "sourceId": "6af4cddf00d53a11f5b91681",
       "name": "TWISTER TEAM | DELTA REIGN CUP #3",
       "url": "https://play.limitlesstcg.com/tournament/6af4cddf00d53a11f5b91681/details",
+      "startAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0d34ece0b5cca158bc09ab",
+      "source": "limitless",
+      "sourceId": "6b0d34ece0b5cca158bc09ab",
+      "name": "Pumpkaweekly",
+      "url": "https://play.limitlesstcg.com/tournament/6b0d34ece0b5cca158bc09ab/details",
       "startAt": "2026-11-30T19:00:00.000Z"
     },
     {
@@ -115,6 +125,26 @@
       "name": "Amyverse Bulk Box Battles #10 🧡 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b062307e0b5cca158bbce50/details",
       "startAt": "2026-12-01T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0d7b06ada8eea1c94d5fd7",
+      "source": "limitless",
+      "sourceId": "6b0d7b06ada8eea1c94d5fd7",
+      "name": "Team Corna Weekly December's #1",
+      "url": "https://play.limitlesstcg.com/tournament/6b0d7b06ada8eea1c94d5fd7/details",
+      "startAt": "2026-12-01T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0d9f77e0b5cca158bc0bea",
+      "source": "limitless",
+      "sourceId": "6b0d9f77e0b5cca158bc0bea",
+      "name": "👑CrownOfSpain 👑 #15 (Winner 10€ paypal)",
+      "url": "https://play.limitlesstcg.com/tournament/6b0d9f77e0b5cca158bc0bea/details",
+      "startAt": "2026-12-01T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -289,16 +319,6 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6ad41ed6115c12b73a5a69cd",
-      "source": "limitless",
-      "sourceId": "6ad41ed6115c12b73a5a69cd",
-      "name": "🇧🇷 Hit Cup #24 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6ad41ed6115c12b73a5a69cd/details",
-      "startAt": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
       "id": "limitless:6b075de8e0b5cca158bbd860",
       "source": "limitless",
       "sourceId": "6b075de8e0b5cca158bbd860",
@@ -325,6 +345,16 @@
       "name": "Oceania Open! | Season 4 - Week 9",
       "url": "https://play.limitlesstcg.com/tournament/6ac087e1245696afb3514d7e/details",
       "startAt": "2026-12-04T08:30:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b0d727bada8eea1c94d5fab",
+      "source": "limitless",
+      "sourceId": "6b0d727bada8eea1c94d5fab",
+      "name": "Expanded Showroom - PTCGL Expanded #2",
+      "url": "https://play.limitlesstcg.com/tournament/6b0d727bada8eea1c94d5fab/details",
+      "startAt": "2026-12-04T13:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -417,6 +447,46 @@
       "startAt": "2026-12-06T00:00:00.000Z"
     },
     {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b0cf8c0e0b5cca158bc0955",
+      "source": "limitless",
+      "sourceId": "6b0cf8c0e0b5cca158bc0955",
+      "name": "Amyverse GLC Gatherings #18 💚 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b0cf8c0e0b5cca158bc0955/details",
+      "startAt": "2026-12-06T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0d4e73e0b5cca158bc09ef",
+      "source": "limitless",
+      "sourceId": "6b0d4e73e0b5cca158bc09ef",
+      "name": "OCE Sunday Scrims 2",
+      "url": "https://play.limitlesstcg.com/tournament/6b0d4e73e0b5cca158bc09ef/details",
+      "startAt": "2026-12-06T08:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6acbff978a8383117e3e9c98",
+      "source": "limitless",
+      "sourceId": "6acbff978a8383117e3e9c98",
+      "name": "FINISTERRAE SERIES TCG #6",
+      "url": "https://play.limitlesstcg.com/tournament/6acbff978a8383117e3e9c98/details",
+      "startAt": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0cf908ada8eea1c94d5df2",
+      "source": "limitless",
+      "sourceId": "6b0cf908ada8eea1c94d5df2",
+      "name": "Sisterhood Showdown #4 💗 Girls & Enbies!",
+      "url": "https://play.limitlesstcg.com/tournament/6b0cf908ada8eea1c94d5df2/details",
+      "startAt": "2026-12-07T01:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b0b514fada8eea1c94d51ab",
@@ -435,6 +505,16 @@
       "name": "Nightshades Monday Cup 9 (25 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6aad8479f127b1b52c27c2ff/details",
       "startAt": "2026-12-08T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6ad41ed6115c12b73a5a69cd",
+      "source": "limitless",
+      "sourceId": "6ad41ed6115c12b73a5a69cd",
+      "name": "🇧🇷 Hit Cup #24 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6ad41ed6115c12b73a5a69cd/details",
+      "startAt": "2026-12-09T00:00:00.000Z"
     },
     {
       "format": "Standard",
