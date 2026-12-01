@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T16:10:08.189Z",
+  "generatedAt": "2026-12-01T07:16:44.493Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -9,112 +9,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b060728ada8eea1c94d1fac",
+      "id": "limitless:6b0dbecaada8eea1c94d6343",
       "source": "limitless",
-      "sourceId": "6b060728ada8eea1c94d1fac",
-      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b060728ada8eea1c94d1fac/details",
-      "startAt": "2026-11-30T17:10:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": null,
-      "id": "limitless:6ae2550780a8f79408d20497",
-      "source": "limitless",
-      "sourceId": "6ae2550780a8f79408d20497",
-      "name": "Becca Bootcamp: Cabal Slop",
-      "url": "https://play.limitlesstcg.com/tournament/6ae2550780a8f79408d20497/details",
-      "startAt": "2026-11-30T18:15:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6af4cddf00d53a11f5b91681",
-      "source": "limitless",
-      "sourceId": "6af4cddf00d53a11f5b91681",
-      "name": "TWISTER TEAM | DELTA REIGN CUP #3",
-      "url": "https://play.limitlesstcg.com/tournament/6af4cddf00d53a11f5b91681/details",
-      "startAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0d34ece0b5cca158bc09ab",
-      "source": "limitless",
-      "sourceId": "6b0d34ece0b5cca158bc09ab",
-      "name": "Pumpkaweekly",
-      "url": "https://play.limitlesstcg.com/tournament/6b0d34ece0b5cca158bc09ab/details",
-      "startAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b09fa26ada8eea1c94d4294",
-      "source": "limitless",
-      "sourceId": "6b09fa26ada8eea1c94d4294",
-      "name": "🇧🇷 Hit Challenge #74 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b09fa26ada8eea1c94d4294/details",
-      "startAt": "2026-11-30T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b049be3ada8eea1c94d1283",
-      "source": "limitless",
-      "sourceId": "6b049be3ada8eea1c94d1283",
-      "name": "Sunny's Weekly #284 Live from Vice City!",
-      "url": "https://play.limitlesstcg.com/tournament/6b049be3ada8eea1c94d1283/details",
-      "startAt": "2026-11-30T23:05:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b098bc5ada8eea1c94d3cb3",
-      "source": "limitless",
-      "sourceId": "6b098bc5ada8eea1c94d3cb3",
-      "name": "TCG Live: 5to Torneo Express",
-      "url": "https://play.limitlesstcg.com/tournament/6b098bc5ada8eea1c94d3cb3/details",
-      "startAt": "2026-11-30T23:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ae7fd6b0d00101b48bf45c1",
-      "source": "limitless",
-      "sourceId": "6ae7fd6b0d00101b48bf45c1",
-      "name": "E4MC Modern Mondays",
-      "url": "https://play.limitlesstcg.com/tournament/6ae7fd6b0d00101b48bf45c1/details",
-      "startAt": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b08f97ae0b5cca158bbe65e",
-      "source": "limitless",
-      "sourceId": "6b08f97ae0b5cca158bbe65e",
-      "name": "💰 C.P.U.'s Pauper Tournament! #46",
-      "url": "https://play.limitlesstcg.com/tournament/6b08f97ae0b5cca158bbe65e/details",
-      "startAt": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6aad8450e905c1db68744641",
-      "source": "limitless",
-      "sourceId": "6aad8450e905c1db68744641",
-      "name": "Nightshades Monday Cup 8 (25 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6aad8450e905c1db68744641/details",
-      "startAt": "2026-12-01T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6affe72ae0b5cca158bb96c2",
-      "source": "limitless",
-      "sourceId": "6affe72ae0b5cca158bb96c2",
-      "name": "CHALLENGE OF DOOM! LET'S GO TO VEGAS!",
-      "url": "https://play.limitlesstcg.com/tournament/6affe72ae0b5cca158bb96c2/details",
-      "startAt": "2026-12-01T04:35:00.000Z"
+      "sourceId": "6b0dbecaada8eea1c94d6343",
+      "name": "SEASAC League Challenge #46 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0dbecaada8eea1c94d6343/details",
+      "startAt": "2026-12-01T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -152,7 +52,7 @@
       "id": "limitless:6b0cc238ada8eea1c94d5bd4",
       "source": "limitless",
       "sourceId": "6b0cc238ada8eea1c94d5bd4",
-      "name": "Draw 7 Tourney #7 Standard In-Person Event",
+      "name": "Draw 7 Tourney #7 (Standard)",
       "url": "https://play.limitlesstcg.com/tournament/6b0cc238ada8eea1c94d5bd4/details",
       "startAt": "2026-12-01T19:30:00.000Z"
     },
@@ -239,6 +139,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0dd01eada8eea1c94d6575",
+      "source": "limitless",
+      "sourceId": "6b0dd01eada8eea1c94d6575",
+      "name": "TAVERNA LEAGUE - SEASON 0 - DAY #12",
+      "url": "https://play.limitlesstcg.com/tournament/6b0dd01eada8eea1c94d6575/details",
+      "startAt": "2026-12-02T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6ae9e10be94eae0f94746566",
       "source": "limitless",
       "sourceId": "6ae9e10be94eae0f94746566",
@@ -255,6 +165,16 @@
       "name": "🇧🇷 Hit Challenge #67 EXPANDIDO | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6afe320e2b9e244e6cee5287/details",
       "startAt": "2026-12-02T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0e0fbce0b5cca158bc13f3",
+      "source": "limitless",
+      "sourceId": "6b0e0fbce0b5cca158bc13f3",
+      "name": "💰 Domino Arena Rush | T 03 | Week 12 💰",
+      "url": "https://play.limitlesstcg.com/tournament/6b0e0fbce0b5cca158bc13f3/details",
+      "startAt": "2026-12-03T00:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -289,16 +209,6 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b08e46eada8eea1c94d3900",
-      "source": "limitless",
-      "sourceId": "6b08e46eada8eea1c94d3900",
-      "name": "Rare Candy Club Blitz #13 DELTA REIGN LEGAL",
-      "url": "https://play.limitlesstcg.com/tournament/6b08e46eada8eea1c94d3900/details",
-      "startAt": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
       "id": "limitless:6b07f646e0b5cca158bbdd18",
       "source": "limitless",
       "sourceId": "6b07f646e0b5cca158bbdd18",
@@ -324,6 +234,16 @@
       "sourceId": "6b075de8e0b5cca158bbd860",
       "name": "Torneo de Standard Semanal Fecha #1",
       "url": "https://play.limitlesstcg.com/tournament/6b075de8e0b5cca158bbd860/details",
+      "startAt": "2026-12-04T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b08e46eada8eea1c94d3900",
+      "source": "limitless",
+      "sourceId": "6b08e46eada8eea1c94d3900",
+      "name": "Rare Candy Club Blitz #13 DELTA REIGN LEGAL",
+      "url": "https://play.limitlesstcg.com/tournament/6b08e46eada8eea1c94d3900/details",
       "startAt": "2026-12-04T01:00:00.000Z"
     },
     {
@@ -499,12 +419,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0dec8eada8eea1c94d669f",
+      "source": "limitless",
+      "sourceId": "6b0dec8eada8eea1c94d669f",
+      "name": "Sunny's Weekly #285 Rudolph the Red-Nosed Stantler",
+      "url": "https://play.limitlesstcg.com/tournament/6b0dec8eada8eea1c94d669f/details",
+      "startAt": "2026-12-07T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6aad8479f127b1b52c27c2ff",
       "source": "limitless",
       "sourceId": "6aad8479f127b1b52c27c2ff",
       "name": "Nightshades Monday Cup 9 (25 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6aad8479f127b1b52c27c2ff/details",
       "startAt": "2026-12-08T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0de79cada8eea1c94d6688",
+      "source": "limitless",
+      "sourceId": "6b0de79cada8eea1c94d6688",
+      "name": "🏛💫 Card Temple Weekly Battles #86",
+      "url": "https://play.limitlesstcg.com/tournament/6b0de79cada8eea1c94d6688/details",
+      "startAt": "2026-12-08T02:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -649,6 +589,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0de7b8ada8eea1c94d668a",
+      "source": "limitless",
+      "sourceId": "6b0de7b8ada8eea1c94d668a",
+      "name": "🏛💫 Card Temple Weekly Battles #87",
+      "url": "https://play.limitlesstcg.com/tournament/6b0de7b8ada8eea1c94d668a/details",
+      "startAt": "2026-12-15T02:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0713bce0b5cca158bbd34d",
       "source": "limitless",
       "sourceId": "6b0713bce0b5cca158bbd34d",
@@ -739,6 +689,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0de7cfada8eea1c94d668b",
+      "source": "limitless",
+      "sourceId": "6b0de7cfada8eea1c94d668b",
+      "name": "🏛💫 Card Temple Weekly Battles #88",
+      "url": "https://play.limitlesstcg.com/tournament/6b0de7cfada8eea1c94d668b/details",
+      "startAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b045c54ada8eea1c94d0d78",
       "source": "limitless",
       "sourceId": "6b045c54ada8eea1c94d0d78",
@@ -815,6 +775,16 @@
       "name": "🏆Ling TV ARENA🏆",
       "url": "https://play.limitlesstcg.com/tournament/6b0b525ce0b5cca158bbfcda/details",
       "startAt": "2026-12-28T19:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0de803e0b5cca158bc1125",
+      "source": "limitless",
+      "sourceId": "6b0de803e0b5cca158bc1125",
+      "name": "🏛💫 Card Temple Weekly Battles #89",
+      "url": "https://play.limitlesstcg.com/tournament/6b0de803e0b5cca158bc1125/details",
+      "startAt": "2026-12-29T02:00:00.000Z"
     },
     {
       "format": "Standard",
