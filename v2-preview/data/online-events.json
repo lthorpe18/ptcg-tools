@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T07:16:44.493Z",
+  "generatedAt": "2026-12-02T06:07:28.607Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -9,102 +9,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b0dbecaada8eea1c94d6343",
+      "id": "limitless:6b0ead33e0b5cca158bc1877",
       "source": "limitless",
-      "sourceId": "6b0dbecaada8eea1c94d6343",
-      "name": "SEASAC League Challenge #46 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b0dbecaada8eea1c94d6343/details",
-      "startAt": "2026-12-01T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b062307e0b5cca158bbce50",
-      "source": "limitless",
-      "sourceId": "6b062307e0b5cca158bbce50",
-      "name": "Amyverse Bulk Box Battles #10 🧡 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b062307e0b5cca158bbce50/details",
-      "startAt": "2026-12-01T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0d7b06ada8eea1c94d5fd7",
-      "source": "limitless",
-      "sourceId": "6b0d7b06ada8eea1c94d5fd7",
-      "name": "Team Corna Weekly December's #1",
-      "url": "https://play.limitlesstcg.com/tournament/6b0d7b06ada8eea1c94d5fd7/details",
-      "startAt": "2026-12-01T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0d9f77e0b5cca158bc0bea",
-      "source": "limitless",
-      "sourceId": "6b0d9f77e0b5cca158bc0bea",
-      "name": "👑CrownOfSpain 👑 #15 (Winner 10€ paypal)",
-      "url": "https://play.limitlesstcg.com/tournament/6b0d9f77e0b5cca158bc0bea/details",
-      "startAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0cc238ada8eea1c94d5bd4",
-      "source": "limitless",
-      "sourceId": "6b0cc238ada8eea1c94d5bd4",
-      "name": "Draw 7 Tourney #7 (Standard)",
-      "url": "https://play.limitlesstcg.com/tournament/6b0cc238ada8eea1c94d5bd4/details",
-      "startAt": "2026-12-01T19:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b09fc98ada8eea1c94d429e",
-      "source": "limitless",
-      "sourceId": "6b09fc98ada8eea1c94d429e",
-      "name": "🇧🇷 Hit Challenge #75 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b09fc98ada8eea1c94d429e/details",
-      "startAt": "2026-12-01T23:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b08fa08ada8eea1c94d3966",
-      "source": "limitless",
-      "sourceId": "6b08fa08ada8eea1c94d3966",
-      "name": "♠️ C.P.U.'s Aceless Tournament! #44",
-      "url": "https://play.limitlesstcg.com/tournament/6b08fa08ada8eea1c94d3966/details",
-      "startAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0cc2edada8eea1c94d5bda",
-      "source": "limitless",
-      "sourceId": "6b0cc2edada8eea1c94d5bda",
-      "name": "LastPrize Series S4 #10",
-      "url": "https://play.limitlesstcg.com/tournament/6b0cc2edada8eea1c94d5bda/details",
-      "startAt": "2026-12-02T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b03b14be0b5cca158bbb8d1",
-      "source": "limitless",
-      "sourceId": "6b03b14be0b5cca158bbb8d1",
-      "name": "Torneo Relámpago ⚡ #95 PTCG Live (25 CODES)",
-      "url": "https://play.limitlesstcg.com/tournament/6b03b14be0b5cca158bbb8d1/details",
-      "startAt": "2026-12-02T01:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0a4febe0b5cca158bbf4c4",
-      "source": "limitless",
-      "sourceId": "6b0a4febe0b5cca158bbf4c4",
-      "name": "Pudding Weekly #23 | Los Vegas TV",
-      "url": "https://play.limitlesstcg.com/tournament/6b0a4febe0b5cca158bbf4c4/details",
-      "startAt": "2026-12-02T02:00:00.000Z"
+      "sourceId": "6b0ead33e0b5cca158bc1877",
+      "name": "SEASAC League Challenge #47 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0ead33e0b5cca158bc1877/details",
+      "startAt": "2026-12-02T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -199,6 +109,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0f087fada8eea1c94d6e70",
+      "source": "limitless",
+      "sourceId": "6b0f087fada8eea1c94d6e70",
+      "name": "SEASAC League Challenge #48 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f087fada8eea1c94d6e70/details",
+      "startAt": "2026-12-03T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b00af3eada8eea1c94ceea4",
       "source": "limitless",
       "sourceId": "6b00af3eada8eea1c94ceea4",
@@ -229,6 +149,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0f42aeada8eea1c94d71cb",
+      "source": "limitless",
+      "sourceId": "6b0f42aeada8eea1c94d71cb",
+      "name": "💥Plantel Battle #36 💥​100 CODES ✔️​ TOP 8",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f42aeada8eea1c94d71cb/details",
+      "startAt": "2026-12-03T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b075de8e0b5cca158bbd860",
       "source": "limitless",
       "sourceId": "6b075de8e0b5cca158bbd860",
@@ -249,12 +179,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0eda3dada8eea1c94d6da2",
+      "source": "limitless",
+      "sourceId": "6b0eda3dada8eea1c94d6da2",
+      "name": "Atlantis Circuit - Season 2 Preseason Week 3",
+      "url": "https://play.limitlesstcg.com/tournament/6b0eda3dada8eea1c94d6da2/details",
+      "startAt": "2026-12-04T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b03b16fe0b5cca158bbb8d2",
       "source": "limitless",
       "sourceId": "6b03b16fe0b5cca158bbb8d2",
       "name": "Torneo Relámpago ⚡ #96 PTCG Live (25 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b03b16fe0b5cca158bbb8d2/details",
       "startAt": "2026-12-04T01:30:00.000Z"
+    },
+    {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b0ee88cada8eea1c94d6ddf",
+      "source": "limitless",
+      "sourceId": "6b0ee88cada8eea1c94d6ddf",
+      "name": "Holon Locals #54 (US Friendly)",
+      "url": "https://play.limitlesstcg.com/tournament/6b0ee88cada8eea1c94d6ddf/details",
+      "startAt": "2026-12-04T03:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -265,6 +215,16 @@
       "name": "Oceania Open! | Season 4 - Week 9",
       "url": "https://play.limitlesstcg.com/tournament/6ac087e1245696afb3514d7e/details",
       "startAt": "2026-12-04T08:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0f08a0ada8eea1c94d6e71",
+      "source": "limitless",
+      "sourceId": "6b0f08a0ada8eea1c94d6e71",
+      "name": "SEASAC League Challenge #49 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f08a0ada8eea1c94d6e71/details",
+      "startAt": "2026-12-04T11:30:00.000Z"
     },
     {
       "format": "Expanded",
@@ -337,6 +297,26 @@
       "startAt": "2026-12-05T00:30:00.000Z"
     },
     {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b0ed2b8ada8eea1c94d6d75",
+      "source": "limitless",
+      "sourceId": "6b0ed2b8ada8eea1c94d6d75",
+      "name": "TurboBlaze Trials GLC Series - Season 2 Week 14",
+      "url": "https://play.limitlesstcg.com/tournament/6b0ed2b8ada8eea1c94d6d75/details",
+      "startAt": "2026-12-05T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0f08bcada8eea1c94d6e75",
+      "source": "limitless",
+      "sourceId": "6b0f08bcada8eea1c94d6e75",
+      "name": "SEASAC League Challenge #50 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f08bcada8eea1c94d6e75/details",
+      "startAt": "2026-12-05T11:30:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b0a0260e0b5cca158bbefd3",
@@ -359,10 +339,20 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0ebdd0ada8eea1c94d6d06",
+      "source": "limitless",
+      "sourceId": "6b0ebdd0ada8eea1c94d6d06",
+      "name": "OTS Pokemon TCG Live Arena #4",
+      "url": "https://play.limitlesstcg.com/tournament/6b0ebdd0ada8eea1c94d6d06/details",
+      "startAt": "2026-12-05T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6af3c1c400d53a11f5b90c4b",
       "source": "limitless",
       "sourceId": "6af3c1c400d53a11f5b90c4b",
-      "name": "🇧🇷 Liga Padrão 2027",
+      "name": "🇧🇷 Liga Padrão 2026",
       "url": "https://play.limitlesstcg.com/tournament/6af3c1c400d53a11f5b90c4b/details",
       "startAt": "2026-12-06T00:00:00.000Z"
     },
@@ -389,6 +379,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0f0c87ada8eea1c94d6eba",
+      "source": "limitless",
+      "sourceId": "6b0f0c87ada8eea1c94d6eba",
+      "name": "SEASAC League Challenge #51 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f0c87ada8eea1c94d6eba/details",
+      "startAt": "2026-12-06T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6acbff978a8383117e3e9c98",
       "source": "limitless",
       "sourceId": "6acbff978a8383117e3e9c98",
@@ -409,12 +409,192 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0ef167e0b5cca158bc19f1",
+      "source": "limitless",
+      "sourceId": "6b0ef167e0b5cca158bc19f1",
+      "name": "Rare Candy Club Showdown #55 DELTA REIGN LEGAL",
+      "url": "https://play.limitlesstcg.com/tournament/6b0ef167e0b5cca158bc19f1/details",
+      "startAt": "2026-12-07T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0f15c2e0b5cca158bc1afc",
+      "source": "limitless",
+      "sourceId": "6b0f15c2e0b5cca158bc1afc",
+      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f15c2e0b5cca158bc1afc/details",
+      "startAt": "2026-12-07T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0b514fada8eea1c94d51ab",
       "source": "limitless",
       "sourceId": "6b0b514fada8eea1c94d51ab",
       "name": "🏆Ling TV ARENA🏆",
       "url": "https://play.limitlesstcg.com/tournament/6b0b514fada8eea1c94d51ab/details",
       "startAt": "2026-12-07T19:30:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b0f71c7e0b5cca158bc1ed2",
+      "source": "limitless",
+      "sourceId": "6b0f71c7e0b5cca158bc1ed2",
+      "name": "December 2026 | VS Mixed Back",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f71c7e0b5cca158bc1ed2/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Neo",
+      "platform": "CAM",
+      "id": "limitless:6b0f7210ada8eea1c94d73d2",
+      "source": "limitless",
+      "sourceId": "6b0f7210ada8eea1c94d73d2",
+      "name": "December 2026 | Base-Neo Point Buy (Hareruya2)",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7210ada8eea1c94d73d2/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Pokémon TCG for Game Boy",
+      "platform": "CAM",
+      "id": "limitless:6b0f722de0b5cca158bc1ed4",
+      "source": "limitless",
+      "sourceId": "6b0f722de0b5cca158bc1ed4",
+      "name": "December 2026 | Pokemon TCG Game Boy (NSO)",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f722de0b5cca158bc1ed4/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Neo",
+      "platform": "CAM",
+      "id": "limitless:6b0f7247e0b5cca158bc1ed5",
+      "source": "limitless",
+      "sourceId": "6b0f7247e0b5cca158bc1ed5",
+      "name": "December 2026 | Base-Neo 30HP",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7247e0b5cca158bc1ed5/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b0f7261ada8eea1c94d73d4",
+      "source": "limitless",
+      "sourceId": "6b0f7261ada8eea1c94d73d4",
+      "name": "December 2026 | VS Half Deck",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7261ada8eea1c94d73d4/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Prop 15/3",
+      "platform": "CAM",
+      "id": "limitless:6b0f7271e0b5cca158bc1ed6",
+      "source": "limitless",
+      "sourceId": "6b0f7271e0b5cca158bc1ed6",
+      "name": "December 2026 | Base-Gym 15/3",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7271e0b5cca158bc1ed6/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "e-Card (EXP–SKR)",
+      "platform": "CAM",
+      "id": "limitless:6b0f7284ada8eea1c94d73d5",
+      "source": "limitless",
+      "sourceId": "6b0f7284ada8eea1c94d73d5",
+      "name": "December 2026 | e-Card",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7284ada8eea1c94d73d5/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Fossil",
+      "platform": "SIM",
+      "id": "limitless:6b0f7298e0b5cca158bc1ed7",
+      "source": "limitless",
+      "sourceId": "6b0f7298e0b5cca158bc1ed7",
+      "name": "December 2026 | Base-Fossil TCG1",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7298e0b5cca158bc1ed7/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b0f72a8e0b5cca158bc1ed8",
+      "source": "limitless",
+      "sourceId": "6b0f72a8e0b5cca158bc1ed8",
+      "name": "December 2026 | WotC GLC",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f72a8e0b5cca158bc1ed8/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Neo",
+      "platform": "CAM",
+      "id": "limitless:6b0f72cfe0b5cca158bc1ed9",
+      "source": "limitless",
+      "sourceId": "6b0f72cfe0b5cca158bc1ed9",
+      "name": "December 2026 | Base-Neo Point Buy",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f72cfe0b5cca158bc1ed9/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Rocket–LC Modified",
+      "platform": "CAM",
+      "id": "limitless:6b0f72e1ada8eea1c94d73d7",
+      "source": "limitless",
+      "sourceId": "6b0f72e1ada8eea1c94d73d7",
+      "name": "December 2026 | Rocket-LC",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f72e1ada8eea1c94d73d7/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Fossil",
+      "platform": "CAM",
+      "id": "limitless:6b0f72f3e0b5cca158bc1eda",
+      "source": "limitless",
+      "sourceId": "6b0f72f3e0b5cca158bc1eda",
+      "name": "December 2026 | Base-Jungle",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f72f3e0b5cca158bc1eda/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base Only",
+      "platform": "CAM",
+      "id": "limitless:6b0f7304e0b5cca158bc1edc",
+      "source": "limitless",
+      "sourceId": "6b0f7304e0b5cca158bc1edc",
+      "name": "December 2026 | Base Set Only",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f7304e0b5cca158bc1edc/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Fossil",
+      "platform": "CAM",
+      "id": "limitless:6b0f731be0b5cca158bc1edd",
+      "source": "limitless",
+      "sourceId": "6b0f731be0b5cca158bc1edd",
+      "name": "December 2026 | Base-Fossil 50HP",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f731be0b5cca158bc1edd/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Fossil",
+      "platform": "CAM",
+      "id": "limitless:6b0f733ce0b5cca158bc1ee0",
+      "source": "limitless",
+      "sourceId": "6b0f733ce0b5cca158bc1ee0",
+      "name": "December 2026 | Base-Fossil Point Buy",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f733ce0b5cca158bc1ee0/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
+    },
+    {
+      "format": "Base–Fossil",
+      "platform": "CAM",
+      "id": "limitless:6b0f734fe0b5cca158bc1ee1",
+      "source": "limitless",
+      "sourceId": "6b0f734fe0b5cca158bc1ee1",
+      "name": "December 2026 | Base-Fossil Webcam",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f734fe0b5cca158bc1ee1/details",
+      "startAt": "2026-12-07T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -475,6 +655,16 @@
       "name": "Torneo Relámpago ⚡ #97 PTCG Live (25 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b03b1e9e0b5cca158bbb8d4/details",
       "startAt": "2026-12-09T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b0f4850ada8eea1c94d720e",
+      "source": "limitless",
+      "sourceId": "6b0f4850ada8eea1c94d720e",
+      "name": "Rotom Rivals #2",
+      "url": "https://play.limitlesstcg.com/tournament/6b0f4850ada8eea1c94d720e/details",
+      "startAt": "2026-12-11T01:00:00.000Z"
     },
     {
       "format": "Standard",
