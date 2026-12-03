@@ -1,111 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T06:07:28.607Z",
+  "generatedAt": "2026-12-03T08:13:26.719Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0ead33e0b5cca158bc1877",
-      "source": "limitless",
-      "sourceId": "6b0ead33e0b5cca158bc1877",
-      "name": "SEASAC League Challenge #47 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b0ead33e0b5cca158bc1877/details",
-      "startAt": "2026-12-02T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b070b1eada8eea1c94d25b1",
-      "source": "limitless",
-      "sourceId": "6b070b1eada8eea1c94d25b1",
-      "name": "V1 Delta Reign Online Tournament #2",
-      "url": "https://play.limitlesstcg.com/tournament/6b070b1eada8eea1c94d25b1/details",
-      "startAt": "2026-12-02T12:00:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b07d029e0b5cca158bbdce2",
-      "source": "limitless",
-      "sourceId": "6b07d029e0b5cca158bbdce2",
-      "name": "Turtwig Den Expanded Tournament 4",
-      "url": "https://play.limitlesstcg.com/tournament/6b07d029e0b5cca158bbdce2/details",
-      "startAt": "2026-12-02T17:05:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b078444e0b5cca158bbdada",
-      "source": "limitless",
-      "sourceId": "6b078444e0b5cca158bbdada",
-      "name": "Amyverse PTCG Live Weekly #24 💛 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b078444e0b5cca158bbdada/details",
-      "startAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0dd01eada8eea1c94d6575",
-      "source": "limitless",
-      "sourceId": "6b0dd01eada8eea1c94d6575",
-      "name": "TAVERNA LEAGUE - SEASON 0 - DAY #12",
-      "url": "https://play.limitlesstcg.com/tournament/6b0dd01eada8eea1c94d6575/details",
-      "startAt": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ae9e10be94eae0f94746566",
-      "source": "limitless",
-      "sourceId": "6ae9e10be94eae0f94746566",
-      "name": "Zard-Pokénight #029",
-      "url": "https://play.limitlesstcg.com/tournament/6ae9e10be94eae0f94746566/details",
-      "startAt": "2026-12-02T22:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6afe320e2b9e244e6cee5287",
-      "source": "limitless",
-      "sourceId": "6afe320e2b9e244e6cee5287",
-      "name": "🇧🇷 Hit Challenge #67 EXPANDIDO | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6afe320e2b9e244e6cee5287/details",
-      "startAt": "2026-12-02T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0e0fbce0b5cca158bc13f3",
-      "source": "limitless",
-      "sourceId": "6b0e0fbce0b5cca158bc13f3",
-      "name": "💰 Domino Arena Rush | T 03 | Week 12 💰",
-      "url": "https://play.limitlesstcg.com/tournament/6b0e0fbce0b5cca158bc13f3/details",
-      "startAt": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b091224ada8eea1c94d39fe",
-      "source": "limitless",
-      "sourceId": "6b091224ada8eea1c94d39fe",
-      "name": "REFINE Winter Series Session 1: A Cold Wind Blows",
-      "url": "https://play.limitlesstcg.com/tournament/6b091224ada8eea1c94d39fe/details",
-      "startAt": "2026-12-03T00:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b07c60be0b5cca158bbdcd5",
-      "source": "limitless",
-      "sourceId": "6b07c60be0b5cca158bbdcd5",
-      "name": "Torneo de Expanded Semanal Fecha #2",
-      "url": "https://play.limitlesstcg.com/tournament/6b07c60be0b5cca158bbdcd5/details",
-      "startAt": "2026-12-03T02:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -155,6 +55,16 @@
       "name": "💥Plantel Battle #36 💥​100 CODES ✔️​ TOP 8",
       "url": "https://play.limitlesstcg.com/tournament/6b0f42aeada8eea1c94d71cb/details",
       "startAt": "2026-12-03T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b10cb63e0b5cca158bc298e",
+      "source": "limitless",
+      "sourceId": "6b10cb63e0b5cca158bc298e",
+      "name": "Heart of the Games Online Series - S1-10",
+      "url": "https://play.limitlesstcg.com/tournament/6b10cb63e0b5cca158bc298e/details",
+      "startAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -427,6 +337,16 @@
       "startAt": "2026-12-07T17:00:00.000Z"
     },
     {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b103735e0b5cca158bc2297",
+      "source": "limitless",
+      "sourceId": "6b103735e0b5cca158bc2297",
+      "name": "Holon Locals #55 (EU Friendly)",
+      "url": "https://play.limitlesstcg.com/tournament/6b103735e0b5cca158bc2297/details",
+      "startAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b0b514fada8eea1c94d51ab",
@@ -629,6 +549,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b0fbb62ada8eea1c94d754e",
+      "source": "limitless",
+      "sourceId": "6b0fbb62ada8eea1c94d754e",
+      "name": "Amyverse Bulk Box Battles #11 🧡 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b0fbb62ada8eea1c94d754e/details",
+      "startAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6ad41ed6115c12b73a5a69cd",
       "source": "limitless",
       "sourceId": "6ad41ed6115c12b73a5a69cd",
@@ -655,6 +585,16 @@
       "name": "Torneo Relámpago ⚡ #97 PTCG Live (25 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b03b1e9e0b5cca158bbb8d4/details",
       "startAt": "2026-12-09T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b110904e0b5cca158bc2ae7",
+      "source": "limitless",
+      "sourceId": "6b110904e0b5cca158bc2ae7",
+      "name": "Amyverse PTCG Live Weekly #25 💛 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b110904e0b5cca158bc2ae7/details",
+      "startAt": "2026-12-09T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -767,6 +707,16 @@
       "startAt": "2026-12-14T01:00:00.000Z"
     },
     {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b103751e0b5cca158bc2298",
+      "source": "limitless",
+      "sourceId": "6b103751e0b5cca158bc2298",
+      "name": "Holon Locals #56 (EU Friendly)",
+      "url": "https://play.limitlesstcg.com/tournament/6b103751e0b5cca158bc2298/details",
+      "startAt": "2026-12-14T18:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6aad84a3f127b1b52c27c300",
@@ -817,6 +767,16 @@
       "startAt": "2026-12-18T01:30:00.000Z"
     },
     {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b103787e0b5cca158bc2299",
+      "source": "limitless",
+      "sourceId": "6b103787e0b5cca158bc2299",
+      "name": "Holon Locals #57 (US Friendly)",
+      "url": "https://play.limitlesstcg.com/tournament/6b103787e0b5cca158bc2299/details",
+      "startAt": "2026-12-18T03:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6ac08812245696afb3514d80",
@@ -865,6 +825,16 @@
       "name": "DECEMBER SUN & MOON COOKOFF ($145 PRIZE POOL)",
       "url": "https://play.limitlesstcg.com/tournament/6b0c3636ada8eea1c94d575d/details",
       "startAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b1037aaada8eea1c94d771c",
+      "source": "limitless",
+      "sourceId": "6b1037aaada8eea1c94d771c",
+      "name": "Holon Locals #58 (EU Friendly)",
+      "url": "https://play.limitlesstcg.com/tournament/6b1037aaada8eea1c94d771c/details",
+      "startAt": "2026-12-21T18:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -945,6 +915,16 @@
       "name": "Pokemon TCG TOPDECK LEAGUE Hoenn — Finals",
       "url": "https://play.limitlesstcg.com/tournament/6a7c9e942b308b6067b52125/details",
       "startAt": "2026-12-27T10:00:00.000Z"
+    },
+    {
+      "format": "EX Series (RS–PK)",
+      "platform": "SIM",
+      "id": "limitless:6b1037eaada8eea1c94d771f",
+      "source": "limitless",
+      "sourceId": "6b1037eaada8eea1c94d771f",
+      "name": "The Holon Open - December",
+      "url": "https://play.limitlesstcg.com/tournament/6b1037eaada8eea1c94d771f/details",
+      "startAt": "2026-12-27T17:00:00.000Z"
     },
     {
       "format": "Standard",
