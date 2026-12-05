@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T01:21:02.555Z",
+  "generatedAt": "2026-12-05T11:09:44.918Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b0ed2b8ada8eea1c94d6d75",
-      "source": "limitless",
-      "sourceId": "6b0ed2b8ada8eea1c94d6d75",
-      "name": "TurboBlaze Trials GLC Series - Season 2 Week 14",
-      "url": "https://play.limitlesstcg.com/tournament/6b0ed2b8ada8eea1c94d6d75/details",
-      "startAt": "2026-12-05T01:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -125,6 +115,16 @@
       "name": "FINISTERRAE SERIES TCG #6",
       "url": "https://play.limitlesstcg.com/tournament/6acbff978a8383117e3e9c98/details",
       "startAt": "2026-12-06T15:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": null,
+      "id": "limitless:6b1371e77af758ea4ced0878",
+      "source": "limitless",
+      "sourceId": "6b1371e77af758ea4ced0878",
+      "name": "The Wild Area TCGL Expanded #2",
+      "url": "https://play.limitlesstcg.com/tournament/6b1371e77af758ea4ced0878/details",
+      "startAt": "2026-12-06T21:00:00.000Z"
     },
     {
       "format": "Standard",
