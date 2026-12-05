@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T11:09:44.918Z",
+  "generatedAt": "2026-12-05T20:52:56.571Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0f08bcada8eea1c94d6e75",
-      "source": "limitless",
-      "sourceId": "6b0f08bcada8eea1c94d6e75",
-      "name": "SEASAC League Challenge #50 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b0f08bcada8eea1c94d6e75/details",
-      "startAt": "2026-12-05T11:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b12ce5fe0b5cca158bc396e",
-      "source": "limitless",
-      "sourceId": "6b12ce5fe0b5cca158bc396e",
-      "name": "Expanded Tourney #1 (Open)",
-      "url": "https://play.limitlesstcg.com/tournament/6b12ce5fe0b5cca158bc396e/details",
-      "startAt": "2026-12-05T14:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0a0260e0b5cca158bbefd3",
-      "source": "limitless",
-      "sourceId": "6b0a0260e0b5cca158bbefd3",
-      "name": "🇧🇷 Hit Challenge #77 BANLIST | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b0a0260e0b5cca158bbefd3/details",
-      "startAt": "2026-12-05T18:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "CAM",
@@ -89,6 +59,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b145bbc7af758ea4ced117a",
+      "source": "limitless",
+      "sourceId": "6b145bbc7af758ea4ced117a",
+      "name": "YHT Pokémon TCG League",
+      "url": "https://play.limitlesstcg.com/tournament/6b145bbc7af758ea4ced117a/details",
+      "startAt": "2026-12-06T07:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0d4e73e0b5cca158bc09ef",
       "source": "limitless",
       "sourceId": "6b0d4e73e0b5cca158bc09ef",
@@ -118,7 +98,7 @@
     },
     {
       "format": "Expanded",
-      "platform": null,
+      "platform": "PTCGL",
       "id": "limitless:6b1371e77af758ea4ced0878",
       "source": "limitless",
       "sourceId": "6b1371e77af758ea4ced0878",
@@ -359,6 +339,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b14220c7af758ea4ced0e38",
+      "source": "limitless",
+      "sourceId": "6b14220c7af758ea4ced0e38",
+      "name": "🇧🇷 Hit Challenge #78 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b14220c7af758ea4ced0e38/details",
+      "startAt": "2026-12-07T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0dec8eada8eea1c94d669f",
       "source": "limitless",
       "sourceId": "6b0dec8eada8eea1c94d669f",
@@ -479,6 +469,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1427d575e96b8a5f61fe61",
+      "source": "limitless",
+      "sourceId": "6b1427d575e96b8a5f61fe61",
+      "name": "🇧🇷 Hit Challenge #79 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1427d575e96b8a5f61fe61/details",
+      "startAt": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b130055ada8eea1c94d904d",
       "source": "limitless",
       "sourceId": "6b130055ada8eea1c94d904d",
@@ -495,6 +495,16 @@
       "name": "⚗️🔥PokéKhemistry TURBO Thursday",
       "url": "https://play.limitlesstcg.com/tournament/6b1128e6e0b5cca158bc2b21/details",
       "startAt": "2026-12-10T18:15:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1426b875e96b8a5f61fe59",
+      "source": "limitless",
+      "sourceId": "6b1426b875e96b8a5f61fe59",
+      "name": "🇧🇷 Hit League #8 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1426b875e96b8a5f61fe59/details",
+      "startAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -539,6 +549,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b14283e7af758ea4ced0e9e",
+      "source": "limitless",
+      "sourceId": "6b14283e7af758ea4ced0e9e",
+      "name": "🇧🇷 Hit Challenge #80 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b14283e7af758ea4ced0e9e/details",
+      "startAt": "2026-12-11T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134cc8e0b5cca158bc4044",
       "source": "limitless",
       "sourceId": "6b134cc8e0b5cca158bc4044",
@@ -577,6 +597,16 @@
       "startAt": "2026-12-12T18:00:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1429827af758ea4ced0ea9",
+      "source": "limitless",
+      "sourceId": "6b1429827af758ea4ced0ea9",
+      "name": "🇧🇷 Hit Challenge #81 BANLIST | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1429827af758ea4ced0ea9/details",
+      "startAt": "2026-12-12T18:00:00.000Z"
+    },
+    {
       "format": "EX Series (RS–PK)",
       "platform": "SIM",
       "id": "limitless:6ae2d5c380a8f79408d20aa9",
@@ -585,6 +615,16 @@
       "name": "Surprise! Rocket Battle",
       "url": "https://play.limitlesstcg.com/tournament/6ae2d5c380a8f79408d20aa9/details",
       "startAt": "2026-12-12T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b143d4575e96b8a5f61ff5d",
+      "source": "limitless",
+      "sourceId": "6b143d4575e96b8a5f61ff5d",
+      "name": "Pokemon TCG Lounge: Dragapult-less Tournament",
+      "url": "https://play.limitlesstcg.com/tournament/6b143d4575e96b8a5f61ff5d/details",
+      "startAt": "2026-12-13T01:00:00.000Z"
     },
     {
       "format": "Standard",
