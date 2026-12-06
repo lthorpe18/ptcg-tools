@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:28:15.979Z",
+  "generatedAt": "2026-12-06T13:56:08.848Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b145bbc7af758ea4ced117a",
-      "source": "limitless",
-      "sourceId": "6b145bbc7af758ea4ced117a",
-      "name": "YHT Pokémon TCG League",
-      "url": "https://play.limitlesstcg.com/tournament/6b145bbc7af758ea4ced117a/details",
-      "startAt": "2026-12-06T07:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0d4e73e0b5cca158bc09ef",
-      "source": "limitless",
-      "sourceId": "6b0d4e73e0b5cca158bc09ef",
-      "name": "OCE Sunday Scrims 2",
-      "url": "https://play.limitlesstcg.com/tournament/6b0d4e73e0b5cca158bc09ef/details",
-      "startAt": "2026-12-06T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0f0c87ada8eea1c94d6eba",
-      "source": "limitless",
-      "sourceId": "6b0f0c87ada8eea1c94d6eba",
-      "name": "SEASAC League Challenge #51 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b0f0c87ada8eea1c94d6eba/details",
-      "startAt": "2026-12-06T11:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -55,6 +25,16 @@
       "name": "Monster Collectibles After Hours season 2 #7",
       "url": "https://play.limitlesstcg.com/tournament/6b14a0e27af758ea4ced1456/details",
       "startAt": "2026-12-06T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b15691275e96b8a5f620975",
+      "source": "limitless",
+      "sourceId": "6b15691275e96b8a5f620975",
+      "name": "Redraftowa Liga Pokemon TCG - 06.12.2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b15691275e96b8a5f620975/details",
+      "startAt": "2026-12-06T19:00:00.000Z"
     },
     {
       "format": "Expanded",
@@ -369,6 +349,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b14da7275e96b8a5f620642",
+      "source": "limitless",
+      "sourceId": "6b14da7275e96b8a5f620642",
+      "name": "SEASAC League Challenge #52 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b14da7275e96b8a5f620642/details",
+      "startAt": "2026-12-08T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0fbb62ada8eea1c94d754e",
       "source": "limitless",
       "sourceId": "6b0fbb62ada8eea1c94d754e",
@@ -409,6 +399,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b14da9b75e96b8a5f620643",
+      "source": "limitless",
+      "sourceId": "6b14da9b75e96b8a5f620643",
+      "name": "SEASAC League Challenge #53 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b14da9b75e96b8a5f620643/details",
+      "startAt": "2026-12-09T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b110904e0b5cca158bc2ae7",
       "source": "limitless",
       "sourceId": "6b110904e0b5cca158bc2ae7",
@@ -435,6 +435,16 @@
       "name": "🇧🇷 Hit Challenge #79 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b1427d575e96b8a5f61fe61/details",
       "startAt": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b14dad075e96b8a5f620644",
+      "source": "limitless",
+      "sourceId": "6b14dad075e96b8a5f620644",
+      "name": "SEASAC League Challenge #54 (SEASON 6) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b14dad075e96b8a5f620644/details",
+      "startAt": "2026-12-10T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -505,6 +515,16 @@
       "name": "Oceania Open! | Season 4 - Week 10",
       "url": "https://play.limitlesstcg.com/tournament/6ac087fb245696afb3514d7f/details",
       "startAt": "2026-12-11T08:30:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b15315175e96b8a5f6207a4",
+      "source": "limitless",
+      "sourceId": "6b15315175e96b8a5f6207a4",
+      "name": "Expanded Showroom - PTCGL Expanded #3",
+      "url": "https://play.limitlesstcg.com/tournament/6b15315175e96b8a5f6207a4/details",
+      "startAt": "2026-12-11T13:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -604,6 +624,16 @@
       "sourceId": "6b143d4575e96b8a5f61ff5d",
       "name": "Pokemon TCG Lounge: Dragapult-less Tournament",
       "url": "https://play.limitlesstcg.com/tournament/6b143d4575e96b8a5f61ff5d/details",
+      "startAt": "2026-12-13T01:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b14ebb775e96b8a5f620685",
+      "source": "limitless",
+      "sourceId": "6b14ebb775e96b8a5f620685",
+      "name": "Amyverse GLC Gatherings #19 💚 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b14ebb775e96b8a5f620685/details",
       "startAt": "2026-12-13T01:00:00.000Z"
     },
     {
