@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T22:03:26.446Z",
+  "generatedAt": "2026-12-07T03:47:51.538Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0cf908ada8eea1c94d5df2",
-      "source": "limitless",
-      "sourceId": "6b0cf908ada8eea1c94d5df2",
-      "name": "Sisterhood Showdown #4 💗 Girls & Enbies!",
-      "url": "https://play.limitlesstcg.com/tournament/6b0cf908ada8eea1c94d5df2/details",
-      "startAt": "2026-12-07T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0ef167e0b5cca158bc19f1",
-      "source": "limitless",
-      "sourceId": "6b0ef167e0b5cca158bc19f1",
-      "name": "Rare Candy Club Showdown #55 DELTA REIGN LEGAL",
-      "url": "https://play.limitlesstcg.com/tournament/6b0ef167e0b5cca158bc19f1/details",
-      "startAt": "2026-12-07T01:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -65,6 +45,16 @@
       "name": "Holon Locals #55 (EU Friendly)",
       "url": "https://play.limitlesstcg.com/tournament/6b103735e0b5cca158bc2297/details",
       "startAt": "2026-12-07T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b15fabc13afd1a674545c32",
+      "source": "limitless",
+      "sourceId": "6b15fabc13afd1a674545c32",
+      "name": "Pumpkaweekly",
+      "url": "https://play.limitlesstcg.com/tournament/6b15fabc13afd1a674545c32/details",
+      "startAt": "2026-12-07T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -279,6 +269,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b16222110f9412be58b79fa",
+      "source": "limitless",
+      "sourceId": "6b16222110f9412be58b79fa",
+      "name": "🆓 Domino Arena Free | T 03 | Week 13 [CL]",
+      "url": "https://play.limitlesstcg.com/tournament/6b16222110f9412be58b79fa/details",
+      "startAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6aad8479f127b1b52c27c2ff",
       "source": "limitless",
       "sourceId": "6aad8479f127b1b52c27c2ff",
@@ -359,6 +359,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b15f58910f9412be58b76e6",
+      "source": "limitless",
+      "sourceId": "6b15f58910f9412be58b76e6",
+      "name": "LastPrize Series S4 #11",
+      "url": "https://play.limitlesstcg.com/tournament/6b15f58910f9412be58b76e6/details",
+      "startAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b03b1e9e0b5cca158bbb8d4",
       "source": "limitless",
       "sourceId": "6b03b1e9e0b5cca158bbb8d4",
@@ -405,6 +415,16 @@
       "name": "🇧🇷 Hit Challenge #79 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b1427d575e96b8a5f61fe61/details",
       "startAt": "2026-12-09T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b16228010f9412be58b79fd",
+      "source": "limitless",
+      "sourceId": "6b16228010f9412be58b79fd",
+      "name": "🏆 Domino Arena Cup| T 03 | Week 13 [CL]",
+      "url": "https://play.limitlesstcg.com/tournament/6b16228010f9412be58b79fd/details",
+      "startAt": "2026-12-10T00:00:00.000Z"
     },
     {
       "format": "Standard",
