@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T05:25:29.256Z",
+  "generatedAt": "2026-12-08T19:02:57.417Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b14da7275e96b8a5f620642",
-      "source": "limitless",
-      "sourceId": "6b14da7275e96b8a5f620642",
-      "name": "SEASAC League Challenge #53 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b14da7275e96b8a5f620642/details",
-      "startAt": "2026-12-08T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0fbb62ada8eea1c94d754e",
-      "source": "limitless",
-      "sourceId": "6b0fbb62ada8eea1c94d754e",
-      "name": "Amyverse Bulk Box Battles #11 🧡 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b0fbb62ada8eea1c94d754e/details",
-      "startAt": "2026-12-08T18:00:00.000Z"
-    },
     {
       "format": null,
       "platform": "PTCGL",
@@ -327,6 +307,16 @@
       "startAt": "2026-12-12T00:30:00.000Z"
     },
     {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b181c8f13afd1a674546bef",
+      "source": "limitless",
+      "sourceId": "6b181c8f13afd1a674546bef",
+      "name": "TurboBlaze Trials GLC Series - Season 2 Week 15",
+      "url": "https://play.limitlesstcg.com/tournament/6b181c8f13afd1a674546bef/details",
+      "startAt": "2026-12-12T01:30:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6affe6e5e0b5cca158bb96c0",
@@ -345,6 +335,16 @@
       "name": "SEASAC World Championships | $15 PRIZE",
       "url": "https://play.limitlesstcg.com/tournament/6b16af5010f9412be58b7c42/details",
       "startAt": "2026-12-12T11:30:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b18217c13afd1a674546c03",
+      "source": "limitless",
+      "sourceId": "6b18217c13afd1a674546c03",
+      "name": "TurboBlaze Presents: The Saturday Special #6",
+      "url": "https://play.limitlesstcg.com/tournament/6b18217c13afd1a674546c03/details",
+      "startAt": "2026-12-12T17:30:00.000Z"
     },
     {
       "format": null,
@@ -494,6 +494,16 @@
       "sourceId": "6b104228e0b5cca158bc22c9",
       "name": "Wizards Collection | Road to JHB | TCG #02",
       "url": "https://play.limitlesstcg.com/tournament/6b104228e0b5cca158bc22c9/details",
+      "startAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b18065d13afd1a674546b6c",
+      "source": "limitless",
+      "sourceId": "6b18065d13afd1a674546b6c",
+      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+      "url": "https://play.limitlesstcg.com/tournament/6b18065d13afd1a674546b6c/details",
       "startAt": "2026-12-14T17:00:00.000Z"
     },
     {
