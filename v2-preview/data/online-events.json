@@ -1,61 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T05:01:56.703Z",
+  "generatedAt": "2026-12-09T21:41:28.324Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b14da9b75e96b8a5f620643",
-      "source": "limitless",
-      "sourceId": "6b14da9b75e96b8a5f620643",
-      "name": "SEASAC League Challenge #54 (SEASON 6) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b14da9b75e96b8a5f620643/details",
-      "startAt": "2026-12-09T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b07135ce0b5cca158bbd349",
-      "source": "limitless",
-      "sourceId": "6b07135ce0b5cca158bbd349",
-      "name": "V1 Delta Reign Online Tournament #3",
-      "url": "https://play.limitlesstcg.com/tournament/6b07135ce0b5cca158bbd349/details",
-      "startAt": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16eb9410f9412be58b7e0f",
-      "source": "limitless",
-      "sourceId": "6b16eb9410f9412be58b7e0f",
-      "name": "Team Corna Weekly December's #2",
-      "url": "https://play.limitlesstcg.com/tournament/6b16eb9410f9412be58b7e0f/details",
-      "startAt": "2026-12-09T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b110904e0b5cca158bc2ae7",
-      "source": "limitless",
-      "sourceId": "6b110904e0b5cca158bc2ae7",
-      "name": "Amyverse PTCG Live Weekly #25 💛 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b110904e0b5cca158bc2ae7/details",
-      "startAt": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b11bd08e0b5cca158bc2ef5",
-      "source": "limitless",
-      "sourceId": "6b11bd08e0b5cca158bc2ef5",
-      "name": "21° Torneo del circuito CarroTCG/Prof. Fili",
-      "url": "https://play.limitlesstcg.com/tournament/6b11bd08e0b5cca158bc2ef5/details",
-      "startAt": "2026-12-09T20:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -129,6 +79,26 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b192adf10f9412be58b9020",
+      "source": "limitless",
+      "sourceId": "6b192adf10f9412be58b9020",
+      "name": "ASRcristiano # 210 -60 codes- Road to Birmingham!",
+      "url": "https://play.limitlesstcg.com/tournament/6b192adf10f9412be58b9020/details",
+      "startAt": "2026-12-10T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b197d2213afd1a674547539",
+      "source": "limitless",
+      "sourceId": "6b197d2213afd1a674547539",
+      "name": "💥Plantel Battle #37 💥​100 CODES ✔️​ TOP 8",
+      "url": "https://play.limitlesstcg.com/tournament/6b197d2213afd1a674547539/details",
+      "startAt": "2026-12-10T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1426b875e96b8a5f61fe59",
       "source": "limitless",
       "sourceId": "6b1426b875e96b8a5f61fe59",
@@ -165,6 +135,16 @@
       "name": "Rare Candy Club Blitz #14 DELTA REIGN LEGAL",
       "url": "https://play.limitlesstcg.com/tournament/6b147a6d75e96b8a5f620270/details",
       "startAt": "2026-12-11T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b19886e10f9412be58b9268",
+      "source": "limitless",
+      "sourceId": "6b19886e10f9412be58b9268",
+      "name": "Mega Jueves 25",
+      "url": "https://play.limitlesstcg.com/tournament/6b19886e10f9412be58b9268/details",
+      "startAt": "2026-12-11T01:10:00.000Z"
     },
     {
       "format": "Standard",
@@ -215,6 +195,26 @@
       "name": "Nightshades Friday Challenge 10 (25 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6aa2d2cbab080c8c95800255/details",
       "startAt": "2026-12-11T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b197ae813afd1a67454752d",
+      "source": "limitless",
+      "sourceId": "6b197ae813afd1a67454752d",
+      "name": "Le tournoi des Fiaros - 11.12.2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b197ae813afd1a67454752d/details",
+      "startAt": "2026-12-11T19:45:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b192afa13afd1a674547394",
+      "source": "limitless",
+      "sourceId": "6b192afa13afd1a674547394",
+      "name": "ASRcristiano # 211 -60 codes- Road to Birmingham!",
+      "url": "https://play.limitlesstcg.com/tournament/6b192afa13afd1a674547394/details",
+      "startAt": "2026-12-11T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -285,6 +285,16 @@
       "name": "SEASAC World Championships | $15 PRIZE",
       "url": "https://play.limitlesstcg.com/tournament/6b16af5010f9412be58b7c42/details",
       "startAt": "2026-12-12T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6ae813feae67092a4074110d",
+      "source": "limitless",
+      "sourceId": "6ae813feae67092a4074110d",
+      "name": "Rodeo Roundup by AshlasWRLD|Sealed Product Prizes",
+      "url": "https://play.limitlesstcg.com/tournament/6ae813feae67092a4074110d/details",
+      "startAt": "2026-12-12T15:00:00.000Z"
     },
     {
       "format": null,
@@ -417,6 +427,16 @@
       "startAt": "2026-12-13T18:00:00.000Z"
     },
     {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6ae1358022fd412b92a4e52b",
+      "source": "limitless",
+      "sourceId": "6ae1358022fd412b92a4e52b",
+      "name": "The Seville Series - £80 Prize Pool - SVI-ASC",
+      "url": "https://play.limitlesstcg.com/tournament/6ae1358022fd412b92a4e52b/details",
+      "startAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b03b278ada8eea1c94d09b1",
@@ -529,6 +549,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b198fde13afd1a6745475a1",
+      "source": "limitless",
+      "sourceId": "6b198fde13afd1a6745475a1",
+      "name": "Amyverse Bulk Box Battles #12 🧡 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b198fde13afd1a6745475a1/details",
+      "startAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0713bce0b5cca158bbd34d",
       "source": "limitless",
       "sourceId": "6b0713bce0b5cca158bbd34d",
@@ -565,6 +595,16 @@
       "name": "⚗️🔥PokéKhemistry TURBO Thursday",
       "url": "https://play.limitlesstcg.com/tournament/6b11addbe0b5cca158bc2e1d/details",
       "startAt": "2026-12-17T18:15:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b19838513afd1a674547551",
+      "source": "limitless",
+      "sourceId": "6b19838513afd1a674547551",
+      "name": "22° Torneo del circuito CarroTCG/Prof. Fili",
+      "url": "https://play.limitlesstcg.com/tournament/6b19838513afd1a674547551/details",
+      "startAt": "2026-12-17T20:30:00.000Z"
     },
     {
       "format": "Standard",
