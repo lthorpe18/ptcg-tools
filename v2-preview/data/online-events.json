@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T21:41:28.324Z",
+  "generatedAt": "2026-12-10T10:47:50.708Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b173a9b13afd1a674546534",
-      "source": "limitless",
-      "sourceId": "6b173a9b13afd1a674546534",
-      "name": "Zard-Pokénight #030",
-      "url": "https://play.limitlesstcg.com/tournament/6b173a9b13afd1a674546534/details",
-      "startAt": "2026-12-09T22:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1427d575e96b8a5f61fe61",
-      "source": "limitless",
-      "sourceId": "6b1427d575e96b8a5f61fe61",
-      "name": "🇧🇷 Hit Challenge #79 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b1427d575e96b8a5f61fe61/details",
-      "startAt": "2026-12-09T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16228010f9412be58b79fd",
-      "source": "limitless",
-      "sourceId": "6b16228010f9412be58b79fd",
-      "name": "🏆 Domino Arena Cup| T 03 | Week 13 [CL]",
-      "url": "https://play.limitlesstcg.com/tournament/6b16228010f9412be58b79fd/details",
-      "startAt": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16e85a10f9412be58b7dec",
-      "source": "limitless",
-      "sourceId": "6b16e85a10f9412be58b7dec",
-      "name": "REFINE Winter Series Session 2: Happy Honda Days",
-      "url": "https://play.limitlesstcg.com/tournament/6b16e85a10f9412be58b7dec/details",
-      "startAt": "2026-12-10T00:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -579,12 +539,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1a03e810f9412be58b9a23",
+      "source": "limitless",
+      "sourceId": "6b1a03e810f9412be58b9a23",
+      "name": "Amyverse PTCG Live Weekly #26 💛 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b1a03e810f9412be58b9a23/details",
+      "startAt": "2026-12-16T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b13243ce0b5cca158bc3ece",
       "source": "limitless",
       "sourceId": "6b13243ce0b5cca158bc3ece",
       "name": "Underground Live Starslight B’Day Bash [$50]",
       "url": "https://play.limitlesstcg.com/tournament/6b13243ce0b5cca158bc3ece/details",
       "startAt": "2026-12-16T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1a203810f9412be58b9b1e",
+      "source": "limitless",
+      "sourceId": "6b1a203810f9412be58b9b1e",
+      "name": "REFINE Winter Series Session 3: Toyotathon",
+      "url": "https://play.limitlesstcg.com/tournament/6b1a203810f9412be58b9b1e/details",
+      "startAt": "2026-12-17T00:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -1185,6 +1165,16 @@
       "name": "RDG! World Championships",
       "url": "https://play.limitlesstcg.com/tournament/6a6909af937230b102d47bf7/details",
       "startAt": "2027-08-15T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6af3c6a600d53a11f5b90ca0",
+      "source": "limitless",
+      "sourceId": "6af3c6a600d53a11f5b90ca0",
+      "name": "Dolly's Niagara Cards & Collectibles",
+      "url": "https://play.limitlesstcg.com/tournament/6af3c6a600d53a11f5b90ca0/details",
+      "startAt": "2027-10-31T23:00:00.000Z"
     }
   ]
 }
