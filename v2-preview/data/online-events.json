@@ -1,91 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T06:08:53.270Z",
+  "generatedAt": "2026-12-11T23:54:58.703Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac087fb245696afb3514d7f",
-      "source": "limitless",
-      "sourceId": "6ac087fb245696afb3514d7f",
-      "name": "Oceania Open! | Season 4 - Week 10",
-      "url": "https://play.limitlesstcg.com/tournament/6ac087fb245696afb3514d7f/details",
-      "startAt": "2026-12-11T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16af2110f9412be58b7c41",
-      "source": "limitless",
-      "sourceId": "6b16af2110f9412be58b7c41",
-      "name": "SEASAC World Championships Qualifiers | $15 PRIZE",
-      "url": "https://play.limitlesstcg.com/tournament/6b16af2110f9412be58b7c41/details",
-      "startAt": "2026-12-11T11:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b15315175e96b8a5f6207a4",
-      "source": "limitless",
-      "sourceId": "6b15315175e96b8a5f6207a4",
-      "name": "Expanded Showroom - PTCGL Expanded #3",
-      "url": "https://play.limitlesstcg.com/tournament/6b15315175e96b8a5f6207a4/details",
-      "startAt": "2026-12-11T13:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6aa2d2cbab080c8c95800255",
-      "source": "limitless",
-      "sourceId": "6aa2d2cbab080c8c95800255",
-      "name": "Nightshades Friday Challenge 10 (25 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6aa2d2cbab080c8c95800255/details",
-      "startAt": "2026-12-11T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b197ae813afd1a67454752d",
-      "source": "limitless",
-      "sourceId": "6b197ae813afd1a67454752d",
-      "name": "Le tournoi des Fiaros - 11.12.2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b197ae813afd1a67454752d/details",
-      "startAt": "2026-12-11T19:45:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b192afa13afd1a674547394",
-      "source": "limitless",
-      "sourceId": "6b192afa13afd1a674547394",
-      "name": "ASRcristiano # 211 -60 codes- Road to Birmingham!",
-      "url": "https://play.limitlesstcg.com/tournament/6b192afa13afd1a674547394/details",
-      "startAt": "2026-12-11T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b14283e7af758ea4ced0e9e",
-      "source": "limitless",
-      "sourceId": "6b14283e7af758ea4ced0e9e",
-      "name": "🇧🇷 Hit Challenge #80 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b14283e7af758ea4ced0e9e/details",
-      "startAt": "2026-12-11T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "CAM",
-      "id": "limitless:6b148c237af758ea4ced130a",
-      "source": "limitless",
-      "sourceId": "6b148c237af758ea4ced130a",
-      "name": "Amyverse Webcam Wonders #36 💙 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b148c237af758ea4ced130a/details",
-      "startAt": "2026-12-11T23:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -99,11 +19,11 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b1b74be13afd1a67454864b",
+      "id": "limitless:6b1c6eaa0b0fde77631db98c",
       "source": "limitless",
-      "sourceId": "6b1b74be13afd1a67454864b",
-      "name": "Hideout TCG Friday Night PTCGL 100 CODES",
-      "url": "https://play.limitlesstcg.com/tournament/6b1b74be13afd1a67454864b/details",
+      "sourceId": "6b1c6eaa0b0fde77631db98c",
+      "name": "JustInBasil Online League - 11 December 2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b1c6eaa0b0fde77631db98c/details",
       "startAt": "2026-12-12T00:00:00.000Z"
     },
     {
@@ -139,11 +59,11 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6affe6e5e0b5cca158bb96c0",
+      "id": "limitless:lost-all-my-money",
       "source": "limitless",
-      "sourceId": "6affe6e5e0b5cca158bb96c0",
+      "sourceId": "lost-all-my-money",
       "name": "TOURNAMENT OF DOOM! LOST ALL MY MONEY!",
-      "url": "https://play.limitlesstcg.com/tournament/6affe6e5e0b5cca158bb96c0/details",
+      "url": "https://play.limitlesstcg.com/tournament/lost-all-my-money/details",
       "startAt": "2026-12-12T03:35:00.000Z"
     },
     {
@@ -155,6 +75,16 @@
       "name": "SEASAC World Championships | $15 PRIZE",
       "url": "https://play.limitlesstcg.com/tournament/6b16af5010f9412be58b7c42/details",
       "startAt": "2026-12-12T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1c20820b0fde77631db5e8",
+      "source": "limitless",
+      "sourceId": "6b1c20820b0fde77631db5e8",
+      "name": "Shinny Eevee Open #2",
+      "url": "https://play.limitlesstcg.com/tournament/6b1c20820b0fde77631db5e8/details",
+      "startAt": "2026-12-12T14:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -205,6 +135,16 @@
       "name": "Surprise! Eternal Tournament #39",
       "url": "https://play.limitlesstcg.com/tournament/6b17439310f9412be58b838e/details",
       "startAt": "2026-12-12T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1b74be13afd1a67454864b",
+      "source": "limitless",
+      "sourceId": "6b1b74be13afd1a67454864b",
+      "name": "Hideout TCG saturday Night Live PTCGL (100 CODES)",
+      "url": "https://play.limitlesstcg.com/tournament/6b1b74be13afd1a67454864b/details",
+      "startAt": "2026-12-12T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -332,7 +272,7 @@
       "id": "limitless:6b163dc213afd1a674545dbd",
       "source": "limitless",
       "sourceId": "6b163dc213afd1a674545dbd",
-      "name": "Rare Candy Club Showdown #56 DELTA REIGN LEGAL",
+      "name": "Rare Candy Club Showdown #56 (50 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b163dc213afd1a674545dbd/details",
       "startAt": "2026-12-14T01:00:00.000Z"
     },
@@ -405,6 +345,16 @@
       "name": "Nightshades Monday Cup 10 (75 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6aad84a3f127b1b52c27c300/details",
       "startAt": "2026-12-15T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1c55700b0fde77631db850",
+      "source": "limitless",
+      "sourceId": "6b1c55700b0fde77631db850",
+      "name": "Mega Lunes 26",
+      "url": "https://play.limitlesstcg.com/tournament/6b1c55700b0fde77631db850/details",
+      "startAt": "2026-12-15T01:10:00.000Z"
     },
     {
       "format": "Standard",
@@ -509,6 +459,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1c403b0b0fde77631db6e4",
+      "source": "limitless",
+      "sourceId": "6b1c403b0b0fde77631db6e4",
+      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+      "url": "https://play.limitlesstcg.com/tournament/6b1c403b0b0fde77631db6e4/details",
+      "startAt": "2026-12-17T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b11addbe0b5cca158bc2e1d",
       "source": "limitless",
       "sourceId": "6b11addbe0b5cca158bc2e1d",
@@ -578,6 +538,16 @@
     },
     {
       "format": "Standard",
+      "platform": "CAM",
+      "id": "limitless:6b148c237af758ea4ced130a",
+      "source": "limitless",
+      "sourceId": "6b148c237af758ea4ced130a",
+      "name": "Amyverse Webcam Wonders #36 💙 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b148c237af758ea4ced130a/details",
+      "startAt": "2026-12-18T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b134d4aada8eea1c94d94b3",
       "source": "limitless",
@@ -617,6 +587,16 @@
       "startAt": "2026-12-19T19:00:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6aad84dce905c1db68744645",
+      "source": "limitless",
+      "sourceId": "6aad84dce905c1db68744645",
+      "name": "Nightshades Season Finale (75 Codes)",
+      "url": "https://play.limitlesstcg.com/tournament/6aad84dce905c1db68744645/details",
+      "startAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
       "format": "EX Series (RS–PK)",
       "platform": "SIM",
       "id": "limitless:6b1037aaada8eea1c94d771c",
@@ -635,16 +615,6 @@
       "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134ae2ada8eea1c94d9496/details",
       "startAt": "2026-12-22T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6aad84dce905c1db68744645",
-      "source": "limitless",
-      "sourceId": "6aad84dce905c1db68744645",
-      "name": "Nightshades Monday Cup Season Finale (75 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6aad84dce905c1db68744645/details",
-      "startAt": "2026-12-22T01:00:00.000Z"
     },
     {
       "format": "Standard",
