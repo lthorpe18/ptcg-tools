@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T23:54:58.703Z",
+  "generatedAt": "2026-12-12T15:04:07.570Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -9,92 +9,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b134cc8e0b5cca158bc4044",
+      "id": "limitless:6b1c9e960b0fde77631dbbe9",
       "source": "limitless",
-      "sourceId": "6b134cc8e0b5cca158bc4044",
-      "name": "Elite Four Fridays (100 Code Card Prizing!!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b134cc8e0b5cca158bc4044/details",
-      "startAt": "2026-12-12T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1c6eaa0b0fde77631db98c",
-      "source": "limitless",
-      "sourceId": "6b1c6eaa0b0fde77631db98c",
-      "name": "JustInBasil Online League - 11 December 2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b1c6eaa0b0fde77631db98c/details",
-      "startAt": "2026-12-12T00:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6ac08e3b85920e4d253628af",
-      "source": "limitless",
-      "sourceId": "6ac08e3b85920e4d253628af",
-      "name": "Budget Build Battles! | Season 9 - Week 10",
-      "url": "https://play.limitlesstcg.com/tournament/6ac08e3b85920e4d253628af/details",
-      "startAt": "2026-12-12T00:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1b021b13afd1a67454817a",
-      "source": "limitless",
-      "sourceId": "6b1b021b13afd1a67454817a",
-      "name": "Torneo Online Alain Cards #16",
-      "url": "https://play.limitlesstcg.com/tournament/6b1b021b13afd1a67454817a/details",
-      "startAt": "2026-12-12T00:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b181c8f13afd1a674546bef",
-      "source": "limitless",
-      "sourceId": "6b181c8f13afd1a674546bef",
-      "name": "TurboBlaze Trials GLC Series - Season 2 Week 15",
-      "url": "https://play.limitlesstcg.com/tournament/6b181c8f13afd1a674546bef/details",
-      "startAt": "2026-12-12T01:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:lost-all-my-money",
-      "source": "limitless",
-      "sourceId": "lost-all-my-money",
-      "name": "TOURNAMENT OF DOOM! LOST ALL MY MONEY!",
-      "url": "https://play.limitlesstcg.com/tournament/lost-all-my-money/details",
-      "startAt": "2026-12-12T03:35:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16af5010f9412be58b7c42",
-      "source": "limitless",
-      "sourceId": "6b16af5010f9412be58b7c42",
-      "name": "SEASAC World Championships | $15 PRIZE",
-      "url": "https://play.limitlesstcg.com/tournament/6b16af5010f9412be58b7c42/details",
-      "startAt": "2026-12-12T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1c20820b0fde77631db5e8",
-      "source": "limitless",
-      "sourceId": "6b1c20820b0fde77631db5e8",
-      "name": "Shinny Eevee Open #2",
-      "url": "https://play.limitlesstcg.com/tournament/6b1c20820b0fde77631db5e8/details",
-      "startAt": "2026-12-12T14:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ae813feae67092a4074110d",
-      "source": "limitless",
-      "sourceId": "6ae813feae67092a4074110d",
-      "name": "Rodeo Roundup by AshlasWRLD|Sealed Product Prizes",
-      "url": "https://play.limitlesstcg.com/tournament/6ae813feae67092a4074110d/details",
-      "startAt": "2026-12-12T15:00:00.000Z"
+      "sourceId": "6b1c9e960b0fde77631dbbe9",
+      "name": "🐍 HAIL HYDRA 🐍 First Tournament (Test Run)",
+      "url": "https://play.limitlesstcg.com/tournament/6b1c9e960b0fde77631dbbe9/details",
+      "startAt": "2026-12-12T16:00:00.000Z"
     },
     {
       "format": null,
@@ -229,6 +149,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d4f8e0b0fde77631dc395",
+      "source": "limitless",
+      "sourceId": "6b1d4f8e0b0fde77631dc395",
+      "name": "SEASAC League Challenge #1 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d4f8e0b0fde77631dc395/details",
+      "startAt": "2026-12-13T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b16d76110f9412be58b7d34",
       "source": "limitless",
       "sourceId": "6b16d76110f9412be58b7d34",
@@ -275,6 +205,16 @@
       "name": "Rare Candy Club Showdown #56 (50 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b163dc213afd1a674545dbd/details",
       "startAt": "2026-12-14T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1d5029d3a8bbad636680ab",
+      "source": "limitless",
+      "sourceId": "6b1d5029d3a8bbad636680ab",
+      "name": "SEASAC League Challenge #2 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d5029d3a8bbad636680ab/details",
+      "startAt": "2026-12-14T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -379,6 +319,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d5091d3a8bbad636680b0",
+      "source": "limitless",
+      "sourceId": "6b1d5091d3a8bbad636680b0",
+      "name": "SEASAC League Challenge #3 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d5091d3a8bbad636680b0/details",
+      "startAt": "2026-12-15T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b16a54010f9412be58b7bff",
       "source": "limitless",
       "sourceId": "6b16a54010f9412be58b7bff",
@@ -429,6 +379,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d50a50b0fde77631dc399",
+      "source": "limitless",
+      "sourceId": "6b1d50a50b0fde77631dc399",
+      "name": "SEASAC League Challenge #4 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d50a50b0fde77631dc399/details",
+      "startAt": "2026-12-16T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1a03e810f9412be58b9a23",
       "source": "limitless",
       "sourceId": "6b1a03e810f9412be58b9a23",
@@ -455,6 +415,16 @@
       "name": "REFINE Winter Series Session 3: Toyotathon",
       "url": "https://play.limitlesstcg.com/tournament/6b1a203810f9412be58b9b1e/details",
       "startAt": "2026-12-17T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1d50b8d3a8bbad636680b1",
+      "source": "limitless",
+      "sourceId": "6b1d50b8d3a8bbad636680b1",
+      "name": "SEASAC League Challenge #5 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d50b8d3a8bbad636680b1/details",
+      "startAt": "2026-12-17T11:30:00.000Z"
     },
     {
       "format": "Standard",
