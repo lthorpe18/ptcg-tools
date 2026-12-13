@@ -1,141 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:04:07.570Z",
+  "generatedAt": "2026-12-13T06:36:49.372Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1c9e960b0fde77631dbbe9",
-      "source": "limitless",
-      "sourceId": "6b1c9e960b0fde77631dbbe9",
-      "name": "🐍 HAIL HYDRA 🐍 First Tournament (Test Run)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1c9e960b0fde77631dbbe9/details",
-      "startAt": "2026-12-12T16:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b18217c13afd1a674546c03",
-      "source": "limitless",
-      "sourceId": "6b18217c13afd1a674546c03",
-      "name": "TurboBlaze Presents: The Saturday Special #6",
-      "url": "https://play.limitlesstcg.com/tournament/6b18217c13afd1a674546c03/details",
-      "startAt": "2026-12-12T17:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "SIM",
-      "id": "limitless:6b041b07ada8eea1c94d0b94",
-      "source": "limitless",
-      "sourceId": "6b041b07ada8eea1c94d0b94",
-      "name": "Cube League Season 10 - RBM Cube - Dec'26",
-      "url": "https://play.limitlesstcg.com/tournament/6b041b07ada8eea1c94d0b94/details",
-      "startAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1429827af758ea4ced0ea9",
-      "source": "limitless",
-      "sourceId": "6b1429827af758ea4ced0ea9",
-      "name": "🇧🇷 Hit Challenge #81 BANLIST | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b1429827af758ea4ced0ea9/details",
-      "startAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": null,
-      "id": "limitless:6b17439310f9412be58b838e",
-      "source": "limitless",
-      "sourceId": "6b17439310f9412be58b838e",
-      "name": "Surprise! Eternal Tournament #39",
-      "url": "https://play.limitlesstcg.com/tournament/6b17439310f9412be58b838e/details",
-      "startAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1b74be13afd1a67454864b",
-      "source": "limitless",
-      "sourceId": "6b1b74be13afd1a67454864b",
-      "name": "Hideout TCG saturday Night Live PTCGL (100 CODES)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1b74be13afd1a67454864b/details",
-      "startAt": "2026-12-12T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "CAM",
-      "id": "limitless:6b168c6c10f9412be58b7b71",
-      "source": "limitless",
-      "sourceId": "6b168c6c10f9412be58b7b71",
-      "name": "⚡️Surge's TCG Vault Webcam Play!⚡️",
-      "url": "https://play.limitlesstcg.com/tournament/6b168c6c10f9412be58b7b71/details",
-      "startAt": "2026-12-12T21:00:00.000Z"
-    },
-    {
-      "format": "EX Series (RS–PK)",
-      "platform": "SIM",
-      "id": "limitless:6ae2d5c380a8f79408d20aa9",
-      "source": "limitless",
-      "sourceId": "6ae2d5c380a8f79408d20aa9",
-      "name": "Surprise! Rocket Battle",
-      "url": "https://play.limitlesstcg.com/tournament/6ae2d5c380a8f79408d20aa9/details",
-      "startAt": "2026-12-12T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b143d4575e96b8a5f61ff5d",
-      "source": "limitless",
-      "sourceId": "6b143d4575e96b8a5f61ff5d",
-      "name": "Pokemon TCG Lounge: Dragapult-less Tournament",
-      "url": "https://play.limitlesstcg.com/tournament/6b143d4575e96b8a5f61ff5d/details",
-      "startAt": "2026-12-13T01:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b14ebb775e96b8a5f620685",
-      "source": "limitless",
-      "sourceId": "6b14ebb775e96b8a5f620685",
-      "name": "Amyverse GLC Gatherings #19 💚 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b14ebb775e96b8a5f620685/details",
-      "startAt": "2026-12-13T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b15c0f213afd1a674545aa8",
-      "source": "limitless",
-      "sourceId": "6b15c0f213afd1a674545aa8",
-      "name": "Rotom Rivals #3",
-      "url": "https://play.limitlesstcg.com/tournament/6b15c0f213afd1a674545aa8/details",
-      "startAt": "2026-12-13T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6a690411937230b102d47bb2",
-      "source": "limitless",
-      "sourceId": "6a690411937230b102d47bb2",
-      "name": "RDG! December Open Qualifier",
-      "url": "https://play.limitlesstcg.com/tournament/6a690411937230b102d47bb2/details",
-      "startAt": "2026-12-13T01:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b105dfdada8eea1c94d784a",
-      "source": "limitless",
-      "sourceId": "6b105dfdada8eea1c94d784a",
-      "name": "ICS All India Online Tournament",
-      "url": "https://play.limitlesstcg.com/tournament/6b105dfdada8eea1c94d784a/details",
-      "startAt": "2026-12-13T05:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -167,6 +37,16 @@
       "startAt": "2026-12-13T13:00:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1daf8f0b0fde77631dc8ec",
+      "source": "limitless",
+      "sourceId": "6b1daf8f0b0fde77631dc8ec",
+      "name": "Assault 4 - Sponsored by Hide N Sneak Discord",
+      "url": "https://play.limitlesstcg.com/tournament/6b1daf8f0b0fde77631dc8ec/details",
+      "startAt": "2026-12-13T13:00:00.000Z"
+    },
+    {
       "format": null,
       "platform": null,
       "id": "limitless:6b1743c210f9412be58b838f",
@@ -185,6 +65,16 @@
       "name": "The Seville Series - £80 Prize Pool - SVI-ASC",
       "url": "https://play.limitlesstcg.com/tournament/6ae1358022fd412b92a4e52b/details",
       "startAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1d81fdd3a8bbad63668367",
+      "source": "limitless",
+      "sourceId": "6b1d81fdd3a8bbad63668367",
+      "name": "🐍 HAIL HYDRA 🐍 Dragapult-less tournament!",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d81fdd3a8bbad63668367/details",
+      "startAt": "2026-12-13T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -249,12 +139,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d99e5d3a8bbad636684c4",
+      "source": "limitless",
+      "sourceId": "6b1d99e5d3a8bbad636684c4",
+      "name": "🇧🇷 Hit Challenge #82 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d99e5d3a8bbad636684c4/details",
+      "startAt": "2026-12-14T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b171bcf10f9412be58b811e",
       "source": "limitless",
       "sourceId": "6b171bcf10f9412be58b811e",
       "name": "Sunny's Weekly #286 Houndoomsday!",
       "url": "https://play.limitlesstcg.com/tournament/6b171bcf10f9412be58b811e/details",
       "startAt": "2026-12-14T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b12a490e0b5cca158bc36f1",
+      "source": "limitless",
+      "sourceId": "6b12a490e0b5cca158bc36f1",
+      "name": "TCG Live: 6to Torneo Express",
+      "url": "https://play.limitlesstcg.com/tournament/6b12a490e0b5cca158bc36f1/details",
+      "startAt": "2026-12-14T23:40:00.000Z"
     },
     {
       "format": "Standard",
@@ -349,6 +259,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d9c78d3a8bbad636684e4",
+      "source": "limitless",
+      "sourceId": "6b1d9c78d3a8bbad636684e4",
+      "name": "🇧🇷 Hit Challenge #83 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d9c78d3a8bbad636684e4/details",
+      "startAt": "2026-12-15T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0713bce0b5cca158bbd34d",
       "source": "limitless",
       "sourceId": "6b0713bce0b5cca158bbd34d",
@@ -409,6 +329,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d9e320b0fde77631dc7eb",
+      "source": "limitless",
+      "sourceId": "6b1d9e320b0fde77631dc7eb",
+      "name": "🇧🇷 Hit Challenge #84 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d9e320b0fde77631dc7eb/details",
+      "startAt": "2026-12-16T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1a203810f9412be58b9b1e",
       "source": "limitless",
       "sourceId": "6b1a203810f9412be58b9b1e",
@@ -455,6 +385,26 @@
       "name": "22° Torneo del circuito CarroTCG/Prof. Fili",
       "url": "https://play.limitlesstcg.com/tournament/6b19838513afd1a674547551/details",
       "startAt": "2026-12-17T20:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1d9e86d3a8bbad636684ef",
+      "source": "limitless",
+      "sourceId": "6b1d9e86d3a8bbad636684ef",
+      "name": "🇧🇷 Hit Challenge #85 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d9e86d3a8bbad636684ef/details",
+      "startAt": "2026-12-17T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1ded73d3a8bbad63668810",
+      "source": "limitless",
+      "sourceId": "6b1ded73d3a8bbad63668810",
+      "name": "Rare Candy Club Blitz #14",
+      "url": "https://play.limitlesstcg.com/tournament/6b1ded73d3a8bbad63668810/details",
+      "startAt": "2026-12-18T01:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -519,6 +469,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1d9ed8d3a8bbad63668500",
+      "source": "limitless",
+      "sourceId": "6b1d9ed8d3a8bbad63668500",
+      "name": "🇧🇷 Hit Challenge #86 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d9ed8d3a8bbad63668500/details",
+      "startAt": "2026-12-18T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134d4aada8eea1c94d94b3",
       "source": "limitless",
       "sourceId": "6b134d4aada8eea1c94d94b3",
@@ -547,6 +507,16 @@
       "startAt": "2026-12-19T03:35:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1d9f27d3a8bbad63668501",
+      "source": "limitless",
+      "sourceId": "6b1d9f27d3a8bbad63668501",
+      "name": "🇧🇷 Hit Challenge #87 BANLIST | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b1d9f27d3a8bbad63668501/details",
+      "startAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
       "format": "Sun & Moon Series",
       "platform": "PTCGL",
       "id": "limitless:6b0c3636ada8eea1c94d575d",
@@ -555,6 +525,26 @@
       "name": "DECEMBER SUN & MOON COOKOFF ($145 PRIZE POOL)",
       "url": "https://play.limitlesstcg.com/tournament/6b0c3636ada8eea1c94d575d/details",
       "startAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6afe320e2b9e244e6cee5287",
+      "source": "limitless",
+      "sourceId": "6afe320e2b9e244e6cee5287",
+      "name": "🇧🇷 Hit Challenge #67 EXPANDIDO | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6afe320e2b9e244e6cee5287/details",
+      "startAt": "2026-12-19T23:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b1e1571d3a8bbad636689db",
+      "source": "limitless",
+      "sourceId": "6b1e1571d3a8bbad636689db",
+      "name": "Amyverse GLC Gatherings #19 💚 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b1e1571d3a8bbad636689db/details",
+      "startAt": "2026-12-20T01:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -645,6 +635,16 @@
       "name": "Budget Build Battles! | Season 9 - Week 12",
       "url": "https://play.limitlesstcg.com/tournament/6ac08e79245696afb3514e0f/details",
       "startAt": "2026-12-26T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1e3999d3a8bbad63668a9b",
+      "source": "limitless",
+      "sourceId": "6b1e3999d3a8bbad63668a9b",
+      "name": "Darksiders Boxing Day Bonanza! $100 USD +200 Codes",
+      "url": "https://play.limitlesstcg.com/tournament/6b1e3999d3a8bbad63668a9b/details",
+      "startAt": "2026-12-26T19:00:00.000Z"
     },
     {
       "format": "Standard",
