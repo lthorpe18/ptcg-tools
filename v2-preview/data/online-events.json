@@ -1,81 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T06:36:49.372Z",
+  "generatedAt": "2026-12-13T22:14:27.261Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16734b10f9412be58b7b29",
-      "source": "limitless",
-      "sourceId": "6b16734b10f9412be58b7b29",
-      "name": "OCE Sunday Scrims 3",
-      "url": "https://play.limitlesstcg.com/tournament/6b16734b10f9412be58b7b29/details",
-      "startAt": "2026-12-13T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d4f8e0b0fde77631dc395",
-      "source": "limitless",
-      "sourceId": "6b1d4f8e0b0fde77631dc395",
-      "name": "SEASAC League Challenge #1 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d4f8e0b0fde77631dc395/details",
-      "startAt": "2026-12-13T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b16d76110f9412be58b7d34",
-      "source": "limitless",
-      "sourceId": "6b16d76110f9412be58b7d34",
-      "name": "Tournoi amical LEAGUE canto N66°",
-      "url": "https://play.limitlesstcg.com/tournament/6b16d76110f9412be58b7d34/details",
-      "startAt": "2026-12-13T13:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1daf8f0b0fde77631dc8ec",
-      "source": "limitless",
-      "sourceId": "6b1daf8f0b0fde77631dc8ec",
-      "name": "Assault 4 - Sponsored by Hide N Sneak Discord",
-      "url": "https://play.limitlesstcg.com/tournament/6b1daf8f0b0fde77631dc8ec/details",
-      "startAt": "2026-12-13T13:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": null,
-      "id": "limitless:6b1743c210f9412be58b838f",
-      "source": "limitless",
-      "sourceId": "6b1743c210f9412be58b838f",
-      "name": "Surprise! Eternal Tournament #39 SUN",
-      "url": "https://play.limitlesstcg.com/tournament/6b1743c210f9412be58b838f/details",
-      "startAt": "2026-12-13T18:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6ae1358022fd412b92a4e52b",
-      "source": "limitless",
-      "sourceId": "6ae1358022fd412b92a4e52b",
-      "name": "The Seville Series - £80 Prize Pool - SVI-ASC",
-      "url": "https://play.limitlesstcg.com/tournament/6ae1358022fd412b92a4e52b/details",
-      "startAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d81fdd3a8bbad63668367",
-      "source": "limitless",
-      "sourceId": "6b1d81fdd3a8bbad63668367",
-      "name": "🐍 HAIL HYDRA 🐍 Dragapult-less tournament!",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d81fdd3a8bbad63668367/details",
-      "startAt": "2026-12-13T20:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -135,6 +65,16 @@
       "name": "Holon Locals #56 (EU Friendly)",
       "url": "https://play.limitlesstcg.com/tournament/6b103751e0b5cca158bc2298/details",
       "startAt": "2026-12-14T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1f04b30b0fde77631dd526",
+      "source": "limitless",
+      "sourceId": "6b1f04b30b0fde77631dd526",
+      "name": "Pumpkaweekly",
+      "url": "https://play.limitlesstcg.com/tournament/6b1f04b30b0fde77631dd526/details",
+      "startAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -325,6 +265,26 @@
       "name": "Underground Live Starslight B’Day Bash [$50]",
       "url": "https://play.limitlesstcg.com/tournament/6b13243ce0b5cca158bc3ece/details",
       "startAt": "2026-12-16T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1ecb4b0b0fde77631dd1ba",
+      "source": "limitless",
+      "sourceId": "6b1ecb4b0b0fde77631dd1ba",
+      "name": "TAVERNA LEAGUE - OFFSEASON #2",
+      "url": "https://play.limitlesstcg.com/tournament/6b1ecb4b0b0fde77631dd1ba/details",
+      "startAt": "2026-12-16T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1e8876d3a8bbad63668c41",
+      "source": "limitless",
+      "sourceId": "6b1e8876d3a8bbad63668c41",
+      "name": "Zard-Pokénight #031",
+      "url": "https://play.limitlesstcg.com/tournament/6b1e8876d3a8bbad63668c41/details",
+      "startAt": "2026-12-16T22:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -545,6 +505,16 @@
       "name": "Amyverse GLC Gatherings #19 💚 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b1e1571d3a8bbad636689db/details",
       "startAt": "2026-12-20T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1e727fd3a8bbad63668ba9",
+      "source": "limitless",
+      "sourceId": "6b1e727fd3a8bbad63668ba9",
+      "name": "Cardstore.nl Pokémon Masters Tournament #25",
+      "url": "https://play.limitlesstcg.com/tournament/6b1e727fd3a8bbad63668ba9/details",
+      "startAt": "2026-12-20T12:00:00.000Z"
     },
     {
       "format": "Standard",
