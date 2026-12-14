@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T22:14:27.261Z",
+  "generatedAt": "2026-12-14T10:12:53.787Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b03b278ada8eea1c94d09b1",
-      "source": "limitless",
-      "sourceId": "6b03b278ada8eea1c94d09b1",
-      "name": "Copa Elemental Cusca 🇸🇻 #3 PTCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b03b278ada8eea1c94d09b1/details",
-      "startAt": "2026-12-14T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b163dc213afd1a674545dbd",
-      "source": "limitless",
-      "sourceId": "6b163dc213afd1a674545dbd",
-      "name": "Rare Candy Club Showdown #56 (50 CODES)",
-      "url": "https://play.limitlesstcg.com/tournament/6b163dc213afd1a674545dbd/details",
-      "startAt": "2026-12-14T01:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -195,6 +175,16 @@
       "name": "Amyverse Bulk Box Battles #12 🧡 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b198fde13afd1a6745475a1/details",
       "startAt": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1f554d0b0fde77631dda10",
+      "source": "limitless",
+      "sourceId": "6b1f554d0b0fde77631dda10",
+      "name": "Draw 7 Tourney #9",
+      "url": "https://play.limitlesstcg.com/tournament/6b1f554d0b0fde77631dda10/details",
+      "startAt": "2026-12-15T19:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -527,6 +517,16 @@
       "startAt": "2026-12-21T01:00:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1f67580b0fde77631dda52",
+      "source": "limitless",
+      "sourceId": "6b1f67580b0fde77631dda52",
+      "name": "Rare Candy Club Showdown #57 Invitationals Soon!",
+      "url": "https://play.limitlesstcg.com/tournament/6b1f67580b0fde77631dda52/details",
+      "startAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
       "format": "EX Series (RS–PK)",
       "platform": "SIM",
       "id": "limitless:6b1037aaada8eea1c94d771c",
@@ -699,12 +699,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b071470ada8eea1c94d262c",
+      "id": "limitless:6b1fae440b0fde77631ddb59",
       "source": "limitless",
-      "sourceId": "6b071470ada8eea1c94d262c",
-      "name": "V1 Delta Reign Online Tournament #6",
-      "url": "https://play.limitlesstcg.com/tournament/6b071470ada8eea1c94d262c/details",
-      "startAt": "2026-12-30T12:00:00.000Z"
+      "sourceId": "6b1fae440b0fde77631ddb59",
+      "name": "Valley One Hobbies Open",
+      "url": "https://play.limitlesstcg.com/tournament/6b1fae440b0fde77631ddb59/details",
+      "startAt": "2026-12-30T09:00:00.000Z"
     },
     {
       "format": null,
