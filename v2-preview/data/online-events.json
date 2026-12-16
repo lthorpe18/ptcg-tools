@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:56:26.662Z",
+  "generatedAt": "2026-12-16T15:37:56.368Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d50a50b0fde77631dc399",
-      "source": "limitless",
-      "sourceId": "6b1d50a50b0fde77631dc399",
-      "name": "SEASAC League Challenge #4 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d50a50b0fde77631dc399/details",
-      "startAt": "2026-12-16T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b0713bce0b5cca158bbd34d",
-      "source": "limitless",
-      "sourceId": "6b0713bce0b5cca158bbd34d",
-      "name": "V1 Delta Reign Online Tournament #4",
-      "url": "https://play.limitlesstcg.com/tournament/6b0713bce0b5cca158bbd34d/details",
-      "startAt": "2026-12-16T12:00:00.000Z"
-    },
     {
       "format": null,
       "platform": "PTCGO",
@@ -35,6 +15,16 @@
       "name": "Cardboard Warriors - GLC on PTCGO #8",
       "url": "https://play.limitlesstcg.com/tournament/6b21a986d3a8bbad6366aa2e/details",
       "startAt": "2026-12-16T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b226def0b0fde77631df22e",
+      "source": "limitless",
+      "sourceId": "6b226def0b0fde77631df22e",
+      "name": "Circuito TCG #9 | Z2 Gaming",
+      "url": "https://play.limitlesstcg.com/tournament/6b226def0b0fde77631df22e/details",
+      "startAt": "2026-12-16T17:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -227,6 +217,16 @@
       "startAt": "2026-12-18T08:30:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22239b0b0fde77631df1b0",
+      "source": "limitless",
+      "sourceId": "6b22239b0b0fde77631df1b0",
+      "name": "SEASAC League Challenge #6 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b22239b0b0fde77631df1b0/details",
+      "startAt": "2026-12-18T11:30:00.000Z"
+    },
+    {
       "format": "Expanded",
       "platform": "PTCGL",
       "id": "limitless:6b2140e0d3a8bbad6366a53f",
@@ -315,6 +315,16 @@
       "name": "TOURNAMENT OF DOOM! GRILLED!",
       "url": "https://play.limitlesstcg.com/tournament/6b17887310f9412be58b870f/details",
       "startAt": "2026-12-19T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22239bd3a8bbad6366af11",
+      "source": "limitless",
+      "sourceId": "6b22239bd3a8bbad6366af11",
+      "name": "SEASAC League Challenge #7 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b22239bd3a8bbad6366af11/details",
+      "startAt": "2026-12-19T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -409,6 +419,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b104253e0b5cca158bc22cc",
+      "source": "limitless",
+      "sourceId": "6b104253e0b5cca158bc22cc",
+      "name": "Wizards Collection | Road to JHB | TCG #03",
+      "url": "https://play.limitlesstcg.com/tournament/6b104253e0b5cca158bc22cc/details",
+      "startAt": "2026-12-21T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b2176dfd3a8bbad6366a694",
       "source": "limitless",
       "sourceId": "6b2176dfd3a8bbad6366a694",
@@ -435,6 +455,16 @@
       "name": "Sunny's Weekly #287 Jingle Beldums!",
       "url": "https://play.limitlesstcg.com/tournament/6b2091d0d3a8bbad6366a014/details",
       "startAt": "2026-12-21T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22abe4d3a8bbad6366b0f8",
+      "source": "limitless",
+      "sourceId": "6b22abe4d3a8bbad6366b0f8",
+      "name": "TCG Live: Trial - Los Dueños del Charco",
+      "url": "https://play.limitlesstcg.com/tournament/6b22abe4d3a8bbad6366b0f8/details",
+      "startAt": "2026-12-21T23:40:00.000Z"
     },
     {
       "format": "Standard",
@@ -589,6 +619,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2234bed3a8bbad6366af24",
+      "source": "limitless",
+      "sourceId": "6b2234bed3a8bbad6366af24",
+      "name": "Rare Candy Club Showdown #58 Invitationals Soon!",
+      "url": "https://play.limitlesstcg.com/tournament/6b2234bed3a8bbad6366af24/details",
+      "startAt": "2026-12-28T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0b525ce0b5cca158bbfcda",
       "source": "limitless",
       "sourceId": "6b0b525ce0b5cca158bbfcda",
@@ -715,6 +755,16 @@
       "name": "Nightshades Fall Series Main Event $50 GTD",
       "url": "https://play.limitlesstcg.com/tournament/6ac51749245696afb3517965/details",
       "startAt": "2027-01-03T20:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b1e03880b0fde77631dcbb9",
+      "source": "limitless",
+      "sourceId": "6b1e03880b0fde77631dcbb9",
+      "name": "RCC FINAL SHOWDOWN INVITATIONAL | $100 USD",
+      "url": "https://play.limitlesstcg.com/tournament/6b1e03880b0fde77631dcbb9/details",
+      "startAt": "2027-01-04T01:00:00.000Z"
     },
     {
       "format": "Standard",
