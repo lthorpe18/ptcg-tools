@@ -1,89 +1,29 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T15:37:56.368Z",
+  "generatedAt": "2026-12-16T23:14:48.558Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
     {
-      "format": null,
-      "platform": "PTCGO",
-      "id": "limitless:6b21a986d3a8bbad6366aa2e",
-      "source": "limitless",
-      "sourceId": "6b21a986d3a8bbad6366aa2e",
-      "name": "Cardboard Warriors - GLC on PTCGO #8",
-      "url": "https://play.limitlesstcg.com/tournament/6b21a986d3a8bbad6366aa2e/details",
-      "startAt": "2026-12-16T17:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b226def0b0fde77631df22e",
-      "source": "limitless",
-      "sourceId": "6b226def0b0fde77631df22e",
-      "name": "Circuito TCG #9 | Z2 Gaming",
-      "url": "https://play.limitlesstcg.com/tournament/6b226def0b0fde77631df22e/details",
-      "startAt": "2026-12-16T17:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1a03e810f9412be58b9a23",
-      "source": "limitless",
-      "sourceId": "6b1a03e810f9412be58b9a23",
-      "name": "Amyverse PTCG Live Weekly #26 💛 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b1a03e810f9412be58b9a23/details",
-      "startAt": "2026-12-16T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b13243ce0b5cca158bc3ece",
-      "source": "limitless",
-      "sourceId": "6b13243ce0b5cca158bc3ece",
-      "name": "Underground Live Starslight B’Day Bash [$50]",
-      "url": "https://play.limitlesstcg.com/tournament/6b13243ce0b5cca158bc3ece/details",
-      "startAt": "2026-12-16T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1ecb4b0b0fde77631dd1ba",
-      "source": "limitless",
-      "sourceId": "6b1ecb4b0b0fde77631dd1ba",
-      "name": "TAVERNA LEAGUE - OFFSEASON #2",
-      "url": "https://play.limitlesstcg.com/tournament/6b1ecb4b0b0fde77631dd1ba/details",
-      "startAt": "2026-12-16T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1e8876d3a8bbad63668c41",
-      "source": "limitless",
-      "sourceId": "6b1e8876d3a8bbad63668c41",
-      "name": "Zard-Pokénight #031",
-      "url": "https://play.limitlesstcg.com/tournament/6b1e8876d3a8bbad63668c41/details",
-      "startAt": "2026-12-16T22:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d9e320b0fde77631dc7eb",
-      "source": "limitless",
-      "sourceId": "6b1d9e320b0fde77631dc7eb",
-      "name": "🇧🇷 Hit Challenge #84 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d9e320b0fde77631dc7eb/details",
-      "startAt": "2026-12-16T23:00:00.000Z"
-    },
-    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b20a04cd3a8bbad6366a137",
       "source": "limitless",
       "sourceId": "6b20a04cd3a8bbad6366a137",
-      "name": "Ecuador Community Cup #001",
+      "name": "Community Cup #001",
       "url": "https://play.limitlesstcg.com/tournament/6b20a04cd3a8bbad6366a137/details",
+      "startAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b20aefc0b0fde77631de80b",
+      "source": "limitless",
+      "sourceId": "6b20aefc0b0fde77631de80b",
+      "name": "🏆 Domino Arena Cup S01.T04 [CL]",
+      "url": "https://play.limitlesstcg.com/tournament/6b20aefc0b0fde77631de80b/details",
       "startAt": "2026-12-17T00:00:00.000Z"
     },
     {
@@ -258,6 +198,16 @@
     },
     {
       "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22de2b0b0fde77631df647",
+      "source": "limitless",
+      "sourceId": "6b22de2b0b0fde77631df647",
+      "name": "Liga - Ternura & Pólen - 27_00",
+      "url": "https://play.limitlesstcg.com/tournament/6b22de2b0b0fde77631df647/details",
+      "startAt": "2026-12-18T22:10:00.000Z"
+    },
+    {
+      "format": "Standard",
       "platform": "CAM",
       "id": "limitless:6b148c237af758ea4ced130a",
       "source": "limitless",
@@ -284,6 +234,16 @@
       "sourceId": "6b134d4aada8eea1c94d94b3",
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134d4aada8eea1c94d94b3/details",
+      "startAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b20b121d3a8bbad6366a234",
+      "source": "limitless",
+      "sourceId": "6b20b121d3a8bbad6366a234",
+      "name": "💰 Domino Arena Rush S01.T04 [CL]",
+      "url": "https://play.limitlesstcg.com/tournament/6b20b121d3a8bbad6366a234/details",
       "startAt": "2026-12-19T00:00:00.000Z"
     },
     {
@@ -385,6 +345,16 @@
       "name": "Women's League TCG Live #3",
       "url": "https://play.limitlesstcg.com/tournament/6b21b7990b0fde77631dee5a/details",
       "startAt": "2026-12-20T15:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22dcb3d3a8bbad6366b392",
+      "source": "limitless",
+      "sourceId": "6b22dcb3d3a8bbad6366b392",
+      "name": "Top Deck Trainer Trials #8 🎅 🎄",
+      "url": "https://play.limitlesstcg.com/tournament/6b22dcb3d3a8bbad6366b392/details",
+      "startAt": "2026-12-20T22:00:00.000Z"
     },
     {
       "format": "Standard",
