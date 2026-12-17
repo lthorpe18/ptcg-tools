@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:35:54.967Z",
+  "generatedAt": "2026-12-17T13:45:20.532Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d50b8d3a8bbad636680b1",
-      "source": "limitless",
-      "sourceId": "6b1d50b8d3a8bbad636680b1",
-      "name": "SEASAC League Challenge #5 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d50b8d3a8bbad636680b1/details",
-      "startAt": "2026-12-17T11:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -35,6 +25,16 @@
       "name": "⚗️🔥PokéKhemistry TURBO Thursday",
       "url": "https://play.limitlesstcg.com/tournament/6b11addbe0b5cca158bc2e1d/details",
       "startAt": "2026-12-17T18:15:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b23c13f0b0fde77631dfd81",
+      "source": "limitless",
+      "sourceId": "6b23c13f0b0fde77631dfd81",
+      "name": "ASRcristiano # 212 -60 codes- Road to Birmingham!",
+      "url": "https://play.limitlesstcg.com/tournament/6b23c13f0b0fde77631dfd81/details",
+      "startAt": "2026-12-17T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -109,6 +109,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2390ecd3a8bbad6366bb9e",
+      "source": "limitless",
+      "sourceId": "6b2390ecd3a8bbad6366bb9e",
+      "name": "Toronto Night League (TNL) Series #1",
+      "url": "https://play.limitlesstcg.com/tournament/6b2390ecd3a8bbad6366bb9e/details",
+      "startAt": "2026-12-18T04:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6ac08812245696afb3514d80",
       "source": "limitless",
       "sourceId": "6ac08812245696afb3514d80",
@@ -155,6 +165,16 @@
       "name": "Nightshades Friday Challenge 11 (25 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6aad8518f127b1b52c27c306/details",
       "startAt": "2026-12-18T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b23c15c0b0fde77631dfd83",
+      "source": "limitless",
+      "sourceId": "6b23c15c0b0fde77631dfd83",
+      "name": "ASRcristiano # 231 -60 codes- Road to Birmingham!",
+      "url": "https://play.limitlesstcg.com/tournament/6b23c15c0b0fde77631dfd83/details",
+      "startAt": "2026-12-18T20:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -379,6 +399,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b23cc8b0b0fde77631dfdfa",
+      "source": "limitless",
+      "sourceId": "6b23cc8b0b0fde77631dfdfa",
+      "name": "🇧🇷 Hit Challenge #88 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b23cc8b0b0fde77631dfdfa/details",
+      "startAt": "2026-12-21T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b2091d0d3a8bbad6366a014",
       "source": "limitless",
       "sourceId": "6b2091d0d3a8bbad6366a014",
@@ -439,6 +469,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b23cd5c0b0fde77631dfdfd",
+      "source": "limitless",
+      "sourceId": "6b23cd5c0b0fde77631dfdfd",
+      "name": "🇧🇷 Hit Challenge #89 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b23cd5c0b0fde77631dfdfd/details",
+      "startAt": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b045c54ada8eea1c94d0d78",
       "source": "limitless",
       "sourceId": "6b045c54ada8eea1c94d0d78",
@@ -459,12 +499,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b23a5f10b0fde77631dfd1c",
+      "source": "limitless",
+      "sourceId": "6b23a5f10b0fde77631dfd1c",
+      "name": "Circuito TCG #10 | Z2 Gaming",
+      "url": "https://play.limitlesstcg.com/tournament/6b23a5f10b0fde77631dfd1c/details",
+      "startAt": "2026-12-23T17:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b2339890b0fde77631dfb59",
       "source": "limitless",
       "sourceId": "6b2339890b0fde77631dfb59",
       "name": "Amyverse PTCG Live Weekly #27 💛 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b2339890b0fde77631dfb59/details",
       "startAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b23cdc0d3a8bbad6366bc83",
+      "source": "limitless",
+      "sourceId": "6b23cdc0d3a8bbad6366bc83",
+      "name": "🇧🇷 Hit Challenge #90 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b23cdc0d3a8bbad6366bc83/details",
+      "startAt": "2026-12-23T23:00:00.000Z"
     },
     {
       "format": "Standard",
