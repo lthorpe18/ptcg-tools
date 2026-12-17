@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T13:45:20.532Z",
+  "generatedAt": "2026-12-17T19:18:20.922Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1c403b0b0fde77631db6e4",
-      "source": "limitless",
-      "sourceId": "6b1c403b0b0fde77631db6e4",
-      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1c403b0b0fde77631db6e4/details",
-      "startAt": "2026-12-17T17:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b11addbe0b5cca158bc2e1d",
-      "source": "limitless",
-      "sourceId": "6b11addbe0b5cca158bc2e1d",
-      "name": "⚗️🔥PokéKhemistry TURBO Thursday",
-      "url": "https://play.limitlesstcg.com/tournament/6b11addbe0b5cca158bc2e1d/details",
-      "startAt": "2026-12-17T18:15:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -62,7 +42,7 @@
       "id": "limitless:6b21b07d0b0fde77631dee2b",
       "source": "limitless",
       "sourceId": "6b21b07d0b0fde77631dee2b",
-      "name": "💥Plantel Battle #38 💥​100 CODES ✔️​ TOP 8",
+      "name": "💥Plantel Battle #38 💥​50 CODES ✔️​ TOP 8",
       "url": "https://play.limitlesstcg.com/tournament/6b21b07d0b0fde77631dee2b/details",
       "startAt": "2026-12-17T23:00:00.000Z"
     },
@@ -237,6 +217,16 @@
       "startAt": "2026-12-19T00:30:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b22bdc90b0fde77631df414",
+      "source": "limitless",
+      "sourceId": "6b22bdc90b0fde77631df414",
+      "name": "Torneo Online Alain Cards #17",
+      "url": "https://play.limitlesstcg.com/tournament/6b22bdc90b0fde77631df414/details",
+      "startAt": "2026-12-19T00:30:00.000Z"
+    },
+    {
       "format": null,
       "platform": "CAM",
       "id": "limitless:6b20a85bd3a8bbad6366a1b3",
@@ -305,6 +295,16 @@
       "name": "Amyverse GLC Gatherings #19 💚 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b1e1571d3a8bbad636689db/details",
       "startAt": "2026-12-20T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b23fab30b0fde77631dfef6",
+      "source": "limitless",
+      "sourceId": "6b23fab30b0fde77631dfef6",
+      "name": "SEASAC League Challenge #8 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b23fab30b0fde77631dfef6/details",
+      "startAt": "2026-12-20T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -675,6 +675,16 @@
       "name": "Valley One Hobbies Open (50 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6b1fae440b0fde77631ddb59/details",
       "startAt": "2026-12-30T09:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b242bddd3a8bbad6366c093",
+      "source": "limitless",
+      "sourceId": "6b242bddd3a8bbad6366c093",
+      "name": "23° Torneo del circuito CarroTCG/Prof. Fili",
+      "url": "https://play.limitlesstcg.com/tournament/6b242bddd3a8bbad6366c093/details",
+      "startAt": "2026-12-30T20:30:00.000Z"
     },
     {
       "format": null,
