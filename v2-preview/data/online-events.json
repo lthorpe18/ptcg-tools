@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T23:14:48.558Z",
+  "generatedAt": "2026-12-17T06:35:54.967Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b20a04cd3a8bbad6366a137",
-      "source": "limitless",
-      "sourceId": "6b20a04cd3a8bbad6366a137",
-      "name": "Community Cup #001",
-      "url": "https://play.limitlesstcg.com/tournament/6b20a04cd3a8bbad6366a137/details",
-      "startAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b20aefc0b0fde77631de80b",
-      "source": "limitless",
-      "sourceId": "6b20aefc0b0fde77631de80b",
-      "name": "🏆 Domino Arena Cup S01.T04 [CL]",
-      "url": "https://play.limitlesstcg.com/tournament/6b20aefc0b0fde77631de80b/details",
-      "startAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1a203810f9412be58b9b1e",
-      "source": "limitless",
-      "sourceId": "6b1a203810f9412be58b9b1e",
-      "name": "REFINE Winter Series Session 3: Toyotathon",
-      "url": "https://play.limitlesstcg.com/tournament/6b1a203810f9412be58b9b1e/details",
-      "startAt": "2026-12-17T00:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGO",
-      "id": "limitless:6b219cf5d3a8bbad6366a93c",
-      "source": "limitless",
-      "sourceId": "6b219cf5d3a8bbad6366a93c",
-      "name": "Cardboard Warriors - GLC on PTCGO #9",
-      "url": "https://play.limitlesstcg.com/tournament/6b219cf5d3a8bbad6366a93c/details",
-      "startAt": "2026-12-17T02:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -495,6 +455,16 @@
       "name": "V1 Delta Reign Online Tournament #5",
       "url": "https://play.limitlesstcg.com/tournament/6b071406e0b5cca158bbd37f/details",
       "startAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2339890b0fde77631dfb59",
+      "source": "limitless",
+      "sourceId": "6b2339890b0fde77631dfb59",
+      "name": "Amyverse PTCG Live Weekly #27 💛 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b2339890b0fde77631dfb59/details",
+      "startAt": "2026-12-23T19:00:00.000Z"
     },
     {
       "format": "Standard",
