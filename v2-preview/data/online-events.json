@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:18:20.922Z",
+  "generatedAt": "2026-12-17T23:52:38.659Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b23c13f0b0fde77631dfd81",
-      "source": "limitless",
-      "sourceId": "6b23c13f0b0fde77631dfd81",
-      "name": "ASRcristiano # 212 -60 codes- Road to Birmingham!",
-      "url": "https://play.limitlesstcg.com/tournament/6b23c13f0b0fde77631dfd81/details",
-      "startAt": "2026-12-17T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b19838513afd1a674547551",
-      "source": "limitless",
-      "sourceId": "6b19838513afd1a674547551",
-      "name": "22° Torneo del circuito CarroTCG/Prof. Fili",
-      "url": "https://play.limitlesstcg.com/tournament/6b19838513afd1a674547551/details",
-      "startAt": "2026-12-17T20:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d9e86d3a8bbad636684ef",
-      "source": "limitless",
-      "sourceId": "6b1d9e86d3a8bbad636684ef",
-      "name": "🇧🇷 Hit Challenge #85 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d9e86d3a8bbad636684ef/details",
-      "startAt": "2026-12-17T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b21b07d0b0fde77631dee2b",
-      "source": "limitless",
-      "sourceId": "6b21b07d0b0fde77631dee2b",
-      "name": "💥Plantel Battle #38 💥​50 CODES ✔️​ TOP 8",
-      "url": "https://play.limitlesstcg.com/tournament/6b21b07d0b0fde77631dee2b/details",
-      "startAt": "2026-12-17T23:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -64,6 +24,16 @@
       "sourceId": "6b1ded73d3a8bbad63668810",
       "name": "Rare Candy Club Blitz #14",
       "url": "https://play.limitlesstcg.com/tournament/6b1ded73d3a8bbad63668810/details",
+      "startAt": "2026-12-18T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b24540bd3a8bbad6366c334",
+      "source": "limitless",
+      "sourceId": "6b24540bd3a8bbad6366c334",
+      "name": "T2TCG REGIONALS PREP 500 CODES! $10 usd prize",
+      "url": "https://play.limitlesstcg.com/tournament/6b24540bd3a8bbad6366c334/details",
       "startAt": "2026-12-18T01:00:00.000Z"
     },
     {
