@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T05:53:59.515Z",
+  "generatedAt": "2026-12-18T13:21:08.902Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac08812245696afb3514d80",
-      "source": "limitless",
-      "sourceId": "6ac08812245696afb3514d80",
-      "name": "Oceania Open! | Season 4 - Week 11",
-      "url": "https://play.limitlesstcg.com/tournament/6ac08812245696afb3514d80/details",
-      "startAt": "2026-12-18T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b22239b0b0fde77631df1b0",
-      "source": "limitless",
-      "sourceId": "6b22239b0b0fde77631df1b0",
-      "name": "SEASAC League Challenge #6 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b22239b0b0fde77631df1b0/details",
-      "startAt": "2026-12-18T11:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b2140e0d3a8bbad6366a53f",
-      "source": "limitless",
-      "sourceId": "6b2140e0d3a8bbad6366a53f",
-      "name": "Expanded Showroom#4",
-      "url": "https://play.limitlesstcg.com/tournament/6b2140e0d3a8bbad6366a53f/details",
-      "startAt": "2026-12-18T13:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -375,6 +345,16 @@
       "name": "Amyverse Bulk Box Battles #13 🧡 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b21bf01d3a8bbad6366ab18/details",
       "startAt": "2026-12-22T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b252ee1d5f70d6bd1a1b263",
+      "source": "limitless",
+      "sourceId": "6b252ee1d5f70d6bd1a1b263",
+      "name": "Le tournoi des Fiaros - 22.12.2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b252ee1d5f70d6bd1a1b263/details",
+      "startAt": "2026-12-22T19:45:00.000Z"
     },
     {
       "format": "Standard",
