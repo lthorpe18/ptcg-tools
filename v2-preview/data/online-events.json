@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T13:21:08.902Z",
+  "generatedAt": "2026-12-18T19:15:19.198Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac3d49b85920e4d2536478f",
-      "source": "limitless",
-      "sourceId": "6ac3d49b85920e4d2536478f",
-      "name": "Turtwig Den Revival Series Season 2 Challenge 12",
-      "url": "https://play.limitlesstcg.com/tournament/6ac3d49b85920e4d2536478f/details",
-      "startAt": "2026-12-18T17:05:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6aad8518f127b1b52c27c306",
-      "source": "limitless",
-      "sourceId": "6aad8518f127b1b52c27c306",
-      "name": "Nightshades Friday Challenge 11 (25 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6aad8518f127b1b52c27c306/details",
-      "startAt": "2026-12-18T18:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -119,11 +99,11 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b17887310f9412be58b870f",
+      "id": "limitless:grilled-sandwiches",
       "source": "limitless",
-      "sourceId": "6b17887310f9412be58b870f",
+      "sourceId": "grilled-sandwiches",
       "name": "TOURNAMENT OF DOOM! GRILLED!",
-      "url": "https://play.limitlesstcg.com/tournament/6b17887310f9412be58b870f/details",
+      "url": "https://play.limitlesstcg.com/tournament/grilled-sandwiches/details",
       "startAt": "2026-12-19T03:35:00.000Z"
     },
     {
@@ -139,11 +119,31 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b25841d688eccc4e903c907",
+      "source": "limitless",
+      "sourceId": "6b25841d688eccc4e903c907",
+      "name": "Shinny Eevee Open #3",
+      "url": "https://play.limitlesstcg.com/tournament/6b25841d688eccc4e903c907/details",
+      "startAt": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1d9f27d3a8bbad63668501",
       "source": "limitless",
       "sourceId": "6b1d9f27d3a8bbad63668501",
       "name": "🇧🇷 Hit Challenge #87 BANLIST | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b1d9f27d3a8bbad63668501/details",
+      "startAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGO",
+      "id": "limitless:6b255888d5f70d6bd1a1b522",
+      "source": "limitless",
+      "sourceId": "6b255888d5f70d6bd1a1b522",
+      "name": "Cardboard Warriors - GLC on PTCGO #10",
+      "url": "https://play.limitlesstcg.com/tournament/6b255888d5f70d6bd1a1b522/details",
       "startAt": "2026-12-19T18:00:00.000Z"
     },
     {
@@ -179,6 +179,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b255bf1688eccc4e903c702",
+      "source": "limitless",
+      "sourceId": "6b255bf1688eccc4e903c702",
+      "name": "OCE Sunday Scrims 4",
+      "url": "https://play.limitlesstcg.com/tournament/6b255bf1688eccc4e903c702/details",
+      "startAt": "2026-12-20T08:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b23fab30b0fde77631dfef6",
       "source": "limitless",
       "sourceId": "6b23fab30b0fde77631dfef6",
@@ -205,6 +215,16 @@
       "name": "Women's League TCG Live #3",
       "url": "https://play.limitlesstcg.com/tournament/6b21b7990b0fde77631dee5a/details",
       "startAt": "2026-12-20T15:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGO",
+      "id": "limitless:6b255998688eccc4e903c6d6",
+      "source": "limitless",
+      "sourceId": "6b255998688eccc4e903c6d6",
+      "name": "Cardboard Warriors - GLC on PTCGO #11",
+      "url": "https://play.limitlesstcg.com/tournament/6b255998688eccc4e903c6d6/details",
+      "startAt": "2026-12-20T18:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -409,6 +429,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b258371d5f70d6bd1a1b6c4",
+      "source": "limitless",
+      "sourceId": "6b258371d5f70d6bd1a1b6c4",
+      "name": "TAVERNA LEAGUE - OFFSEASON #3",
+      "url": "https://play.limitlesstcg.com/tournament/6b258371d5f70d6bd1a1b6c4/details",
+      "startAt": "2026-12-23T20:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b23cdc0d3a8bbad6366bc83",
       "source": "limitless",
       "sourceId": "6b23cdc0d3a8bbad6366bc83",
@@ -555,6 +585,16 @@
       "name": "CHALLENGE OF DOOM! THE GIFT!",
       "url": "https://play.limitlesstcg.com/tournament/6b1789c510f9412be58b8712/details",
       "startAt": "2026-12-29T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b253320d5f70d6bd1a1b2a8",
+      "source": "limitless",
+      "sourceId": "6b253320d5f70d6bd1a1b2a8",
+      "name": "Le tournoi des Fiaros - 29.12.2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b253320d5f70d6bd1a1b2a8/details",
+      "startAt": "2026-12-29T19:45:00.000Z"
     },
     {
       "format": "Standard",
