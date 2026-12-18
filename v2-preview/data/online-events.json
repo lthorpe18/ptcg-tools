@@ -1,71 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T23:52:38.659Z",
+  "generatedAt": "2026-12-18T05:53:59.515Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b209f790b0fde77631de76b",
-      "source": "limitless",
-      "sourceId": "6b209f790b0fde77631de76b",
-      "name": "Heart of the Games Online Series - S1-12",
-      "url": "https://play.limitlesstcg.com/tournament/6b209f790b0fde77631de76b/details",
-      "startAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1ded73d3a8bbad63668810",
-      "source": "limitless",
-      "sourceId": "6b1ded73d3a8bbad63668810",
-      "name": "Rare Candy Club Blitz #14",
-      "url": "https://play.limitlesstcg.com/tournament/6b1ded73d3a8bbad63668810/details",
-      "startAt": "2026-12-18T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b24540bd3a8bbad6366c334",
-      "source": "limitless",
-      "sourceId": "6b24540bd3a8bbad6366c334",
-      "name": "T2TCG REGIONALS PREP 500 CODES! $10 usd prize",
-      "url": "https://play.limitlesstcg.com/tournament/6b24540bd3a8bbad6366c334/details",
-      "startAt": "2026-12-18T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b045bd7e0b5cca158bbbb71",
-      "source": "limitless",
-      "sourceId": "6b045bd7e0b5cca158bbbb71",
-      "name": "Torneo Relámpago ⚡ #100 PTCG Live (25 CODES)",
-      "url": "https://play.limitlesstcg.com/tournament/6b045bd7e0b5cca158bbbb71/details",
-      "startAt": "2026-12-18T01:30:00.000Z"
-    },
-    {
-      "format": "EX Series (RS–PK)",
-      "platform": "SIM",
-      "id": "limitless:6b103787e0b5cca158bc2299",
-      "source": "limitless",
-      "sourceId": "6b103787e0b5cca158bc2299",
-      "name": "Holon Locals #57 (US Friendly)",
-      "url": "https://play.limitlesstcg.com/tournament/6b103787e0b5cca158bc2299/details",
-      "startAt": "2026-12-18T03:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2390ecd3a8bbad6366bb9e",
-      "source": "limitless",
-      "sourceId": "6b2390ecd3a8bbad6366bb9e",
-      "name": "Toronto Night League (TNL) Series #1",
-      "url": "https://play.limitlesstcg.com/tournament/6b2390ecd3a8bbad6366bb9e/details",
-      "startAt": "2026-12-18T04:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -495,6 +435,16 @@
       "name": "🇧🇷 Hit Challenge #90 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b23cdc0d3a8bbad6366bc83/details",
       "startAt": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b24a709d3a8bbad6366c74a",
+      "source": "limitless",
+      "sourceId": "6b24a709d3a8bbad6366c74a",
+      "name": "Rare Candy Club Blitz #15 MERRY CHRISTMAS! 🎄🎄🎄",
+      "url": "https://play.limitlesstcg.com/tournament/6b24a709d3a8bbad6366c74a/details",
+      "startAt": "2026-12-25T01:00:00.000Z"
     },
     {
       "format": "Standard",
