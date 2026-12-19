@@ -1,30 +1,20 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:47:55.658Z",
+  "generatedAt": "2026-12-19T23:30:04.557Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
     {
-      "format": "Sun & Moon Series",
+      "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b0c3636ada8eea1c94d575d",
+      "id": "limitless:6b27088a688eccc4e903db98",
       "source": "limitless",
-      "sourceId": "6b0c3636ada8eea1c94d575d",
-      "name": "DECEMBER SUN & MOON COOKOFF ($145 PRIZE POOL)",
-      "url": "https://play.limitlesstcg.com/tournament/6b0c3636ada8eea1c94d575d/details",
-      "startAt": "2026-12-19T19:00:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6afe320e2b9e244e6cee5287",
-      "source": "limitless",
-      "sourceId": "6afe320e2b9e244e6cee5287",
-      "name": "🇧🇷 Hit Challenge #67 EXPANDIDO | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6afe320e2b9e244e6cee5287/details",
-      "startAt": "2026-12-19T23:00:00.000Z"
+      "sourceId": "6b27088a688eccc4e903db98",
+      "name": "Oscar’s Competitive Events | Seventh Rendition",
+      "url": "https://play.limitlesstcg.com/tournament/6b27088a688eccc4e903db98/details",
+      "startAt": "2026-12-20T00:00:00.000Z"
     },
     {
       "format": null,
@@ -275,6 +265,16 @@
       "name": "🇧🇷 Hit Challenge #89 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b23cd5c0b0fde77631dfdfd/details",
       "startAt": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b26e6a5688eccc4e903daa1",
+      "source": "limitless",
+      "sourceId": "6b26e6a5688eccc4e903daa1",
+      "name": "RCC Underground #15 G-H-I ROTATION FORMAT",
+      "url": "https://play.limitlesstcg.com/tournament/6b26e6a5688eccc4e903daa1/details",
+      "startAt": "2026-12-23T01:00:00.000Z"
     },
     {
       "format": "Standard",
