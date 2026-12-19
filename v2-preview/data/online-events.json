@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:45:25.279Z",
+  "generatedAt": "2026-12-19T18:47:55.658Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b25841d688eccc4e903c907",
-      "source": "limitless",
-      "sourceId": "6b25841d688eccc4e903c907",
-      "name": "Shinny Eevee Open #3",
-      "url": "https://play.limitlesstcg.com/tournament/6b25841d688eccc4e903c907/details",
-      "startAt": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1d9f27d3a8bbad63668501",
-      "source": "limitless",
-      "sourceId": "6b1d9f27d3a8bbad63668501",
-      "name": "🇧🇷 Hit Challenge #87 BANLIST | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b1d9f27d3a8bbad63668501/details",
-      "startAt": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGO",
-      "id": "limitless:6b255888d5f70d6bd1a1b522",
-      "source": "limitless",
-      "sourceId": "6b255888d5f70d6bd1a1b522",
-      "name": "Cardboard Warriors - GLC on PTCGO #10",
-      "url": "https://play.limitlesstcg.com/tournament/6b255888d5f70d6bd1a1b522/details",
-      "startAt": "2026-12-19T18:00:00.000Z"
-    },
     {
       "format": "Sun & Moon Series",
       "platform": "PTCGL",
