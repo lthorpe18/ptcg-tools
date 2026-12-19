@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:43:00.228Z",
+  "generatedAt": "2026-12-19T12:45:25.279Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b22239bd3a8bbad6366af11",
-      "source": "limitless",
-      "sourceId": "6b22239bd3a8bbad6366af11",
-      "name": "SEASAC League Challenge #7 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b22239bd3a8bbad6366af11/details",
-      "startAt": "2026-12-19T11:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -179,6 +169,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b265252d5f70d6bd1a1c1c8",
+      "source": "limitless",
+      "sourceId": "6b265252d5f70d6bd1a1c1c8",
+      "name": "SEASAC League Challenge #9 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b265252d5f70d6bd1a1c1c8/details",
+      "startAt": "2026-12-21T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b104253e0b5cca158bc22cc",
       "source": "limitless",
       "sourceId": "6b104253e0b5cca158bc22cc",
@@ -255,6 +255,16 @@
       "name": "🏛💫 Card Temple Weekly Battles #88",
       "url": "https://play.limitlesstcg.com/tournament/6b0de7cfada8eea1c94d668b/details",
       "startAt": "2026-12-22T02:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b266ab2688eccc4e903d3eb",
+      "source": "limitless",
+      "sourceId": "6b266ab2688eccc4e903d3eb",
+      "name": "SEASAC League Challenge #10 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b266ab2688eccc4e903d3eb/details",
+      "startAt": "2026-12-22T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -885,6 +895,16 @@
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134e06ada8eea1c94d94b8/details",
       "startAt": "2027-02-20T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:five-years",
+      "source": "limitless",
+      "sourceId": "five-years",
+      "name": "FIVE YEARS OF THE TOURNAMENT OF DOOM!",
+      "url": "https://play.limitlesstcg.com/tournament/five-years/details",
+      "startAt": "2027-02-20T03:35:00.000Z"
     },
     {
       "format": "Standard",
