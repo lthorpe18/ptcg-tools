@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:38:16.968Z",
+  "generatedAt": "2026-12-20T12:51:31.811Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b255bf1688eccc4e903c702",
-      "source": "limitless",
-      "sourceId": "6b255bf1688eccc4e903c702",
-      "name": "OCE Sunday Scrims 4",
-      "url": "https://play.limitlesstcg.com/tournament/6b255bf1688eccc4e903c702/details",
-      "startAt": "2026-12-20T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b23fab30b0fde77631dfef6",
-      "source": "limitless",
-      "sourceId": "6b23fab30b0fde77631dfef6",
-      "name": "SEASAC League Challenge #8 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b23fab30b0fde77631dfef6/details",
-      "startAt": "2026-12-20T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1e727fd3a8bbad63668ba9",
-      "source": "limitless",
-      "sourceId": "6b1e727fd3a8bbad63668ba9",
-      "name": "Cardstore.nl Pokémon Masters Tournament #25",
-      "url": "https://play.limitlesstcg.com/tournament/6b1e727fd3a8bbad63668ba9/details",
-      "startAt": "2026-12-20T12:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -259,6 +229,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b27b375688eccc4e903e173",
+      "source": "limitless",
+      "sourceId": "6b27b375688eccc4e903e173",
+      "name": "SEASAC League Challenge #11 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b27b375688eccc4e903e173/details",
+      "startAt": "2026-12-23T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b071406e0b5cca158bbd37f",
       "source": "limitless",
       "sourceId": "6b071406e0b5cca158bbd37f",
@@ -305,6 +285,16 @@
       "name": "🇧🇷 Hit Challenge #90 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b23cdc0d3a8bbad6366bc83/details",
       "startAt": "2026-12-23T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b27b3a9688eccc4e903e175",
+      "source": "limitless",
+      "sourceId": "6b27b3a9688eccc4e903e175",
+      "name": "SEASAC League Challenge #12 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b27b3a9688eccc4e903e175/details",
+      "startAt": "2026-12-24T11:30:00.000Z"
     },
     {
       "format": "Standard",
