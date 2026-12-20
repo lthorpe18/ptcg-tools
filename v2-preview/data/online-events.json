@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T18:48:59.870Z",
+  "generatedAt": "2026-12-20T23:50:02.531Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b27e5f4d5f70d6bd1a1d006",
-      "source": "limitless",
-      "sourceId": "6b27e5f4d5f70d6bd1a1d006",
-      "name": "Redraftowa Liga Pokemon TCG - 20.12.2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b27e5f4d5f70d6bd1a1d006/details",
-      "startAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b28010d688eccc4e903e50f",
-      "source": "limitless",
-      "sourceId": "6b28010d688eccc4e903e50f",
-      "name": "Tcg Divi 1 edition",
-      "url": "https://play.limitlesstcg.com/tournament/6b28010d688eccc4e903e50f/details",
-      "startAt": "2026-12-20T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b22dcb3d3a8bbad6366b392",
-      "source": "limitless",
-      "sourceId": "6b22dcb3d3a8bbad6366b392",
-      "name": "Top Deck Trainer Trials #8 🎅 🎄",
-      "url": "https://play.limitlesstcg.com/tournament/6b22dcb3d3a8bbad6366b392/details",
-      "startAt": "2026-12-20T22:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -105,6 +75,16 @@
       "name": "Holon Locals #58 (EU Friendly)",
       "url": "https://play.limitlesstcg.com/tournament/6b1037aaada8eea1c94d771c/details",
       "startAt": "2026-12-21T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2831d4d5f70d6bd1a1d30a",
+      "source": "limitless",
+      "sourceId": "6b2831d4d5f70d6bd1a1d30a",
+      "name": "Pumpkaweekly",
+      "url": "https://play.limitlesstcg.com/tournament/6b2831d4d5f70d6bd1a1d30a/details",
+      "startAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -315,16 +295,6 @@
       "name": "Oceania Open! | Season 4 - Week 12",
       "url": "https://play.limitlesstcg.com/tournament/6ac0882585920e4d25362895/details",
       "startAt": "2026-12-25T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac3d4b7245696afb3516ce5",
-      "source": "limitless",
-      "sourceId": "6ac3d4b7245696afb3516ce5",
-      "name": "Turtwig Den Revival Series Season 2 Challenge 13",
-      "url": "https://play.limitlesstcg.com/tournament/6ac3d4b7245696afb3516ce5/details",
-      "startAt": "2026-12-25T17:05:00.000Z"
     },
     {
       "format": "Standard",
@@ -617,6 +587,16 @@
       "startAt": "2027-01-06T12:00:00.000Z"
     },
     {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b284822d5f70d6bd1a1d3fd",
+      "source": "limitless",
+      "sourceId": "6b284822d5f70d6bd1a1d3fd",
+      "name": "Turtwig Den Revival Series Season 2 Challenge 14",
+      "url": "https://play.limitlesstcg.com/tournament/6b284822d5f70d6bd1a1d3fd/details",
+      "startAt": "2027-01-08T17:05:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b134d55ada8eea1c94d94b4",
@@ -635,6 +615,16 @@
       "name": "💰 Domino Arena Rush S04.T04 [CL]",
       "url": "https://play.limitlesstcg.com/tournament/6b20b121d3a8bbad6366a234/details",
       "startAt": "2027-01-09T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b285315688eccc4e903e86e",
+      "source": "limitless",
+      "sourceId": "6b285315688eccc4e903e86e",
+      "name": "TOURNAMENT OF DOOM! MY GLASSES!?!?!",
+      "url": "https://play.limitlesstcg.com/tournament/6b285315688eccc4e903e86e/details",
+      "startAt": "2027-01-09T03:35:00.000Z"
     },
     {
       "format": "Standard",
@@ -679,6 +669,26 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b284876d5f70d6bd1a1d3ff",
+      "source": "limitless",
+      "sourceId": "6b284876d5f70d6bd1a1d3ff",
+      "name": "Turtwig Den Revival Series Season 2 Challenge 15",
+      "url": "https://play.limitlesstcg.com/tournament/6b284876d5f70d6bd1a1d3ff/details",
+      "startAt": "2027-01-15T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b28536dd5f70d6bd1a1d4b8",
+      "source": "limitless",
+      "sourceId": "6b28536dd5f70d6bd1a1d4b8",
+      "name": "TOURNAMENT OF DOOM! FISH!",
+      "url": "https://play.limitlesstcg.com/tournament/6b28536dd5f70d6bd1a1d4b8/details",
+      "startAt": "2027-01-16T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1ff1ecd3a8bbad6366978a",
       "source": "limitless",
       "sourceId": "6b1ff1ecd3a8bbad6366978a",
@@ -709,12 +719,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2848b3688eccc4e903e7de",
+      "source": "limitless",
+      "sourceId": "6b2848b3688eccc4e903e7de",
+      "name": "Turtwig Den Revival Series Season 2 Challenge 16",
+      "url": "https://play.limitlesstcg.com/tournament/6b2848b3688eccc4e903e7de/details",
+      "startAt": "2027-01-22T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134d93ada8eea1c94d94b6",
       "source": "limitless",
       "sourceId": "6b134d93ada8eea1c94d94b6",
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134d93ada8eea1c94d94b6/details",
       "startAt": "2027-01-23T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2853eed5f70d6bd1a1d4bc",
+      "source": "limitless",
+      "sourceId": "6b2853eed5f70d6bd1a1d4bc",
+      "name": "TOURNAMENT OF DOOM! LAZERS! LAZERS! LAZERS!",
+      "url": "https://play.limitlesstcg.com/tournament/6b2853eed5f70d6bd1a1d4bc/details",
+      "startAt": "2027-01-23T03:35:00.000Z"
     },
     {
       "format": "Standard",
@@ -749,12 +779,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2848e6d5f70d6bd1a1d402",
+      "source": "limitless",
+      "sourceId": "6b2848e6d5f70d6bd1a1d402",
+      "name": "Turtwig Den Revival Series Season 2 Challenge 17",
+      "url": "https://play.limitlesstcg.com/tournament/6b2848e6d5f70d6bd1a1d402/details",
+      "startAt": "2027-01-29T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134dd1e0b5cca158bc405b",
       "source": "limitless",
       "sourceId": "6b134dd1e0b5cca158bc405b",
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134dd1e0b5cca158bc405b/details",
       "startAt": "2027-01-30T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2853a4688eccc4e903e870",
+      "source": "limitless",
+      "sourceId": "6b2853a4688eccc4e903e870",
+      "name": "TOURNAMENT OF DOOM! SEATTLE, AGAIN!",
+      "url": "https://play.limitlesstcg.com/tournament/6b2853a4688eccc4e903e870/details",
+      "startAt": "2027-01-30T03:35:00.000Z"
     },
     {
       "format": "Standard",
@@ -789,6 +839,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b284921688eccc4e903e7e1",
+      "source": "limitless",
+      "sourceId": "6b284921688eccc4e903e7e1",
+      "name": "Turtwig Den Revival Series Season 2 Cup 4",
+      "url": "https://play.limitlesstcg.com/tournament/6b284921688eccc4e903e7e1/details",
+      "startAt": "2027-02-05T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134de0e0b5cca158bc405c",
       "source": "limitless",
       "sourceId": "6b134de0e0b5cca158bc405c",
@@ -805,6 +865,16 @@
       "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134b8ae0b5cca158bc403c/details",
       "startAt": "2027-02-09T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b284955d5f70d6bd1a1d406",
+      "source": "limitless",
+      "sourceId": "6b284955d5f70d6bd1a1d406",
+      "name": "Turtwig Den Revival Series Season 2 Challenge 18",
+      "url": "https://play.limitlesstcg.com/tournament/6b284955d5f70d6bd1a1d406/details",
+      "startAt": "2027-02-12T17:05:00.000Z"
     },
     {
       "format": "Standard",
@@ -839,6 +909,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b284994d5f70d6bd1a1d40c",
+      "source": "limitless",
+      "sourceId": "6b284994d5f70d6bd1a1d40c",
+      "name": "Turtwig Den Revival Series Challenge 19",
+      "url": "https://play.limitlesstcg.com/tournament/6b284994d5f70d6bd1a1d40c/details",
+      "startAt": "2027-02-19T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134e06ada8eea1c94d94b8",
       "source": "limitless",
       "sourceId": "6b134e06ada8eea1c94d94b8",
@@ -869,12 +949,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b284a3ad5f70d6bd1a1d415",
+      "source": "limitless",
+      "sourceId": "6b284a3ad5f70d6bd1a1d415",
+      "name": "Turtwig Den Revival Series Challenge 20",
+      "url": "https://play.limitlesstcg.com/tournament/6b284a3ad5f70d6bd1a1d415/details",
+      "startAt": "2027-02-26T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134e13e0b5cca158bc405f",
       "source": "limitless",
       "sourceId": "6b134e13e0b5cca158bc405f",
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134e13e0b5cca158bc405f/details",
       "startAt": "2027-02-27T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b284a85688eccc4e903e80b",
+      "source": "limitless",
+      "sourceId": "6b284a85688eccc4e903e80b",
+      "name": "Turtwig Den Revival Seriee Season 2 Regional 2",
+      "url": "https://play.limitlesstcg.com/tournament/6b284a85688eccc4e903e80b/details",
+      "startAt": "2027-03-05T17:05:00.000Z"
     },
     {
       "format": "Standard",
