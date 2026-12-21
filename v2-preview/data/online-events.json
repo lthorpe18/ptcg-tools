@@ -1,71 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:12:20.830Z",
+  "generatedAt": "2026-12-21T23:14:53.217Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b104253e0b5cca158bc22cc",
-      "source": "limitless",
-      "sourceId": "6b104253e0b5cca158bc22cc",
-      "name": "Wizards Collection | Road to JHB | TCG #03",
-      "url": "https://play.limitlesstcg.com/tournament/6b104253e0b5cca158bc22cc/details",
-      "startAt": "2026-12-21T17:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2176dfd3a8bbad6366a694",
-      "source": "limitless",
-      "sourceId": "6b2176dfd3a8bbad6366a694",
-      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b2176dfd3a8bbad6366a694/details",
-      "startAt": "2026-12-21T17:10:00.000Z"
-    },
-    {
-      "format": "EX Series (RS–PK)",
-      "platform": "SIM",
-      "id": "limitless:6b1037aaada8eea1c94d771c",
-      "source": "limitless",
-      "sourceId": "6b1037aaada8eea1c94d771c",
-      "name": "Holon Locals #58 (EU Friendly)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1037aaada8eea1c94d771c/details",
-      "startAt": "2026-12-21T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2831d4d5f70d6bd1a1d30a",
-      "source": "limitless",
-      "sourceId": "6b2831d4d5f70d6bd1a1d30a",
-      "name": "Pumpkaweekly",
-      "url": "https://play.limitlesstcg.com/tournament/6b2831d4d5f70d6bd1a1d30a/details",
-      "startAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b23cc8b0b0fde77631dfdfa",
-      "source": "limitless",
-      "sourceId": "6b23cc8b0b0fde77631dfdfa",
-      "name": "🇧🇷 Hit Challenge #88 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b23cc8b0b0fde77631dfdfa/details",
-      "startAt": "2026-12-21T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2091d0d3a8bbad6366a014",
-      "source": "limitless",
-      "sourceId": "6b2091d0d3a8bbad6366a014",
-      "name": "Sunny's Weekly #287 Jingle Beldums!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2091d0d3a8bbad6366a014/details",
-      "startAt": "2026-12-21T23:05:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -239,6 +179,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2967fe5f0cd3586df604cd",
+      "source": "limitless",
+      "sourceId": "6b2967fe5f0cd3586df604cd",
+      "name": "REFINE Winter Series Session 4: Santa Trackin'",
+      "url": "https://play.limitlesstcg.com/tournament/6b2967fe5f0cd3586df604cd/details",
+      "startAt": "2026-12-24T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b27b3a9688eccc4e903e175",
       "source": "limitless",
       "sourceId": "6b27b3a9688eccc4e903e175",
@@ -344,7 +294,7 @@
       "sourceId": "6a7c9e942b308b6067b52125",
       "name": "Pokemon TCG TOPDECK LEAGUE Hoenn — Finals",
       "url": "https://play.limitlesstcg.com/tournament/6a7c9e942b308b6067b52125/details",
-      "startAt": "2026-12-27T10:00:00.000Z"
+      "startAt": "2026-12-27T09:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -365,6 +315,16 @@
       "name": "The Holon Open - December",
       "url": "https://play.limitlesstcg.com/tournament/6b1037eaada8eea1c94d771f/details",
       "startAt": "2026-12-27T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2968eeef9304f9b97aaa0c",
+      "source": "limitless",
+      "sourceId": "6b2968eeef9304f9b97aaa0c",
+      "name": "Top Deck Trainer Trials #9",
+      "url": "https://play.limitlesstcg.com/tournament/6b2968eeef9304f9b97aaa0c/details",
+      "startAt": "2026-12-27T22:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -442,7 +402,7 @@
       "id": "limitless:6b092f60ada8eea1c94d3a48",
       "source": "limitless",
       "sourceId": "6b092f60ada8eea1c94d3a48",
-      "name": "Premier League #3: GLC on PTCGL (80+ codes)",
+      "name": "Premier League #3 - GLC on PTCGL (80+ codes)",
       "url": "https://play.limitlesstcg.com/tournament/6b092f60ada8eea1c94d3a48/details",
       "startAt": "2026-12-29T19:00:00.000Z"
     },
@@ -835,6 +795,16 @@
       "name": "TOURNAMENT OF DOOM! SEATTLE, AGAIN!",
       "url": "https://play.limitlesstcg.com/tournament/6b2853a4688eccc4e903e870/details",
       "startAt": "2027-01-30T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2957ba5f0cd3586df60330",
+      "source": "limitless",
+      "sourceId": "6b2957ba5f0cd3586df60330",
+      "name": "($150+ Prize Pool) BOUNTY HUNTERS COOKOFF 2027",
+      "url": "https://play.limitlesstcg.com/tournament/6b2957ba5f0cd3586df60330/details",
+      "startAt": "2027-01-30T19:00:00.000Z"
     },
     {
       "format": "Standard",
