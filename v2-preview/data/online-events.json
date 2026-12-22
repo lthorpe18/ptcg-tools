@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T16:08:44.179Z",
+  "generatedAt": "2026-12-22T21:40:30.642Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b21bf01d3a8bbad6366ab18",
-      "source": "limitless",
-      "sourceId": "6b21bf01d3a8bbad6366ab18",
-      "name": "Amyverse Bulk Box Battles #13 🧡 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b21bf01d3a8bbad6366ab18/details",
-      "startAt": "2026-12-22T18:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b252ee1d5f70d6bd1a1b263",
-      "source": "limitless",
-      "sourceId": "6b252ee1d5f70d6bd1a1b263",
-      "name": "Le tournoi des Fiaros - 22.12.2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b252ee1d5f70d6bd1a1b263/details",
-      "startAt": "2026-12-22T19:45:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -165,6 +145,16 @@
       "name": "SEASAC League Challenge #12 (SEASON 7) [50 CODES]",
       "url": "https://play.limitlesstcg.com/tournament/6b27b3a9688eccc4e903e175/details",
       "startAt": "2026-12-24T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2abeb4ef9304f9b97aba91",
+      "source": "limitless",
+      "sourceId": "6b2abeb4ef9304f9b97aba91",
+      "name": "🐍 HAIL HYDRA 🐍 Tournament #2 - Happy Holidays!",
+      "url": "https://play.limitlesstcg.com/tournament/6b2abeb4ef9304f9b97aba91/details",
+      "startAt": "2026-12-24T17:00:00.000Z"
     },
     {
       "format": "Standard",
