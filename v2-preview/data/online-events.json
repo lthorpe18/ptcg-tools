@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:17:42.468Z",
+  "generatedAt": "2026-12-24T00:47:09.275Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b258371d5f70d6bd1a1b6c4",
-      "source": "limitless",
-      "sourceId": "6b258371d5f70d6bd1a1b6c4",
-      "name": "TAVERNA LEAGUE - OFFSEASON #3",
-      "url": "https://play.limitlesstcg.com/tournament/6b258371d5f70d6bd1a1b6c4/details",
-      "startAt": "2026-12-23T20:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b23cdc0d3a8bbad6366bc83",
-      "source": "limitless",
-      "sourceId": "6b23cdc0d3a8bbad6366bc83",
-      "name": "🇧🇷 Hit Challenge #90 | TCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b23cdc0d3a8bbad6366bc83/details",
-      "startAt": "2026-12-23T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2c043bef9304f9b97ac658",
-      "source": "limitless",
-      "sourceId": "6b2c043bef9304f9b97ac658",
-      "name": "🆓 Domino Arena Free S02.T04 [CL]",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c043bef9304f9b97ac658/details",
-      "startAt": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2967fe5f0cd3586df604cd",
-      "source": "limitless",
-      "sourceId": "6b2967fe5f0cd3586df604cd",
-      "name": "REFINE Winter Series Session 4: Santa Trackin'",
-      "url": "https://play.limitlesstcg.com/tournament/6b2967fe5f0cd3586df604cd/details",
-      "startAt": "2026-12-24T00:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -509,6 +469,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2c36375f0cd3586df6249c",
+      "source": "limitless",
+      "sourceId": "6b2c36375f0cd3586df6249c",
+      "name": "🇧🇷 Hit Challenge #67 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b2c36375f0cd3586df6249c/details",
+      "startAt": "2027-01-04T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b134b00ada8eea1c94d9498",
       "source": "limitless",
       "sourceId": "6b134b00ada8eea1c94d9498",
@@ -585,6 +555,16 @@
       "name": "RDG! January Open Qualifier",
       "url": "https://play.limitlesstcg.com/tournament/6a690435937230b102d47bb3/details",
       "startAt": "2027-01-10T01:30:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b2c43e95f0cd3586df625e9",
+      "source": "limitless",
+      "sourceId": "6b2c43e95f0cd3586df625e9",
+      "name": "TWISTER TEAM | FORMATO ESTESO EFG #4",
+      "url": "https://play.limitlesstcg.com/tournament/6b2c43e95f0cd3586df625e9/details",
+      "startAt": "2027-01-10T19:00:00.000Z"
     },
     {
       "format": "Standard",
