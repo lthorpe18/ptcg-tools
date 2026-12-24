@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T09:21:14.328Z",
+  "generatedAt": "2026-12-24T17:26:34.969Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b27b3a9688eccc4e903e175",
-      "source": "limitless",
-      "sourceId": "6b27b3a9688eccc4e903e175",
-      "name": "SEASAC League Challenge #12 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b27b3a9688eccc4e903e175/details",
-      "startAt": "2026-12-24T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2abeb4ef9304f9b97aba91",
-      "source": "limitless",
-      "sourceId": "6b2abeb4ef9304f9b97aba91",
-      "name": "🐍 HAIL HYDRA 🐍 Tournament #2 - Happy Holidays!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2abeb4ef9304f9b97aba91/details",
-      "startAt": "2026-12-24T17:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -297,6 +277,16 @@
       "startAt": "2026-12-28T23:40:00.000Z"
     },
     {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b2d50bfef9304f9b97ad4a1",
+      "source": "limitless",
+      "sourceId": "6b2d50bfef9304f9b97ad4a1",
+      "name": "💰 C.P.U.'s Pauper Tournament! #48",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d50bfef9304f9b97ad4a1/details",
+      "startAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b0de803e0b5cca158bc1125",
@@ -345,6 +335,16 @@
       "name": "Le tournoi des Fiaros - 29.12.2026",
       "url": "https://play.limitlesstcg.com/tournament/6b253320d5f70d6bd1a1b2a8/details",
       "startAt": "2026-12-29T19:45:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2d5116ef9304f9b97ad4a3",
+      "source": "limitless",
+      "sourceId": "6b2d5116ef9304f9b97ad4a3",
+      "name": "♠️ C.P.U.'s Aceless Tournament! #46",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d5116ef9304f9b97ad4a3/details",
+      "startAt": "2026-12-30T00:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -545,6 +545,16 @@
       "name": "V1 Delta Reign Online Tournament #6",
       "url": "https://play.limitlesstcg.com/tournament/6b20ca700b0fde77631de8dd/details",
       "startAt": "2027-01-06T12:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2d0444ef9304f9b97ad264",
+      "source": "limitless",
+      "sourceId": "6b2d0444ef9304f9b97ad264",
+      "name": "Wednesday Weeklies #1 (JAN)",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d0444ef9304f9b97ad264/details",
+      "startAt": "2027-01-06T18:00:00.000Z"
     },
     {
       "format": null,
