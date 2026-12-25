@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T23:14:29.561Z",
+  "generatedAt": "2026-12-25T06:56:52.764Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b24a709d3a8bbad6366c74a",
-      "source": "limitless",
-      "sourceId": "6b24a709d3a8bbad6366c74a",
-      "name": "Rare Candy Club Blitz #15 MERRY CHRISTMAS! 🎄🎄🎄",
-      "url": "https://play.limitlesstcg.com/tournament/6b24a709d3a8bbad6366c74a/details",
-      "startAt": "2026-12-25T01:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -45,6 +35,16 @@
       "name": "Expanded Showroom - PTCGL Expanded #5",
       "url": "https://play.limitlesstcg.com/tournament/6b28789f688eccc4e903ea38/details",
       "startAt": "2026-12-25T13:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b2db5c85f0cd3586df63157",
+      "source": "limitless",
+      "sourceId": "6b2db5c85f0cd3586df63157",
+      "name": "🐍 HAIL HYDRA 🐍 PTCGL Expanded Tournament #1",
+      "url": "https://play.limitlesstcg.com/tournament/6b2db5c85f0cd3586df63157/details",
+      "startAt": "2026-12-25T16:00:00.000Z"
     },
     {
       "format": null,
