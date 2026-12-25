@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T06:56:52.764Z",
+  "generatedAt": "2026-12-25T15:57:54.617Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac0882585920e4d25362895",
-      "source": "limitless",
-      "sourceId": "6ac0882585920e4d25362895",
-      "name": "Oceania Open! | Season 4 - Week 12",
-      "url": "https://play.limitlesstcg.com/tournament/6ac0882585920e4d25362895/details",
-      "startAt": "2026-12-25T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2c904c5f0cd3586df62ad7",
-      "source": "limitless",
-      "sourceId": "6b2c904c5f0cd3586df62ad7",
-      "name": "SEASAC League Challenge #13 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c904c5f0cd3586df62ad7/details",
-      "startAt": "2026-12-25T11:30:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b28789f688eccc4e903ea38",
-      "source": "limitless",
-      "sourceId": "6b28789f688eccc4e903ea38",
-      "name": "Expanded Showroom - PTCGL Expanded #5",
-      "url": "https://play.limitlesstcg.com/tournament/6b28789f688eccc4e903ea38/details",
-      "startAt": "2026-12-25T13:00:00.000Z"
-    },
     {
       "format": "Expanded",
       "platform": "PTCGL",
@@ -44,7 +14,7 @@
       "sourceId": "6b2db5c85f0cd3586df63157",
       "name": "🐍 HAIL HYDRA 🐍 PTCGL Expanded Tournament #1",
       "url": "https://play.limitlesstcg.com/tournament/6b2db5c85f0cd3586df63157/details",
-      "startAt": "2026-12-25T16:00:00.000Z"
+      "startAt": "2026-12-25T16:15:00.000Z"
     },
     {
       "format": null,
