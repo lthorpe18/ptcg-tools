@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:57:54.617Z",
+  "generatedAt": "2026-12-25T21:35:29.654Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b2db5c85f0cd3586df63157",
-      "source": "limitless",
-      "sourceId": "6b2db5c85f0cd3586df63157",
-      "name": "🐍 HAIL HYDRA 🐍 PTCGL Expanded Tournament #1",
-      "url": "https://play.limitlesstcg.com/tournament/6b2db5c85f0cd3586df63157/details",
-      "startAt": "2026-12-25T16:15:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b28fed4688eccc4e903ef5a",
-      "source": "limitless",
-      "sourceId": "6b28fed4688eccc4e903ef5a",
-      "name": "First Day of Christmas ‘the birth of budew’ £15",
-      "url": "https://play.limitlesstcg.com/tournament/6b28fed4688eccc4e903ef5a/details",
-      "startAt": "2026-12-25T20:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "CAM",
@@ -75,6 +55,16 @@
       "name": "Darksiders Boxing Day Bonanza! $130 USD +200 Codes",
       "url": "https://play.limitlesstcg.com/tournament/6b1e3999d3a8bbad63668a9b/details",
       "startAt": "2026-12-26T19:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b2d728e5f0cd3586df62fdc",
+      "source": "limitless",
+      "sourceId": "6b2d728e5f0cd3586df62fdc",
+      "name": "Second day of Christmas BST-MEW",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d728e5f0cd3586df62fdc/details",
+      "startAt": "2026-12-26T20:00:00.000Z"
     },
     {
       "format": null,
@@ -629,6 +619,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b2d06945f0cd3586df62cf5",
+      "source": "limitless",
+      "sourceId": "6b2d06945f0cd3586df62cf5",
+      "name": "Wednesday Weeklies #2 (JAN)",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d06945f0cd3586df62cf5/details",
+      "startAt": "2027-01-13T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b284876d5f70d6bd1a1d3ff",
       "source": "limitless",
       "sourceId": "6b284876d5f70d6bd1a1d3ff",
@@ -675,6 +675,16 @@
       "name": "V1 Delta Reign Online Tournament #8",
       "url": "https://play.limitlesstcg.com/tournament/6b07153aada8eea1c94d2634/details",
       "startAt": "2027-01-20T12:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2d06c6ef9304f9b97ad268",
+      "source": "limitless",
+      "sourceId": "6b2d06c6ef9304f9b97ad268",
+      "name": "Wednesday Weeklies #3 (JAN)",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d06c6ef9304f9b97ad268/details",
+      "startAt": "2027-01-20T18:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -735,6 +745,16 @@
       "name": "V1 Delta Reign Online Tournament #9",
       "url": "https://play.limitlesstcg.com/tournament/6b071570ada8eea1c94d2638/details",
       "startAt": "2027-01-27T12:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b2d06e95f0cd3586df62cf8",
+      "source": "limitless",
+      "sourceId": "6b2d06e95f0cd3586df62cf8",
+      "name": "Wednesday Weeklies #4 (JAN)",
+      "url": "https://play.limitlesstcg.com/tournament/6b2d06e95f0cd3586df62cf8/details",
+      "startAt": "2027-01-27T18:00:00.000Z"
     },
     {
       "format": "Standard",
