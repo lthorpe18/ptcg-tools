@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:35:29.654Z",
+  "generatedAt": "2026-12-26T02:37:58.794Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "CAM",
-      "id": "limitless:6b25e887d5f70d6bd1a1bd6e",
-      "source": "limitless",
-      "sourceId": "6b25e887d5f70d6bd1a1bd6e",
-      "name": "Amyverse Webcam Wonders #37 💙 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b25e887d5f70d6bd1a1bd6e/details",
-      "startAt": "2026-12-25T23:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6ac08e79245696afb3514e0f",
-      "source": "limitless",
-      "sourceId": "6ac08e79245696afb3514e0f",
-      "name": "Budget Build Battles! | Season 9 - Week 12",
-      "url": "https://play.limitlesstcg.com/tournament/6ac08e79245696afb3514e0f/details",
-      "startAt": "2026-12-26T00:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
