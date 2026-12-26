@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T16:38:58.031Z",
+  "generatedAt": "2026-12-26T20:27:17.159Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -9,42 +9,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b2c01725f0cd3586df61f26",
+      "id": "limitless:6b301ef905a20e299439b52e",
       "source": "limitless",
-      "sourceId": "6b2c01725f0cd3586df61f26",
-      "name": "🐍 HAIL HYDRA 🐍 Tournament #3 (W/ Banlist)",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c01725f0cd3586df61f26/details",
-      "startAt": "2026-12-26T17:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1e3999d3a8bbad63668a9b",
-      "source": "limitless",
-      "sourceId": "6b1e3999d3a8bbad63668a9b",
-      "name": "Darksiders Boxing Day Bonanza! $130 USD +200 Codes",
-      "url": "https://play.limitlesstcg.com/tournament/6b1e3999d3a8bbad63668a9b/details",
-      "startAt": "2026-12-26T19:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGO",
-      "id": "limitless:6b2fd64b1778cf2281e8346d",
-      "source": "limitless",
-      "sourceId": "6b2fd64b1778cf2281e8346d",
-      "name": "Cardboard Warriors - GLC on PTCGO #11",
-      "url": "https://play.limitlesstcg.com/tournament/6b2fd64b1778cf2281e8346d/details",
-      "startAt": "2026-12-26T19:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b2d728e5f0cd3586df62fdc",
-      "source": "limitless",
-      "sourceId": "6b2d728e5f0cd3586df62fdc",
-      "name": "Second day of Christmas BST-MEW",
-      "url": "https://play.limitlesstcg.com/tournament/6b2d728e5f0cd3586df62fdc/details",
-      "startAt": "2026-12-26T20:00:00.000Z"
+      "sourceId": "6b301ef905a20e299439b52e",
+      "name": "Merry Christmas TCG Tour #2 🎄",
+      "url": "https://play.limitlesstcg.com/tournament/6b301ef905a20e299439b52e/details",
+      "startAt": "2026-12-26T21:00:00.000Z"
     },
     {
       "format": null,
@@ -539,6 +509,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b3010131778cf2281e837eb",
+      "source": "limitless",
+      "sourceId": "6b3010131778cf2281e837eb",
+      "name": "🇧🇷 Hit Cup #25 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3010131778cf2281e837eb/details",
+      "startAt": "2027-01-06T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b20ca700b0fde77631de8dd",
       "source": "limitless",
       "sourceId": "6b20ca700b0fde77631de8dd",
@@ -557,6 +537,26 @@
       "startAt": "2027-01-06T18:00:00.000Z"
     },
     {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b301d8805a20e299439b502",
+      "source": "limitless",
+      "sourceId": "6b301d8805a20e299439b502",
+      "name": "🇧🇷 Hit Challenge #91 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b301d8805a20e299439b502/details",
+      "startAt": "2027-01-06T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b301e011778cf2281e839ee",
+      "source": "limitless",
+      "sourceId": "6b301e011778cf2281e839ee",
+      "name": "🇧🇷 Hit Challenge #92 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b301e011778cf2281e839ee/details",
+      "startAt": "2027-01-07T23:00:00.000Z"
+    },
+    {
       "format": null,
       "platform": "PTCGL",
       "id": "limitless:6b284822d5f70d6bd1a1d3fd",
@@ -565,6 +565,16 @@
       "name": "Turtwig Den Revival Series Season 2 Challenge 14",
       "url": "https://play.limitlesstcg.com/tournament/6b284822d5f70d6bd1a1d3fd/details",
       "startAt": "2027-01-08T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b301f7f1778cf2281e83a00",
+      "source": "limitless",
+      "sourceId": "6b301f7f1778cf2281e83a00",
+      "name": "🇧🇷 Hit Challenge #93 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b301f7f1778cf2281e83a00/details",
+      "startAt": "2027-01-08T23:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -595,6 +605,26 @@
       "name": "TOURNAMENT OF DOOM! MY GLASSES!?!?!",
       "url": "https://play.limitlesstcg.com/tournament/6b285315688eccc4e903e86e/details",
       "startAt": "2027-01-09T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3021a21778cf2281e83a13",
+      "source": "limitless",
+      "sourceId": "6b3021a21778cf2281e83a13",
+      "name": "🇧🇷 Hit Challenge #94 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3021a21778cf2281e83a13/details",
+      "startAt": "2027-01-09T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b30224e1778cf2281e83a15",
+      "source": "limitless",
+      "sourceId": "6b30224e1778cf2281e83a15",
+      "name": "🇧🇷 Hit Challenge #95 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b30224e1778cf2281e83a15/details",
+      "startAt": "2027-01-09T23:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -665,6 +695,16 @@
       "name": "Turtwig Den Revival Series Season 2 Challenge 15",
       "url": "https://play.limitlesstcg.com/tournament/6b284876d5f70d6bd1a1d3ff/details",
       "startAt": "2027-01-15T17:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b30186805a20e299439b43f",
+      "source": "limitless",
+      "sourceId": "6b30186805a20e299439b43f",
+      "name": "🇧🇷 Hit Cup #26 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b30186805a20e299439b43f/details",
+      "startAt": "2027-01-16T00:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -764,6 +804,16 @@
       "sourceId": "6b134b5ce0b5cca158bc4039",
       "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134b5ce0b5cca158bc4039/details",
+      "startAt": "2027-01-26T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3018ce05a20e299439b442",
+      "source": "limitless",
+      "sourceId": "6b3018ce05a20e299439b442",
+      "name": "🇧🇷 Hit Cup #27 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3018ce05a20e299439b442/details",
       "startAt": "2027-01-26T00:00:00.000Z"
     },
     {
@@ -874,6 +924,16 @@
       "sourceId": "6b134de0e0b5cca158bc405c",
       "name": "Elite Four Fridays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134de0e0b5cca158bc405c/details",
+      "startAt": "2027-02-06T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3019581778cf2281e839c9",
+      "source": "limitless",
+      "sourceId": "6b3019581778cf2281e839c9",
+      "name": "🇧🇷 Hit Cup #28 | TCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3019581778cf2281e839c9/details",
       "startAt": "2027-02-06T00:00:00.000Z"
     },
     {
