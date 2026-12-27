@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:57:32.053Z",
+  "generatedAt": "2026-12-27T19:08:28.418Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b15b3ab13afd1a674545a4f",
-      "source": "limitless",
-      "sourceId": "6b15b3ab13afd1a674545a4f",
-      "name": "Finisterrae Series Elite Cup TCG #1",
-      "url": "https://play.limitlesstcg.com/tournament/6b15b3ab13afd1a674545a4f/details",
-      "startAt": "2026-12-27T15:00:00.000Z"
-    },
-    {
-      "format": "EX Series (RS–PK)",
-      "platform": "SIM",
-      "id": "limitless:6b1037eaada8eea1c94d771f",
-      "source": "limitless",
-      "sourceId": "6b1037eaada8eea1c94d771f",
-      "name": "The Holon Open - December",
-      "url": "https://play.limitlesstcg.com/tournament/6b1037eaada8eea1c94d771f/details",
-      "startAt": "2026-12-27T17:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b3059831778cf2281e83c1e",
-      "source": "limitless",
-      "sourceId": "6b3059831778cf2281e83c1e",
-      "name": "Third day of Christmas (£100) SVI-ASC",
-      "url": "https://play.limitlesstcg.com/tournament/6b3059831778cf2281e83c1e/details",
-      "startAt": "2026-12-27T19:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -45,16 +15,6 @@
       "name": "Top Deck Trainer Trials #9",
       "url": "https://play.limitlesstcg.com/tournament/6b2968eeef9304f9b97aaa0c/details",
       "startAt": "2026-12-27T22:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b045e1ce0b5cca158bbbb94",
-      "source": "limitless",
-      "sourceId": "6b045e1ce0b5cca158bbbb94",
-      "name": "Copa Elemental Cusca 🇸🇻 #4 PTCG Live",
-      "url": "https://play.limitlesstcg.com/tournament/6b045e1ce0b5cca158bbbb94/details",
-      "startAt": "2026-12-28T01:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -469,6 +429,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b314a451778cf2281e84444",
+      "source": "limitless",
+      "sourceId": "6b314a451778cf2281e84444",
+      "name": "Torneo Relámpago ⚡ #103 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314a451778cf2281e84444/details",
+      "startAt": "2027-01-06T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b20ca700b0fde77631de8dd",
       "source": "limitless",
       "sourceId": "6b20ca700b0fde77631de8dd",
@@ -515,6 +485,16 @@
       "name": "🇧🇷 Hit Challenge #92 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b301e011778cf2281e839ee/details",
       "startAt": "2027-01-07T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b314ac91778cf2281e84455",
+      "source": "limitless",
+      "sourceId": "6b314ac91778cf2281e84455",
+      "name": "Torneo Relámpago ⚡ #104 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314ac91778cf2281e84455/details",
+      "startAt": "2027-01-08T01:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -649,6 +629,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b314b1f05a20e299439c3eb",
+      "source": "limitless",
+      "sourceId": "6b314b1f05a20e299439c3eb",
+      "name": "Torneo Relámpago ⚡ #105 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314b1f05a20e299439c3eb/details",
+      "startAt": "2027-01-13T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0714ffada8eea1c94d262f",
       "source": "limitless",
       "sourceId": "6b0714ffada8eea1c94d262f",
@@ -665,6 +655,16 @@
       "name": "Wednesday Weeklies #2 (JAN)",
       "url": "https://play.limitlesstcg.com/tournament/6b2d06945f0cd3586df62cf5/details",
       "startAt": "2027-01-13T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b314b4505a20e299439c3ec",
+      "source": "limitless",
+      "sourceId": "6b314b4505a20e299439c3ec",
+      "name": "Torneo Relámpago ⚡ #106 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314b4505a20e299439c3ec/details",
+      "startAt": "2027-01-15T01:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -739,6 +739,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b314bac05a20e299439c442",
+      "source": "limitless",
+      "sourceId": "6b314bac05a20e299439c442",
+      "name": "Torneo Relámpago ⚡ #107 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314bac05a20e299439c442/details",
+      "startAt": "2027-01-20T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b07153aada8eea1c94d2634",
       "source": "limitless",
       "sourceId": "6b07153aada8eea1c94d2634",
@@ -755,6 +765,16 @@
       "name": "Wednesday Weeklies #3 (JAN)",
       "url": "https://play.limitlesstcg.com/tournament/6b2d06c6ef9304f9b97ad268/details",
       "startAt": "2027-01-20T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b314bec1778cf2281e84465",
+      "source": "limitless",
+      "sourceId": "6b314bec1778cf2281e84465",
+      "name": "Torneo Relámpago ⚡ #108 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314bec1778cf2281e84465/details",
+      "startAt": "2027-01-22T01:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -839,6 +859,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b314cc91778cf2281e8446a",
+      "source": "limitless",
+      "sourceId": "6b314cc91778cf2281e8446a",
+      "name": "Torneo Relámpago ⚡ #109 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314cc91778cf2281e8446a/details",
+      "startAt": "2027-01-27T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b071570ada8eea1c94d2638",
       "source": "limitless",
       "sourceId": "6b071570ada8eea1c94d2638",
@@ -855,6 +885,16 @@
       "name": "Wednesday Weeklies #4 (JAN)",
       "url": "https://play.limitlesstcg.com/tournament/6b2d06e95f0cd3586df62cf8/details",
       "startAt": "2027-01-27T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b314cef05a20e299439c449",
+      "source": "limitless",
+      "sourceId": "6b314cef05a20e299439c449",
+      "name": "Torneo Relámpago ⚡ #110 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b314cef05a20e299439c449/details",
+      "startAt": "2027-01-29T01:30:00.000Z"
     },
     {
       "format": "Standard",
