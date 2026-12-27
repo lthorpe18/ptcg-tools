@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T06:32:14.153Z",
+  "generatedAt": "2026-12-27T13:57:32.053Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2f945b1778cf2281e8321b",
-      "source": "limitless",
-      "sourceId": "6b2f945b1778cf2281e8321b",
-      "name": "OCE Sunday Scrims 5",
-      "url": "https://play.limitlesstcg.com/tournament/6b2f945b1778cf2281e8321b/details",
-      "startAt": "2026-12-27T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": null,
-      "id": "limitless:6a7c9e942b308b6067b52125",
-      "source": "limitless",
-      "sourceId": "6a7c9e942b308b6067b52125",
-      "name": "Pokemon TCG TOPDECK LEAGUE Hoenn — Finals",
-      "url": "https://play.limitlesstcg.com/tournament/6a7c9e942b308b6067b52125/details",
-      "startAt": "2026-12-27T09:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2c90bfef9304f9b97ad07e",
-      "source": "limitless",
-      "sourceId": "6b2c90bfef9304f9b97ad07e",
-      "name": "SEASAC League Challenge #15 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c90bfef9304f9b97ad07e/details",
-      "startAt": "2026-12-27T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2a4a28ef9304f9b97ab514",
-      "source": "limitless",
-      "sourceId": "6b2a4a28ef9304f9b97ab514",
-      "name": "Tournoi amical LEAGUE canto N67° SPECIAL",
-      "url": "https://play.limitlesstcg.com/tournament/6b2a4a28ef9304f9b97ab514/details",
-      "startAt": "2026-12-27T13:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
