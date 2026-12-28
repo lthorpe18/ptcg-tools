@@ -1,61 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T07:22:58.912Z",
+  "generatedAt": "2026-12-28T19:25:18.843Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2c9596ef9304f9b97ad092",
-      "source": "limitless",
-      "sourceId": "6b2c9596ef9304f9b97ad092",
-      "name": "SEASAC League Challenge #16 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c9596ef9304f9b97ad092/details",
-      "startAt": "2026-12-28T11:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b304d5105a20e299439ba4a",
-      "source": "limitless",
-      "sourceId": "6b304d5105a20e299439ba4a",
-      "name": "🐍 HAIL HYDRA 🐍 Tournament #4",
-      "url": "https://play.limitlesstcg.com/tournament/6b304d5105a20e299439ba4a/details",
-      "startAt": "2026-12-28T16:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b294221ef9304f9b97aa7e8",
-      "source": "limitless",
-      "sourceId": "6b294221ef9304f9b97aa7e8",
-      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b294221ef9304f9b97aa7e8/details",
-      "startAt": "2026-12-28T17:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b2bd7f1ef9304f9b97ac499",
-      "source": "limitless",
-      "sourceId": "6b2bd7f1ef9304f9b97ac499",
-      "name": "TurboBlaze GLC Async Challenge - Jan 2027",
-      "url": "https://play.limitlesstcg.com/tournament/6b2bd7f1ef9304f9b97ac499/details",
-      "startAt": "2026-12-28T17:00:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b305b6305a20e299439bb15",
-      "source": "limitless",
-      "sourceId": "6b305b6305a20e299439bb15",
-      "name": "Fourth Day of Christmas (£100) BUDEW ONLY EXPANDED",
-      "url": "https://play.limitlesstcg.com/tournament/6b305b6305a20e299439bb15/details",
-      "startAt": "2026-12-28T19:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -149,6 +99,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b324e6005a20e299439cd48",
+      "source": "limitless",
+      "sourceId": "6b324e6005a20e299439cd48",
+      "name": "👑THE LAST CROWN OF THE YEAR👑 (50€ winner)",
+      "url": "https://play.limitlesstcg.com/tournament/6b324e6005a20e299439cd48/details",
+      "startAt": "2026-12-29T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b253320d5f70d6bd1a1b2a8",
       "source": "limitless",
       "sourceId": "6b253320d5f70d6bd1a1b2a8",
@@ -189,6 +149,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b32492f1778cf2281e84ef7",
+      "source": "limitless",
+      "sourceId": "6b32492f1778cf2281e84ef7",
+      "name": "SEASAC League Challenge #18 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b32492f1778cf2281e84ef7/details",
+      "startAt": "2026-12-30T11:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b2c7057ef9304f9b97acec2",
       "source": "limitless",
       "sourceId": "6b2c7057ef9304f9b97acec2",
@@ -225,6 +195,16 @@
       "name": "REFINE Winter Series 5: New Year's Yveltal",
       "url": "https://play.limitlesstcg.com/tournament/6b2c99f7ef9304f9b97ad0d0/details",
       "startAt": "2026-12-31T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3249431778cf2281e84ef8",
+      "source": "limitless",
+      "sourceId": "6b3249431778cf2281e84ef8",
+      "name": "SEASAC League Challenge #19 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b3249431778cf2281e84ef8/details",
+      "startAt": "2026-12-31T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -345,6 +325,16 @@
       "name": "🪎Vault Of Games #17🪙|REGIONAL FORMAT🏆| NEW YEAR",
       "url": "https://play.limitlesstcg.com/tournament/6b31b12005a20e299439c8f4/details",
       "startAt": "2027-01-03T02:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3255571778cf2281e84f8e",
+      "source": "limitless",
+      "sourceId": "6b3255571778cf2281e84f8e",
+      "name": "OCE Sunday Scrims 6 Happy New Year",
+      "url": "https://play.limitlesstcg.com/tournament/6b3255571778cf2281e84f8e/details",
+      "startAt": "2027-01-03T08:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -1139,6 +1129,26 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b3265cb05a20e299439ce38",
+      "source": "limitless",
+      "sourceId": "6b3265cb05a20e299439ce38",
+      "name": "Torneo Relámpago ⚡ #115 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3265cb05a20e299439ce38/details",
+      "startAt": "2027-02-17T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b32660905a20e299439ce3c",
+      "source": "limitless",
+      "sourceId": "6b32660905a20e299439ce3c",
+      "name": "Torneo Relámpago ⚡ #117 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b32660905a20e299439ce3c/details",
+      "startAt": "2027-02-19T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b30425b05a20e299439b993",
       "source": "limitless",
       "sourceId": "6b30425b05a20e299439b993",
@@ -1195,6 +1205,26 @@
       "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134bbbe0b5cca158bc403f/details",
       "startAt": "2027-02-22T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3266bc05a20e299439ce42",
+      "source": "limitless",
+      "sourceId": "6b3266bc05a20e299439ce42",
+      "name": "Torneo Relámpago ⚡ #118 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3266bc05a20e299439ce42/details",
+      "startAt": "2027-02-24T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3266bb1778cf2281e85061",
+      "source": "limitless",
+      "sourceId": "6b3266bb1778cf2281e85061",
+      "name": "Torneo Relámpago ⚡ #119 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b3266bb1778cf2281e85061/details",
+      "startAt": "2027-02-26T01:30:00.000Z"
     },
     {
       "format": "Standard",
