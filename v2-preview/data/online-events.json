@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T19:08:28.418Z",
+  "generatedAt": "2026-12-28T00:14:58.670Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2968eeef9304f9b97aaa0c",
-      "source": "limitless",
-      "sourceId": "6b2968eeef9304f9b97aaa0c",
-      "name": "Top Deck Trainer Trials #9",
-      "url": "https://play.limitlesstcg.com/tournament/6b2968eeef9304f9b97aaa0c/details",
-      "startAt": "2026-12-27T22:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -979,12 +969,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b31a7751778cf2281e8495a",
+      "source": "limitless",
+      "sourceId": "6b31a7751778cf2281e8495a",
+      "name": "Torneo Relámpago ⚡ #111 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b31a7751778cf2281e8495a/details",
+      "startAt": "2027-02-03T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b0715d4e0b5cca158bbd38c",
       "source": "limitless",
       "sourceId": "6b0715d4e0b5cca158bbd38c",
       "name": "V1 Delta Reign Online Tournament #10",
       "url": "https://play.limitlesstcg.com/tournament/6b0715d4e0b5cca158bbd38c/details",
       "startAt": "2027-02-03T12:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b31a7a505a20e299439c88e",
+      "source": "limitless",
+      "sourceId": "6b31a7a505a20e299439c88e",
+      "name": "Torneo Relámpago ⚡ #112 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b31a7a505a20e299439c88e/details",
+      "startAt": "2027-02-05T01:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -1045,6 +1055,26 @@
       "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
       "url": "https://play.limitlesstcg.com/tournament/6b134b8ae0b5cca158bc403c/details",
       "startAt": "2027-02-09T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b31a7fb05a20e299439c891",
+      "source": "limitless",
+      "sourceId": "6b31a7fb05a20e299439c891",
+      "name": "Torneo Relámpago ⚡ #113 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b31a7fb05a20e299439c891/details",
+      "startAt": "2027-02-10T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b31a81805a20e299439c892",
+      "source": "limitless",
+      "sourceId": "6b31a81805a20e299439c892",
+      "name": "Torneo Relámpago ⚡ #114 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b31a81805a20e299439c892/details",
+      "startAt": "2027-02-12T01:30:00.000Z"
     },
     {
       "format": "Standard",
