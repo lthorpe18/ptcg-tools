@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T00:14:58.670Z",
+  "generatedAt": "2026-12-28T07:22:58.912Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b20c3e40b0fde77631de8be",
-      "source": "limitless",
-      "sourceId": "6b20c3e40b0fde77631de8be",
-      "name": "Sisterhood Showdown #4 💗 Girls & Enbies!",
-      "url": "https://play.limitlesstcg.com/tournament/6b20c3e40b0fde77631de8be/details",
-      "startAt": "2026-12-28T01:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2234bed3a8bbad6366af24",
-      "source": "limitless",
-      "sourceId": "6b2234bed3a8bbad6366af24",
-      "name": "Rare Candy Club Showdown #58 Invitationals Soon!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2234bed3a8bbad6366af24/details",
-      "startAt": "2026-12-28T01:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -359,6 +339,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b31b12005a20e299439c8f4",
+      "source": "limitless",
+      "sourceId": "6b31b12005a20e299439c8f4",
+      "name": "🪎Vault Of Games #17🪙|REGIONAL FORMAT🏆| NEW YEAR",
+      "url": "https://play.limitlesstcg.com/tournament/6b31b12005a20e299439c8f4/details",
+      "startAt": "2027-01-03T02:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6ac51749245696afb3517965",
       "source": "limitless",
       "sourceId": "6ac51749245696afb3517965",
@@ -374,6 +364,16 @@
       "sourceId": "6b1e03880b0fde77631dcbb9",
       "name": "RCC FINAL SHOWDOWN INVITATIONAL | $100 USD",
       "url": "https://play.limitlesstcg.com/tournament/6b1e03880b0fde77631dcbb9/details",
+      "startAt": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b31cadd05a20e299439cac5",
+      "source": "limitless",
+      "sourceId": "6b31cadd05a20e299439cac5",
+      "name": "Sisterhood Showdown #5 💗 Girls & Enbies!",
+      "url": "https://play.limitlesstcg.com/tournament/6b31cadd05a20e299439cac5/details",
       "startAt": "2027-01-04T01:00:00.000Z"
     },
     {
