@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:02:57.624Z",
+  "generatedAt": "2026-12-29T21:32:25.550Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
@@ -9,52 +9,12 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b2b01fd5f0cd3586df61783",
+      "id": "limitless:6b34070105a20e299439e67f",
       "source": "limitless",
-      "sourceId": "6b2b01fd5f0cd3586df61783",
-      "name": "Amyverse Bulk Box Battles #14 🧡 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2b01fd5f0cd3586df61783/details",
-      "startAt": "2026-12-29T18:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b092f60ada8eea1c94d3a48",
-      "source": "limitless",
-      "sourceId": "6b092f60ada8eea1c94d3a48",
-      "name": "Premier League #3 - GLC on PTCGL (80+ codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6b092f60ada8eea1c94d3a48/details",
-      "startAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b324e6005a20e299439cd48",
-      "source": "limitless",
-      "sourceId": "6b324e6005a20e299439cd48",
-      "name": "👑THE LAST CROWN OF THE YEAR👑 (50€ winner)",
-      "url": "https://play.limitlesstcg.com/tournament/6b324e6005a20e299439cd48/details",
-      "startAt": "2026-12-29T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b253320d5f70d6bd1a1b2a8",
-      "source": "limitless",
-      "sourceId": "6b253320d5f70d6bd1a1b2a8",
-      "name": "Le tournoi des Fiaros - 29.12.2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b253320d5f70d6bd1a1b2a8/details",
-      "startAt": "2026-12-29T19:45:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b305ca61778cf2281e83c50",
-      "source": "limitless",
-      "sourceId": "6b305ca61778cf2281e83c50",
-      "name": "Fifth day of Xmas (£100) BRS-TEF",
-      "url": "https://play.limitlesstcg.com/tournament/6b305ca61778cf2281e83c50/details",
-      "startAt": "2026-12-29T20:00:00.000Z"
+      "sourceId": "6b34070105a20e299439e67f",
+      "name": "Torneo Gratis Sidedeck Online 29 Diciembre",
+      "url": "https://play.limitlesstcg.com/tournament/6b34070105a20e299439e67f/details",
+      "startAt": "2026-12-29T23:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -75,6 +35,16 @@
       "name": "Torneo Relámpago ⚡ #102 PTCG Live (25 CODES)",
       "url": "https://play.limitlesstcg.com/tournament/6b045c8ce0b5cca158bbbb83/details",
       "startAt": "2026-12-30T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b341cbe1778cf2281e86700",
+      "source": "limitless",
+      "sourceId": "6b341cbe1778cf2281e86700",
+      "name": "🪎Vault Of Games | 🌙 NOT SO Midnight Madness #36",
+      "url": "https://play.limitlesstcg.com/tournament/6b341cbe1778cf2281e86700/details",
+      "startAt": "2026-12-30T03:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -207,6 +177,16 @@
       "startAt": "2027-01-01T17:05:00.000Z"
     },
     {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b33f6d01778cf2281e8639b",
+      "source": "limitless",
+      "sourceId": "6b33f6d01778cf2281e8639b",
+      "name": "Nightshades Expanded Fun",
+      "url": "https://play.limitlesstcg.com/tournament/6b33f6d01778cf2281e8639b/details",
+      "startAt": "2027-01-01T18:00:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "CAM",
       "id": "limitless:6b2f31b31778cf2281e83035",
@@ -295,6 +275,16 @@
       "name": "OCE Sunday Scrims 6 Happy New Year",
       "url": "https://play.limitlesstcg.com/tournament/6b3255571778cf2281e84f8e/details",
       "startAt": "2027-01-03T08:30:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGO",
+      "id": "limitless:6b33c1b605a20e299439e185",
+      "source": "limitless",
+      "sourceId": "6b33c1b605a20e299439e185",
+      "name": "Torneio Expandido de Férias",
+      "url": "https://play.limitlesstcg.com/tournament/6b33c1b605a20e299439e185/details",
+      "startAt": "2027-01-03T17:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -595,6 +585,16 @@
       "name": "The Return of Redacted! Expanded (50 Codes)",
       "url": "https://play.limitlesstcg.com/tournament/6b1ff182d3a8bbad63669786/details",
       "startAt": "2027-01-09T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b340e1c1778cf2281e8653b",
+      "source": "limitless",
+      "sourceId": "6b340e1c1778cf2281e8653b",
+      "name": "Pokemon TCG Lounge: Dragapult-Free Tournament #3",
+      "url": "https://play.limitlesstcg.com/tournament/6b340e1c1778cf2281e8653b/details",
+      "startAt": "2027-01-10T01:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -1309,6 +1309,26 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b33cb1405a20e299439e1b3",
+      "source": "limitless",
+      "sourceId": "6b33cb1405a20e299439e1b3",
+      "name": "Torneo Relámpago ⚡ #120 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b33cb1405a20e299439e1b3/details",
+      "startAt": "2027-03-03T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b33cb421778cf2281e86174",
+      "source": "limitless",
+      "sourceId": "6b33cb421778cf2281e86174",
+      "name": "Torneo Relámpago ⚡ #121 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b33cb421778cf2281e86174/details",
+      "startAt": "2027-03-05T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b30429605a20e299439b996",
       "source": "limitless",
       "sourceId": "6b30429605a20e299439b996",
@@ -1335,6 +1355,26 @@
       "name": "Budget Build Battles! | Season 10 - Week 9",
       "url": "https://play.limitlesstcg.com/tournament/6b3043df1778cf2281e83b88/details",
       "startAt": "2027-03-06T00:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b33cddd05a20e299439e1c5",
+      "source": "limitless",
+      "sourceId": "6b33cddd05a20e299439e1c5",
+      "name": "Torneo Relámpago ⚡ #122 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b33cddd05a20e299439e1c5/details",
+      "startAt": "2027-03-10T01:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b33ce0c1778cf2281e861c0",
+      "source": "limitless",
+      "sourceId": "6b33ce0c1778cf2281e861c0",
+      "name": "Torneo Relámpago ⚡ #123 PTCG Live",
+      "url": "https://play.limitlesstcg.com/tournament/6b33ce0c1778cf2281e861c0/details",
+      "startAt": "2027-03-12T01:30:00.000Z"
     },
     {
       "format": "Standard",
