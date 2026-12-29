@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T03:12:42.986Z",
+  "generatedAt": "2026-12-29T13:02:57.624Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1789c510f9412be58b8712",
-      "source": "limitless",
-      "sourceId": "6b1789c510f9412be58b8712",
-      "name": "CHALLENGE OF DOOM! THE GIFT!",
-      "url": "https://play.limitlesstcg.com/tournament/6b1789c510f9412be58b8712/details",
-      "startAt": "2026-12-29T04:15:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2f380605a20e299439ac47",
-      "source": "limitless",
-      "sourceId": "6b2f380605a20e299439ac47",
-      "name": "SEASAC League Challenge #17 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b2f380605a20e299439ac47/details",
-      "startAt": "2026-12-29T11:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -82,7 +62,7 @@
       "id": "limitless:6b2d74efef9304f9b97ad5a8",
       "source": "limitless",
       "sourceId": "6b2d74efef9304f9b97ad5a8",
-      "name": "Last Prize Invitational",
+      "name": "Last Prize Invitational ($25)",
       "url": "https://play.limitlesstcg.com/tournament/6b2d74efef9304f9b97ad5a8/details",
       "startAt": "2026-12-30T00:00:00.000Z"
     },
@@ -262,9 +242,19 @@
       "id": "limitless:6b1788d113afd1a67454692d",
       "source": "limitless",
       "sourceId": "6b1788d113afd1a67454692d",
-      "name": "TOURNAMENT OF DOOM! IS IT 2028 YET?",
+      "name": "TOURNAMENT OF DOOM! Coin Flips Won?",
       "url": "https://play.limitlesstcg.com/tournament/6b1788d113afd1a67454692d/details",
       "startAt": "2027-01-02T03:35:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b33455405a20e299439deb2",
+      "source": "limitless",
+      "sourceId": "6b33455405a20e299439deb2",
+      "name": "TSL觉醒杯",
+      "url": "https://play.limitlesstcg.com/tournament/6b33455405a20e299439deb2/details",
+      "startAt": "2027-01-02T06:00:00.000Z"
     },
     {
       "format": "EX Series (RS–PK)",
@@ -275,16 +265,6 @@
       "name": "The 3rd🏖️EX Yokohama Open⭐️",
       "url": "https://play.limitlesstcg.com/tournament/6b06a29aada8eea1c94d234d/details",
       "startAt": "2027-01-02T21:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1fedef0b0fde77631ddc9d",
-      "source": "limitless",
-      "sourceId": "6b1fedef0b0fde77631ddc9d",
-      "name": "The Return of Redacted! Standard (50 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1fedef0b0fde77631ddc9d/details",
-      "startAt": "2027-01-02T23:05:00.000Z"
     },
     {
       "format": null,
@@ -329,6 +309,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b1fedef0b0fde77631ddc9d",
+      "source": "limitless",
+      "sourceId": "6b1fedef0b0fde77631ddc9d",
+      "name": "The Return of Redacted! Standard (50 Codes)",
+      "url": "https://play.limitlesstcg.com/tournament/6b1fedef0b0fde77631ddc9d/details",
+      "startAt": "2027-01-03T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b1e03880b0fde77631dcbb9",
       "source": "limitless",
       "sourceId": "6b1e03880b0fde77631dcbb9",
@@ -359,12 +349,32 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b3396d91778cf2281e85f13",
+      "source": "limitless",
+      "sourceId": "6b3396d91778cf2281e85f13",
+      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+      "url": "https://play.limitlesstcg.com/tournament/6b3396d91778cf2281e85f13/details",
+      "startAt": "2027-01-04T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b2c36375f0cd3586df6249c",
       "source": "limitless",
       "sourceId": "6b2c36375f0cd3586df6249c",
       "name": "🇧🇷 Hit Challenge #67 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b2c36375f0cd3586df6249c/details",
       "startAt": "2027-01-04T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b33211f05a20e299439dc56",
+      "source": "limitless",
+      "sourceId": "6b33211f05a20e299439dc56",
+      "name": "Sunny's Weekly #289 2027: The Opening Act!",
+      "url": "https://play.limitlesstcg.com/tournament/6b33211f05a20e299439dc56/details",
+      "startAt": "2027-01-04T23:05:00.000Z"
     },
     {
       "format": "Standard",
@@ -385,6 +395,16 @@
       "name": "🆓 Domino Arena Free S04.T04 [CL]",
       "url": "https://play.limitlesstcg.com/tournament/6b32ecec1778cf2281e859e3/details",
       "startAt": "2027-01-05T00:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b3397d005a20e299439e044",
+      "source": "limitless",
+      "sourceId": "6b3397d005a20e299439e044",
+      "name": "🏆Moujii's Dojo🏆 1# Expanded",
+      "url": "https://play.limitlesstcg.com/tournament/6b3397d005a20e299439e044/details",
+      "startAt": "2027-01-05T17:00:00.000Z"
     },
     {
       "format": "Standard",
