@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T21:32:25.550Z",
+  "generatedAt": "2026-12-30T02:59:18.268Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b34070105a20e299439e67f",
-      "source": "limitless",
-      "sourceId": "6b34070105a20e299439e67f",
-      "name": "Torneo Gratis Sidedeck Online 29 Diciembre",
-      "url": "https://play.limitlesstcg.com/tournament/6b34070105a20e299439e67f/details",
-      "startAt": "2026-12-29T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2d74efef9304f9b97ad5a8",
-      "source": "limitless",
-      "sourceId": "6b2d74efef9304f9b97ad5a8",
-      "name": "Last Prize Invitational ($25)",
-      "url": "https://play.limitlesstcg.com/tournament/6b2d74efef9304f9b97ad5a8/details",
-      "startAt": "2026-12-30T00:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b045c8ce0b5cca158bbbb83",
-      "source": "limitless",
-      "sourceId": "6b045c8ce0b5cca158bbbb83",
-      "name": "Torneo Relámpago ⚡ #102 PTCG Live (25 CODES)",
-      "url": "https://play.limitlesstcg.com/tournament/6b045c8ce0b5cca158bbbb83/details",
-      "startAt": "2026-12-30T01:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -85,6 +55,16 @@
       "name": "Amyverse PTCG Live Weekly #28 💛 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b2c7057ef9304f9b97acec2/details",
       "startAt": "2026-12-30T19:00:00.000Z"
+    },
+    {
+      "format": "Expanded",
+      "platform": "PTCGL",
+      "id": "limitless:6b343fdc05a20e299439ebdb",
+      "source": "limitless",
+      "sourceId": "6b343fdc05a20e299439ebdb",
+      "name": "Sixth day of Xmas SUM-UNB",
+      "url": "https://play.limitlesstcg.com/tournament/6b343fdc05a20e299439ebdb/details",
+      "startAt": "2026-12-30T19:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -195,6 +175,16 @@
       "name": "Amyverse Webcam Wonders #38 💙 Cash Prize!",
       "url": "https://play.limitlesstcg.com/tournament/6b2f31b31778cf2281e83035/details",
       "startAt": "2027-01-01T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b342fd41778cf2281e8686a",
+      "source": "limitless",
+      "sourceId": "6b342fd41778cf2281e8686a",
+      "name": "FULL BENCH FRIDAYS $CASH $10 #16",
+      "url": "https://play.limitlesstcg.com/tournament/6b342fd41778cf2281e8686a/details",
+      "startAt": "2027-01-01T23:15:00.000Z"
     },
     {
       "format": "Standard",
@@ -395,6 +385,16 @@
       "name": "🏆Moujii's Dojo🏆 1# Expanded",
       "url": "https://play.limitlesstcg.com/tournament/6b3397d005a20e299439e044/details",
       "startAt": "2027-01-05T17:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b34514305a20e299439ecd2",
+      "source": "limitless",
+      "sourceId": "6b34514305a20e299439ecd2",
+      "name": "Amyverse Bulk Box Battles #15 🧡 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b34514305a20e299439ecd2/details",
+      "startAt": "2027-01-05T18:00:00.000Z"
     },
     {
       "format": "Standard",
