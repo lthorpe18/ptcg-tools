@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T12:15:48.523Z",
+  "generatedAt": "2026-12-30T19:53:42.021Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b32be4b1778cf2281e85637",
-      "source": "limitless",
-      "sourceId": "6b32be4b1778cf2281e85637",
-      "name": "🐍 HAIL HYDRA 🐍 GLC Tournament #1 EEVEE RULE TEST",
-      "url": "https://play.limitlesstcg.com/tournament/6b32be4b1778cf2281e85637/details",
-      "startAt": "2026-12-30T15:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b34df171778cf2281e86e36",
-      "source": "limitless",
-      "sourceId": "6b34df171778cf2281e86e36",
-      "name": "Redraftowa Liga Pokemon TCG - 30.12.2026",
-      "url": "https://play.limitlesstcg.com/tournament/6b34df171778cf2281e86e36/details",
-      "startAt": "2026-12-30T18:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b2c7057ef9304f9b97acec2",
-      "source": "limitless",
-      "sourceId": "6b2c7057ef9304f9b97acec2",
-      "name": "Amyverse PTCG Live Weekly #28 💛 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2c7057ef9304f9b97acec2/details",
-      "startAt": "2026-12-30T19:00:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b343fdc05a20e299439ebdb",
-      "source": "limitless",
-      "sourceId": "6b343fdc05a20e299439ebdb",
-      "name": "Sixth day of Xmas SUM-UNB",
-      "url": "https://play.limitlesstcg.com/tournament/6b343fdc05a20e299439ebdb/details",
-      "startAt": "2026-12-30T19:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -187,6 +147,16 @@
       "startAt": "2027-01-02T00:30:00.000Z"
     },
     {
+      "format": null,
+      "platform": "CAM",
+      "id": "limitless:6b350ef305a20e299439f354",
+      "source": "limitless",
+      "sourceId": "6b350ef305a20e299439f354",
+      "name": "TurboBlaze Trials GLC Series - Season 2 Week 17",
+      "url": "https://play.limitlesstcg.com/tournament/6b350ef305a20e299439f354/details",
+      "startAt": "2027-01-02T01:30:00.000Z"
+    },
+    {
       "format": "Standard",
       "platform": "PTCGL",
       "id": "limitless:6b1788d113afd1a67454692d",
@@ -205,6 +175,16 @@
       "name": "TSL觉醒杯",
       "url": "https://play.limitlesstcg.com/tournament/6b33455405a20e299439deb2/details",
       "startAt": "2027-01-02T06:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b34f6151778cf2281e86f90",
+      "source": "limitless",
+      "sourceId": "6b34f6151778cf2281e86f90",
+      "name": "SEASAC League Challenge #20 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b34f6151778cf2281e86f90/details",
+      "startAt": "2027-01-02T11:30:00.000Z"
     },
     {
       "format": "EX Series (RS–PK)",
@@ -245,6 +225,16 @@
       "name": "OCE Sunday Scrims 6 Happy New Year",
       "url": "https://play.limitlesstcg.com/tournament/6b3255571778cf2281e84f8e/details",
       "startAt": "2027-01-03T08:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b34f5f61778cf2281e86f8f",
+      "source": "limitless",
+      "sourceId": "6b34f5f61778cf2281e86f8f",
+      "name": "SEASAC League Challenge #21 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b34f5f61778cf2281e86f8f/details",
+      "startAt": "2027-01-03T11:30:00.000Z"
     },
     {
       "format": "Expanded",
@@ -335,6 +325,16 @@
       "name": "Sunny's Weekly #289 2027: The Opening Act!",
       "url": "https://play.limitlesstcg.com/tournament/6b33211f05a20e299439dc56/details",
       "startAt": "2027-01-04T23:05:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b3520a61778cf2281e870c8",
+      "source": "limitless",
+      "sourceId": "6b3520a61778cf2281e870c8",
+      "name": "TCG Live: Trial - Semillas de Campeón",
+      "url": "https://play.limitlesstcg.com/tournament/6b3520a61778cf2281e870c8/details",
+      "startAt": "2027-01-04T23:40:00.000Z"
     },
     {
       "format": "Standard",
@@ -445,6 +445,16 @@
       "name": "Hjortskort Antler Rush #1",
       "url": "https://play.limitlesstcg.com/tournament/6b102052ada8eea1c94d76be/details",
       "startAt": "2027-01-07T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b355b9705a20e299439f6ca",
+      "source": "limitless",
+      "sourceId": "6b355b9705a20e299439f6ca",
+      "name": "24° Torneo del circuito CarroTCG/Prof. Fili",
+      "url": "https://play.limitlesstcg.com/tournament/6b355b9705a20e299439f6ca/details",
+      "startAt": "2027-01-07T20:30:00.000Z"
     },
     {
       "format": "Standard",
