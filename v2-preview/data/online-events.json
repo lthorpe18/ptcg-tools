@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:59:18.268Z",
+  "generatedAt": "2026-12-30T12:15:48.523Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b341cbe1778cf2281e86700",
-      "source": "limitless",
-      "sourceId": "6b341cbe1778cf2281e86700",
-      "name": "🪎Vault Of Games | 🌙 NOT SO Midnight Madness #36",
-      "url": "https://play.limitlesstcg.com/tournament/6b341cbe1778cf2281e86700/details",
-      "startAt": "2026-12-30T03:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b1fae440b0fde77631ddb59",
-      "source": "limitless",
-      "sourceId": "6b1fae440b0fde77631ddb59",
-      "name": "Valley One Hobbies Open (50 Codes)",
-      "url": "https://play.limitlesstcg.com/tournament/6b1fae440b0fde77631ddb59/details",
-      "startAt": "2026-12-30T09:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b32492f1778cf2281e84ef7",
-      "source": "limitless",
-      "sourceId": "6b32492f1778cf2281e84ef7",
-      "name": "SEASAC League Challenge #18 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b32492f1778cf2281e84ef7/details",
-      "startAt": "2026-12-30T11:30:00.000Z"
-    },
     {
       "format": "Expanded",
       "platform": "PTCGL",
@@ -45,6 +15,16 @@
       "name": "🐍 HAIL HYDRA 🐍 GLC Tournament #1 EEVEE RULE TEST",
       "url": "https://play.limitlesstcg.com/tournament/6b32be4b1778cf2281e85637/details",
       "startAt": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b34df171778cf2281e86e36",
+      "source": "limitless",
+      "sourceId": "6b34df171778cf2281e86e36",
+      "name": "Redraftowa Liga Pokemon TCG - 30.12.2026",
+      "url": "https://play.limitlesstcg.com/tournament/6b34df171778cf2281e86e36/details",
+      "startAt": "2026-12-30T18:30:00.000Z"
     },
     {
       "format": "Standard",
