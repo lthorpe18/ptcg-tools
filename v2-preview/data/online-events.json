@@ -1,41 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T09:50:50.693Z",
+  "generatedAt": "2026-12-31T18:10:13.549Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b3249431778cf2281e84ef8",
-      "source": "limitless",
-      "sourceId": "6b3249431778cf2281e84ef8",
-      "name": "SEASAC League Challenge #19 (SEASON 7) [50 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b3249431778cf2281e84ef8/details",
-      "startAt": "2026-12-31T11:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b35a73a05a20e299439fb58",
-      "source": "limitless",
-      "sourceId": "6b35a73a05a20e299439fb58",
-      "name": "Seventh day of Xmas basic no rulebox (£100)",
-      "url": "https://play.limitlesstcg.com/tournament/6b35a73a05a20e299439fb58/details",
-      "startAt": "2026-12-31T14:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b29426eef9304f9b97aa7eb",
-      "source": "limitless",
-      "sourceId": "6b29426eef9304f9b97aa7eb",
-      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b29426eef9304f9b97aa7eb/details",
-      "startAt": "2026-12-31T17:10:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -55,6 +25,16 @@
       "name": "Oceania Open Invitational Championships! Season 4",
       "url": "https://play.limitlesstcg.com/tournament/6ac0885285920e4d25362896/details",
       "startAt": "2027-01-01T08:30:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b36549805a20e29943a002d",
+      "source": "limitless",
+      "sourceId": "6b36549805a20e29943a002d",
+      "name": "SEASAC League Cup #1 (SEASON 7) [150 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b36549805a20e29943a002d/details",
+      "startAt": "2027-01-01T11:30:00.000Z"
     },
     {
       "format": "Standard",
@@ -255,6 +235,16 @@
       "name": "Sisterhood Showdown #5 💗 Girls & Enbies!",
       "url": "https://play.limitlesstcg.com/tournament/6b31cadd05a20e299439cac5/details",
       "startAt": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b364c0705a20e299439ffe4",
+      "source": "limitless",
+      "sourceId": "6b364c0705a20e299439ffe4",
+      "name": "SEASAC League Challenge #23 (SEASON 7) [50 CODES]",
+      "url": "https://play.limitlesstcg.com/tournament/6b364c0705a20e299439ffe4/details",
+      "startAt": "2027-01-04T11:30:00.000Z"
     },
     {
       "format": null,
