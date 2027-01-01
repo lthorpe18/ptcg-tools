@@ -1,31 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T07:37:58.418Z",
+  "generatedAt": "2027-01-01T16:54:52.672Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6ac0885285920e4d25362896",
-      "source": "limitless",
-      "sourceId": "6ac0885285920e4d25362896",
-      "name": "Oceania Open Invitational Championships! Season 4",
-      "url": "https://play.limitlesstcg.com/tournament/6ac0885285920e4d25362896/details",
-      "startAt": "2027-01-01T08:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b36549805a20e29943a002d",
-      "source": "limitless",
-      "sourceId": "6b36549805a20e29943a002d",
-      "name": "SEASAC League Cup #1 (SEASON 7) [150 CODES]",
-      "url": "https://play.limitlesstcg.com/tournament/6b36549805a20e29943a002d/details",
-      "startAt": "2027-01-01T11:30:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -45,6 +25,16 @@
       "name": "Nightshades Expanded Fun",
       "url": "https://play.limitlesstcg.com/tournament/6b33f6d01778cf2281e8639b/details",
       "startAt": "2027-01-01T18:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b3702521778cf2281e887a3",
+      "source": "limitless",
+      "sourceId": "6b3702521778cf2281e887a3",
+      "name": "Eighth day of Xmas Standard Singleton",
+      "url": "https://play.limitlesstcg.com/tournament/6b3702521778cf2281e887a3/details",
+      "startAt": "2027-01-01T19:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -99,11 +89,11 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
-      "id": "limitless:6b1788d113afd1a67454692d",
+      "id": "limitless:john",
       "source": "limitless",
-      "sourceId": "6b1788d113afd1a67454692d",
+      "sourceId": "john",
       "name": "TOURNAMENT OF DOOM! Coin Flips Won?",
-      "url": "https://play.limitlesstcg.com/tournament/6b1788d113afd1a67454692d/details",
+      "url": "https://play.limitlesstcg.com/tournament/john/details",
       "startAt": "2027-01-02T03:35:00.000Z"
     },
     {
@@ -125,16 +115,6 @@
       "name": "SEASAC League Challenge #20 (SEASON 7) [50 CODES]",
       "url": "https://play.limitlesstcg.com/tournament/6b34f6151778cf2281e86f90/details",
       "startAt": "2027-01-02T11:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b3702521778cf2281e887a3",
-      "source": "limitless",
-      "sourceId": "6b3702521778cf2281e887a3",
-      "name": "Eighth day of Xmas Standard Singleton",
-      "url": "https://play.limitlesstcg.com/tournament/6b3702521778cf2281e887a3/details",
-      "startAt": "2027-01-02T19:00:00.000Z"
     },
     {
       "format": "EX Series (RS–PK)",
