@@ -1,21 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:53:27.467Z",
+  "generatedAt": "2027-01-01T07:37:58.418Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b29de875f0cd3586df60d43",
-      "source": "limitless",
-      "sourceId": "6b29de875f0cd3586df60d43",
-      "name": "Rare Candy Club Blitz #16 HAPPY NEW YEARS 🎈🎈",
-      "url": "https://play.limitlesstcg.com/tournament/6b29de875f0cd3586df60d43/details",
-      "startAt": "2027-01-01T01:00:00.000Z"
-    },
     {
       "format": null,
       "platform": "PTCGL",
@@ -135,6 +125,16 @@
       "name": "SEASAC League Challenge #20 (SEASON 7) [50 CODES]",
       "url": "https://play.limitlesstcg.com/tournament/6b34f6151778cf2281e86f90/details",
       "startAt": "2027-01-02T11:30:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b3702521778cf2281e887a3",
+      "source": "limitless",
+      "sourceId": "6b3702521778cf2281e887a3",
+      "name": "Eighth day of Xmas Standard Singleton",
+      "url": "https://play.limitlesstcg.com/tournament/6b3702521778cf2281e887a3/details",
+      "startAt": "2027-01-02T19:00:00.000Z"
     },
     {
       "format": "EX Series (RS–PK)",
