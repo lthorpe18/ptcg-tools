@@ -1,51 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T00:09:28.034Z",
+  "generatedAt": "2027-01-02T07:06:37.663Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6ac08e99245696afb3514e10",
-      "source": "limitless",
-      "sourceId": "6ac08e99245696afb3514e10",
-      "name": "Championships - Budget Build Battles Season 9",
-      "url": "https://play.limitlesstcg.com/tournament/6ac08e99245696afb3514e10/details",
-      "startAt": "2027-01-02T00:30:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "CAM",
-      "id": "limitless:6b350ef305a20e299439f354",
-      "source": "limitless",
-      "sourceId": "6b350ef305a20e299439f354",
-      "name": "TurboBlaze Trials GLC Series - Season 2 Week 17",
-      "url": "https://play.limitlesstcg.com/tournament/6b350ef305a20e299439f354/details",
-      "startAt": "2027-01-02T01:30:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:john",
-      "source": "limitless",
-      "sourceId": "john",
-      "name": "TOURNAMENT OF DOOM! Coin Flips Won?",
-      "url": "https://play.limitlesstcg.com/tournament/john/details",
-      "startAt": "2027-01-02T03:35:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b33455405a20e299439deb2",
-      "source": "limitless",
-      "sourceId": "6b33455405a20e299439deb2",
-      "name": "TSL觉醒杯",
-      "url": "https://play.limitlesstcg.com/tournament/6b33455405a20e299439deb2/details",
-      "startAt": "2027-01-02T06:00:00.000Z"
-    },
     {
       "format": "Standard",
       "platform": "PTCGL",
@@ -369,6 +329,16 @@
     {
       "format": "Standard",
       "platform": "PTCGL",
+      "id": "limitless:6b384cf905a20e29943a1761",
+      "source": "limitless",
+      "sourceId": "6b384cf905a20e29943a1761",
+      "name": "Rare Candy Club Blitz #16",
+      "url": "https://play.limitlesstcg.com/tournament/6b384cf905a20e29943a1761/details",
+      "startAt": "2027-01-07T18:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
       "id": "limitless:6b355b9705a20e299439f6ca",
       "source": "limitless",
       "sourceId": "6b355b9705a20e299439f6ca",
@@ -424,6 +394,16 @@
       "sourceId": "6b301f7f1778cf2281e83a00",
       "name": "🇧🇷 Hit Challenge #93 | TCG Live",
       "url": "https://play.limitlesstcg.com/tournament/6b301f7f1778cf2281e83a00/details",
+      "startAt": "2027-01-08T23:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "CAM",
+      "id": "limitless:6b38654f1778cf2281e89978",
+      "source": "limitless",
+      "sourceId": "6b38654f1778cf2281e89978",
+      "name": "Amyverse Webcam Wonders #39 💙 Cash Prize!",
+      "url": "https://play.limitlesstcg.com/tournament/6b38654f1778cf2281e89978/details",
       "startAt": "2027-01-08T23:00:00.000Z"
     },
     {
@@ -525,6 +505,16 @@
       "name": "TWISTER TEAM | FORMATO ESTESO EFG #4",
       "url": "https://play.limitlesstcg.com/tournament/6b2c43e95f0cd3586df625e9/details",
       "startAt": "2027-01-10T19:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b384cad05a20e29943a175b",
+      "source": "limitless",
+      "sourceId": "6b384cad05a20e29943a175b",
+      "name": "Rare Candy Club Showdown #59 SEASON 2 BEGINS 🎊",
+      "url": "https://play.limitlesstcg.com/tournament/6b384cad05a20e29943a175b/details",
+      "startAt": "2027-01-11T01:00:00.000Z"
     },
     {
       "format": "Standard",
@@ -1425,6 +1415,16 @@
       "name": "Dolly's Niagara Cards & Collectibles",
       "url": "https://play.limitlesstcg.com/tournament/6af3c6a600d53a11f5b90ca0/details",
       "startAt": "2027-10-31T23:00:00.000Z"
+    },
+    {
+      "format": null,
+      "platform": null,
+      "id": "limitless:6b3850ea05a20e29943a177e",
+      "source": "limitless",
+      "sourceId": "6b3850ea05a20e29943a177e",
+      "name": "test",
+      "url": "https://play.limitlesstcg.com/tournament/6b3850ea05a20e29943a177e/details",
+      "startAt": "2028-01-01T17:00:00.000Z"
     }
   ]
 }
