@@ -1,71 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T16:54:52.672Z",
+  "generatedAt": "2027-01-02T00:09:28.034Z",
   "source": {
     "provider": "limitless",
     "discoveryUrl": "https://play.limitlesstcg.com/tournaments/upcoming?game=PTCG&type=online"
   },
   "events": [
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6ac3d4d285920e4d25364794",
-      "source": "limitless",
-      "sourceId": "6ac3d4d285920e4d25364794",
-      "name": "Turtwig Den Revival Series Season 2 Cup 3",
-      "url": "https://play.limitlesstcg.com/tournament/6ac3d4d285920e4d25364794/details",
-      "startAt": "2027-01-01T17:05:00.000Z"
-    },
-    {
-      "format": "Expanded",
-      "platform": "PTCGL",
-      "id": "limitless:6b33f6d01778cf2281e8639b",
-      "source": "limitless",
-      "sourceId": "6b33f6d01778cf2281e8639b",
-      "name": "Nightshades Expanded Fun",
-      "url": "https://play.limitlesstcg.com/tournament/6b33f6d01778cf2281e8639b/details",
-      "startAt": "2027-01-01T18:00:00.000Z"
-    },
-    {
-      "format": null,
-      "platform": "PTCGL",
-      "id": "limitless:6b3702521778cf2281e887a3",
-      "source": "limitless",
-      "sourceId": "6b3702521778cf2281e887a3",
-      "name": "Eighth day of Xmas Standard Singleton",
-      "url": "https://play.limitlesstcg.com/tournament/6b3702521778cf2281e887a3/details",
-      "startAt": "2027-01-01T19:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b342fd41778cf2281e8686a",
-      "source": "limitless",
-      "sourceId": "6b342fd41778cf2281e8686a",
-      "name": "FULL BENCH FRIDAYS $CASH $10 #16",
-      "url": "https://play.limitlesstcg.com/tournament/6b342fd41778cf2281e8686a/details",
-      "startAt": "2027-01-01T22:15:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "CAM",
-      "id": "limitless:6b2f31b31778cf2281e83035",
-      "source": "limitless",
-      "sourceId": "6b2f31b31778cf2281e83035",
-      "name": "Amyverse Webcam Wonders #38 💙 Cash Prize!",
-      "url": "https://play.limitlesstcg.com/tournament/6b2f31b31778cf2281e83035/details",
-      "startAt": "2027-01-01T23:00:00.000Z"
-    },
-    {
-      "format": "Standard",
-      "platform": "PTCGL",
-      "id": "limitless:6b134d61e0b5cca158bc4057",
-      "source": "limitless",
-      "sourceId": "6b134d61e0b5cca158bc4057",
-      "name": "Elite Four Fridays (100 Code Card Prizing!!)",
-      "url": "https://play.limitlesstcg.com/tournament/6b134d61e0b5cca158bc4057/details",
-      "startAt": "2027-01-02T00:00:00.000Z"
-    },
     {
       "format": null,
       "platform": "PTCGL",
@@ -117,6 +57,16 @@
       "startAt": "2027-01-02T11:30:00.000Z"
     },
     {
+      "format": null,
+      "platform": "PTCGL",
+      "id": "limitless:6b381f371778cf2281e89373",
+      "source": "limitless",
+      "sourceId": "6b381f371778cf2281e89373",
+      "name": "Ninth day of Xmas SUM on GLC (£100)",
+      "url": "https://play.limitlesstcg.com/tournament/6b381f371778cf2281e89373/details",
+      "startAt": "2027-01-02T19:30:00.000Z"
+    },
+    {
       "format": "EX Series (RS–PK)",
       "platform": "SIM",
       "id": "limitless:6b06a29aada8eea1c94d234d",
@@ -125,6 +75,16 @@
       "name": "The 3rd🏖️EX Yokohama Open⭐️",
       "url": "https://play.limitlesstcg.com/tournament/6b06a29aada8eea1c94d234d/details",
       "startAt": "2027-01-02T21:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b381e5f1778cf2281e89364",
+      "source": "limitless",
+      "sourceId": "6b381e5f1778cf2281e89364",
+      "name": "OTS Pokemon TCG Live Arena #5",
+      "url": "https://play.limitlesstcg.com/tournament/6b381e5f1778cf2281e89364/details",
+      "startAt": "2027-01-02T23:00:00.000Z"
     },
     {
       "format": null,
@@ -385,6 +345,16 @@
       "name": "🏆 Domino Arena Cup S04.T04 [CL]",
       "url": "https://play.limitlesstcg.com/tournament/6b32eda61778cf2281e859ed/details",
       "startAt": "2027-01-07T00:00:00.000Z"
+    },
+    {
+      "format": "Standard",
+      "platform": "PTCGL",
+      "id": "limitless:6b37e35205a20e29943a1090",
+      "source": "limitless",
+      "sourceId": "6b37e35205a20e29943a1090",
+      "name": "🏆Moujii's Dojo🏆 (Late Registration Available!)",
+      "url": "https://play.limitlesstcg.com/tournament/6b37e35205a20e29943a1090/details",
+      "startAt": "2027-01-07T17:00:00.000Z"
     },
     {
       "format": "Standard",
