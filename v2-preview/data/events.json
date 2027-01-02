@@ -1,7 +1,7 @@
 {
   "schemaVersion": 5,
   "status": "partial",
-  "lastAttemptedUpdate": "2027-01-01T15:02:57.953Z",
+  "lastAttemptedUpdate": "2027-01-02T13:50:28.389Z",
   "lastSuccessfulUpdate": "2026-10-16T11:30:47.845Z",
   "eventCount": 40,
   "sources": {
@@ -54,7 +54,7 @@
               "rejectedSamples": []
             }
           ],
-          "lastAttemptedUpdate": "2027-01-01T15:02:57.953Z",
+          "lastAttemptedUpdate": "2027-01-02T13:50:28.389Z",
           "error": "Unexpected token '<', \"<br />\n<b>\"... is not valid JSON"
         },
         "battlefields": {
@@ -68,8 +68,8 @@
             "unsupported_type": 5
           },
           "rejectedSamples": [],
-          "lastSuccessfulUpdate": "2027-01-01T15:02:57.953Z",
-          "lastAttemptedUpdate": "2027-01-01T15:02:57.953Z"
+          "lastSuccessfulUpdate": "2027-01-02T13:50:28.389Z",
+          "lastAttemptedUpdate": "2027-01-02T13:50:28.389Z"
         }
       },
       "merge": {
@@ -127,7 +127,7 @@
       "sourceUrl": "https://www.thebattlefields.co.uk/events-at-the-battlefields/pokemon-league-challenge-bridgend",
       "secondarySourceUrl": null,
       "details": null,
-      "ticketAvailability": "4 of 16 tickets left",
+      "ticketAvailability": "2 of 16 tickets left",
       "sources": [
         "battlefields"
       ],
@@ -135,9 +135,10 @@
         "battlefields": "2107:2027-01-04"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:2758:2027-01-15",
@@ -177,9 +178,10 @@
         "battlefields": "2758:2027-01-15"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:1221:2027-01-16",
@@ -211,7 +213,7 @@
       "sourceUrl": "https://www.thebattlefields.co.uk/events-at-the-battlefields/pokemon-league-cup-cardiff",
       "secondarySourceUrl": null,
       "details": null,
-      "ticketAvailability": "26 of 28 tickets left",
+      "ticketAvailability": "25 of 28 tickets left",
       "sources": [
         "battlefields"
       ],
@@ -219,9 +221,10 @@
         "battlefields": "1221:2027-01-16"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:1287:2027-01-19",
@@ -253,7 +256,7 @@
       "sourceUrl": "https://www.thebattlefields.co.uk/events-at-the-battlefields/pokemon-league-challenge-cardiff",
       "secondarySourceUrl": null,
       "details": null,
-      "ticketAvailability": "24 of 24 tickets left",
+      "ticketAvailability": "23 of 24 tickets left",
       "sources": [
         "battlefields"
       ],
@@ -261,9 +264,10 @@
         "battlefields": "1287:2027-01-19"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:2651:2027-01-23",
@@ -303,9 +307,10 @@
         "battlefields": "2651:2027-01-23"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:2943:2027-01-23",
@@ -345,9 +350,10 @@
         "battlefields": "2943:2027-01-23"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:2561:2027-02-07",
@@ -387,9 +393,10 @@
         "battlefields": "2561:2027-02-07"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "battlefields:2897:2027-02-13",
@@ -429,9 +436,10 @@
         "battlefields": "2897:2027-02-13"
       },
       "lastVerifiedAt": {
-        "battlefields": "2027-01-01T15:02:57.953Z"
+        "battlefields": "2027-01-02T13:50:28.389Z"
       },
-      "sanctioned": false
+      "sanctioned": false,
+      "aliases": []
     },
     {
       "id": "pokemon-major:en-us:events:regionals:2027:baltimore",
